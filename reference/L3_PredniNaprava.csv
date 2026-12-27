@@ -1,0 +1,16 @@
+objekt;rozmer;hodnota_mm;tolerance_mm;zdroj;poznamka
+Tlumic_predni_*;dx;45;3;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: průměr 45, délka 350/503, pístnice 20, nahoře čep);průměr pouzdra (vidlice je samostatný objekt Vidlice_tlumice_*); osa nakloněná jen napříč, proto dx = průměr
+Pistnice_predni_*;dx;20;2;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);průměr pístnice
+Horni_ulozeni_*;zmax;877;3;ROZHRANI.md (Front top mounts: Y ±0.561, top Z 0.877);horní bod horní opory včetně matice pístnice = bod rozhraní s věží tlumiče (Karoserie)
+Horni_ulozeni_PL;cy;561;5;ROZHRANI.md (Front top mounts: Y ±0.561);střed horní opory (krabice spodní misky; osa stojky je nakloněná, proto pár mm odchylka)
+Horni_ulozeni_PP;cy;-561;5;ROZHRANI.md (Front top mounts: Y ±0.561);zrcadlově
+Lozisko_predni_*;dx;72;1;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);vnější průměr ložiska
+Lozisko_predni_*;dy;37;1;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);šířka ložiska (osa kola = Y)
+Spodni_rameno_*;dx;234;6;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);obrys ramene podélně (od čela předního silentbloku po zadní pouzdro)
+Spodni_rameno_*;dy;371;6;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);obrys napříč (od pouzdra kulového čepu po vnitřní okraj předního pouzdra)
+Spodni_rameno_*;dz;92;6;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);výška = svislé pouzdro zadního silentbloku
+Spojovaci_tyc_*;dy;210;5;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36; MOOG RE-AX-13417 211);celková délka axiálního kloubu včetně pouzdra; tyč vede skoro přesně napříč, proto dy = délka. 193 (TRW) a 185 (Febi) jsou jiný způsob měření, viz stav
+Spojovaci_tyc_*;dx;36;2;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);průměr pouzdra kulového kloubu
+Spojovaci_tyc_PL;ymax;505.5;4;https://spareto.com/products/elstock-steering-gear/11-1882 (Elstock 11-1882: Length 1011) / 2;konec závitu axiálního kloubu = polovina délky hřebene v přímém směru
+Spojovaci_tyc_PP;ymin;-505.5;4;https://spareto.com/products/elstock-steering-gear/11-1882 (Length 1011) / 2;zrcadlově
+Tycka_stabilizatoru_*;dz;78;6;oscaro.com / piecesauto.fr – tyčky stabilizátoru Logan II 1.2 16V: 74–80 mm, nejčastěji 78 (nalezeno vyhledávačem, stránky nenačteny);celková délka svorníku tyčky vč. matic M8 (svisle)

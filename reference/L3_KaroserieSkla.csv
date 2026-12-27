@@ -1,0 +1,33 @@
+objekt;rozmer;hodnota_mm;tolerance_mm;zdroj;poznamka
+@Karoserie;dx;4494;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): delka 4,494;celkova delka kombi
+@Karoserie;xmax;818;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): predni previs 0,818;nejprednejsi bod (naraznik)
+@Karoserie;xmin;-3676;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): rozvor 2,634 + zadni previs 1,042;nejzadnejsi bod (naraznik)
+@Karoserie;dy;1994;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): sirka se zrcatky 1,994;zrcatka jsou v kolekci Karoserie
+@Karoserie;zmax;1550;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): vyska 1,550 se stresnimi nosici;se stresnimi nosici
+Strecha;zmax;1519;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): vyska 1,519 bez stresnich nosicu;nejvyssi bod strechy
+Stresni_nosic_L;zmax;1550;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): vyska 1,550 se stresnimi nosici;horni hrana nosice
+Stresni_nosic_P;zmax;1550;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): vyska 1,550 se stresnimi nosici;horni hrana nosice
+Zrcatko_L;ymax;997;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): sirka se zrcatky 1,994 / 2;vnejsi okraj zrcatka
+Zrcatko_P;ymin;-997;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): sirka se zrcatky 1,994 / 2;vnejsi okraj zrcatka
+Dvere_predni_L;ymax;866;10;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);nejsirsi misto boku na dverich (predpoklad)
+Dvere_predni_P;ymin;-866;10;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);nejsirsi misto boku na dverich (predpoklad)
+Naraznik_predni;xmax;818;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): predni previs 0,818;
+Naraznik_zadni;xmin;-3676;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): 2,634 + 1,042;
+Stirka_ridic;dy;560;10;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Driver Side 560 mm);lista v parkovaci poloze podel Y
+Stirka_spolujezdec;dy;510;10;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Passenger Side 510 mm);lista v parkovaci poloze podel Y
+Stirka_zadni;dy;290;10;https://www.halfords.ie/motoring/wiper-blades/bosch-h840-wiper-blade---single-238183.html (Bosch H840 290 mm, Logan MCV II);
+Jamka_rezervy;cx;-3200;10;ROZHRANI.md (stred jamky rezervy -3.20/0);rozhrani s PalivoLPG, ne zdroj o aute
+Zatezova_hrana;zmax;600;10;https://www.cars-data.com (Dacia Logan MCV 2013: loading sill height 600 mm);vyska zatezove hrany
+Vyklopne_dvere;zmin;606;10;https://www.cars-data.com (sill 600 mm) + renaultbook spara pate dvere/naraznik 6 mm;spodni hrana patych dveri
+Dvere_predni_L;xmax;-415;40;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): predni hrana prednich dveri px 1300;presnost bokorysu odhadem +-40 mm
+Dvere_zadni_L;xmin;-2504;40;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): zadni hrana zadnich dveri podel podbehu;
+Sloupek_A_L;xmax;-190;40;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): pata sloupku A u celniho skla;
+Sklo_celni;xmax;-215;40;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): spodni hrana celniho skla;
+Sklo_celni;zmax;1450;40;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): horni hrana celniho skla (ramp strechy);
+Prah_L;zmin;268;30;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): spodni hrana prahu;
+Naraznik_predni;zmin;212;30;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): spodni hrana predniho narazniku;
+Naraznik_zadni;zmax;654;30;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (bokorys Logan MCV II, 2.50 mm/px podle rozvoru 2634): horni hrana zadniho narazniku u svitilen (Z 0.655);
+Vez_tlumice_predni_L;cy;561;10;ROZHRANI.md + PredniNaprava_L3 (horni opera Y 0.561);rozhrani
+Vez_tlumice_predni_L;zmax;887;10;ROZHRANI.md + PredniNaprava_L3 (horni opera Z 0.879, deska 8 mm);rozhrani
+Uchyceni_tlumice_zadni_L;cx;-2709;10;ZadekBrzdyKola_L3 (horni matice tlumice X -2.709);rozhrani
+Uchyceni_tlumice_zadni_L;zmax;699;10;ZadekBrzdyKola_L3 (matice na Z 0.700);rozhrani

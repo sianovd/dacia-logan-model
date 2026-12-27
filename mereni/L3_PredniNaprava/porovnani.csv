@@ -1,0 +1,27 @@
+objekt;system;rozmer;reference_mm;model_mm;rozdil_mm;rozdil_pct;stav;zdroj;soubor
+Tlumic_predni_PL;Predni_naprava;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: průměr 45, délka 350/503, pístnice 20, nahoře čep);L3_PredniNaprava.csv
+Tlumic_predni_PP;Predni_naprava;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: průměr 45, délka 350/503, pístnice 20, nahoře čep);L3_PredniNaprava.csv
+Pistnice_predni_PL;Predni_naprava;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);L3_PredniNaprava.csv
+Pistnice_predni_PP;Predni_naprava;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);L3_PredniNaprava.csv
+Horni_ulozeni_PL;Predni_naprava;zmax;877.0;878.7;1.7;0.2;OK;ROZHRANI.md (Front top mounts: Y ±0.561, top Z 0.877);L3_PredniNaprava.csv
+Horni_ulozeni_PP;Predni_naprava;zmax;877.0;878.7;1.7;0.2;OK;ROZHRANI.md (Front top mounts: Y ±0.561, top Z 0.877);L3_PredniNaprava.csv
+Horni_ulozeni_PL;Predni_naprava;cy;561.0;564.2;3.2;0.6;OK;ROZHRANI.md (Front top mounts: Y ±0.561);L3_PredniNaprava.csv
+Horni_ulozeni_PP;Predni_naprava;cy;-561.0;-564.2;-3.2;0.6;OK;ROZHRANI.md (Front top mounts: Y ±0.561);L3_PredniNaprava.csv
+Lozisko_predni_PL;Predni_naprava;dx;72.0;72.0;-0.0;-0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);L3_PredniNaprava.csv
+Lozisko_predni_PP;Predni_naprava;dx;72.0;72.0;-0.0;-0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);L3_PredniNaprava.csv
+Lozisko_predni_PL;Predni_naprava;dy;37.0;37.0;0.0;0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);L3_PredniNaprava.csv
+Lozisko_predni_PP;Predni_naprava;dy;37.0;37.0;0.0;0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);L3_PredniNaprava.csv
+Spodni_rameno_PL;Predni_naprava;dx;234.0;234.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);L3_PredniNaprava.csv
+Spodni_rameno_PP;Predni_naprava;dx;234.0;234.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);L3_PredniNaprava.csv
+Spodni_rameno_PL;Predni_naprava;dy;371.0;371.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);L3_PredniNaprava.csv
+Spodni_rameno_PP;Predni_naprava;dy;371.0;371.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);L3_PredniNaprava.csv
+Spodni_rameno_PL;Predni_naprava;dz;92.0;92.0;0.0;0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);L3_PredniNaprava.csv
+Spodni_rameno_PP;Predni_naprava;dz;92.0;92.0;0.0;0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);L3_PredniNaprava.csv
+Spojovaci_tyc_PL;Rizeni;dy;210.0;211.8;1.8;0.9;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36;L3_PredniNaprava.csv
+Spojovaci_tyc_PP;Rizeni;dy;210.0;211.8;1.8;0.9;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36;L3_PredniNaprava.csv
+Spojovaci_tyc_PL;Rizeni;dx;36.0;36.0;0.0;0.0;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);L3_PredniNaprava.csv
+Spojovaci_tyc_PP;Rizeni;dx;36.0;36.0;0.0;0.0;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);L3_PredniNaprava.csv
+Spojovaci_tyc_PL;Rizeni;ymax;505.5;506.0;0.5;0.1;OK;https://spareto.com/products/elstock-steering-gear/11-1882 (Elstock 11-1882: Length 1011) / 2;L3_PredniNaprava.csv
+Spojovaci_tyc_PP;Rizeni;ymin;-505.5;-506.0;-0.5;0.1;OK;https://spareto.com/products/elstock-steering-gear/11-1882 (Length 1011) / 2;L3_PredniNaprava.csv
+Tycka_stabilizatoru_PL;Predni_naprava;dz;78.0;78.0;0.0;0.0;OK;oscaro.com / piecesauto.fr – tyčky stabilizátoru Logan II 1.2 16V: 74–80 mm, nejčastěji 78 (nalezeno vyhledávačem, stránky nenačteny);L3_PredniNaprava.csv
+Tycka_stabilizatoru_PP;Predni_naprava;dz;78.0;78.0;0.0;0.0;OK;oscaro.com / piecesauto.fr – tyčky stabilizátoru Logan II 1.2 16V: 74–80 mm, nejčastěji 78 (nalezeno vyhledávačem, stránky nenačteny);L3_PredniNaprava.csv

@@ -1,0 +1,18 @@
+# The owner's own data: photos of the real car, its history, and the uncleaned originals
+soukrome/
+photos/
+zalohy/
+tutorial/
+scripts/tutorial_katalyzator.py
+DIAGNOSTIKA.md
+L3_ZADANI.md
+L4_ZADANI.md
+kamery/grid/
+kamery/overeni/
+kamery/porovnani/
+kamery/render/
+renders/*.jpg
+
+*.blend1
+__pycache__/
+.claude/

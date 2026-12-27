@@ -1,0 +1,9 @@
+objekt;rozmer;hodnota_mm;tolerance_mm;zdroj;poznamka
+LPG_nadrz;dx;600;5;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw (STAKO 600/200/42, typova toroidni nadrz 42 l);vnejsi prumer toroidu; OE nadrz Dacie neoverena, typ podle objemu 32-34 l uzitnych
+LPG_nadrz;dy;600;5;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;vnejsi prumer toroidu
+LPG_nadrz;dz;200;5;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;vyska toroidu
+LPG_nadrz;cx;-3200;5;ROZHRANI.md (LPG tank centre);stred nadrze = stred jamky rezervy
+LPG_nadrz;cy;0;5;ROZHRANI.md;stred nadrze
+LPG_nadrz;cz;360;5;ROZHRANI.md;stred nadrze
+LPG_tryska_1;dx;8;1;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf (Omegas prirucka: tryska M8x1);zavit trysky M8 do saciho ramene
+LPG_tryska_1;dy;8;1;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf;zavit trysky M8

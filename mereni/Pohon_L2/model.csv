@@ -1,0 +1,220 @@
+objekt;system;level;dx_mm;dy_mm;dz_mm;cx_mm;cy_mm;cz_mm;source
+Chladic;Chlazeni;2;16;510;398;680;0;470;jadro 510 x 398 x 16 mm, hrdla 35 mm: https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Logan II 1.2 od 10.2012)
+Chladic_komora_leva;Chlazeni;1;30;35;420;680;273;470;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Chladic_komora_prava;Chlazeni;1;30;35;420;680;-273;470;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Expanzni_nadrzka;Chlazeni;1;140;160;170;450;-520;635;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Hadice_dolni;Chlazeni;1;573;75;131;378;-220;349;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Hadice_expanzni;Chlazeni;1;12;209;257;450;-340;436;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Hadice_horni;Chlazeni;1;389;141;81;474;187;596;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Hadice_topeni_odvod;Chlazeni;1;774;228;62;-194;5;602;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Hadice_topeni_privod;Chlazeni;1;774;208;62;-194;45;622;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Ventilator;Chlazeni;1;40;320;320;630;0;470;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Ventilator_kryt;Chlazeni;1;20;500;380;655;0;470;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Vicko_expanzni_nadrzky;Chlazeni;1;50;50;20;450;-520;730;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Vodni_cerpadlo;Chlazeni;1;80;25;80;170;-235;500;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Vodni_komora_termostat;Chlazeni;1;100;50;50;240;125;590;https://www.renaultbook.ru/en/Logan/2/power/cooling/snyatie-i-ustanovka-termostata
+Alternator;Elektrika;1;130;130;130;395;-190;420;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Baterie;Elektrika;2;207;175;190;524;500;595;"50 Ah / 420 A, 207 x 175 x 190 mm (L1): https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf (udaj z vysledku vyhledavani; verze se S&S 60 Ah 242 mm); vlevo vedle pojistkove skrine: https://fuseandrelay.com/?p=2606"
+Kabel_alternatoru;Elektrika;1;25;264;78;402;-28;457;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kabel_baterie_minus;Elektrika;2;47;81;196;432;585;617;https://www.renaultbook.ru/en/Logan/2/electrics/device/perechen-soedineniy-s-massoy
+Kabel_starteru;Elektrika;1;91;391;316;411;260;556;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-startera-dvigatel-d4f-1-2-l
+Kostrici_bod_MHD;Elektrika;2;30;10;40;485;600;450;https://www.renaultbook.ru/en/Logan/2/electrics/device/perechen-soedineniy-s-massoy
+Kostrici_pasek_motor;Elektrika;2;191;405;61;390;400;475;https://www.renaultbook.ru/en/Logan/2/electrics/device/perechen-soedineniy-s-massoy
+Kostrici_pasek_prevodovka;Elektrika;1;52;144;21;80;520;505;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Pojistkova_skrin_kabina;Elektrika;1;60;160;150;-870;580;625;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Pojistkova_skrin_motor;Elektrika;2;130;160;100;345;500;630;https://fuseandrelay.com/?p=2606
+Starter;Elektrika;1;80;140;80;370;30;330;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-startera-dvigatel-d4f-1-2-l
+Starter_solenoid;Elektrika;1;44;70;44;370;65;385;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svorka_minus;Elektrika;1;24;24;20;450;550;700;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svorka_plus;Elektrika;1;24;24;20;450;450;700;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_ECU;LPG;1;120;30;120;260;-585;680;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_elektromagneticky_ventil;LPG;1;60;50;60;-230;-485;530;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_filtr;LPG;1;70;50;50;470;-300;720;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_hadice_chlazeni_odvod;LPG;1;192;387;98;-211;-251;558;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_hadice_chlazeni_privod;LPG;1;192;446;38;-211;-222;633;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_hadice_filtr_rampa;LPG;1;31;159;113;498;-224;670;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_hadice_reduktor_filtr;LPG;1;507;155;135;190;-370;660;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_hadicka_1;LPG;1;93;100;67;446;8;671;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_hadicka_2;LPG;1;93;56;66;446;-45;671;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_hadicka_3;LPG;1;93;11;66;446;-98;671;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_hadicka_4;LPG;1;93;46;66;446;-150;671;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_konektor_ECU;LPG;1;60;20;20;260;-585;755;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_kryt_multiventilu;LPG;1;120;120;70;-2940;0;465;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_multiventil;LPG;1;80;80;40;-2940;0;460;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_nadrz;LPG;2;600;600;210;-3050;0;360;"32 l (uzitny objem): https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-lpg-17987; v miste rezervy: https://www.largus.fr/actualite-automobile/prix-de-la-gamme-dacia-gpl-10218397.html a ROZHRANI.md; rozmer odhad"
+LPG_odvetrani_krytu;LPG;1;63;63;254;-2920;80;327;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_plnici_hrdlo;LPG;1;36;40;36;-2950;-840;720;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_plnici_vedeni;LPG;1;61;744;277;-2924;-431;585;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_rampa_vstrikovacu;LPG;1;40;160;40;490;-70;620;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_reduktor;LPG;1;120;120;120;-120;-440;580;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_reduktor_snimac_teploty;LPG;1;14;30;14;-120;-380;620;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_snimac_tlaku;LPG;1;30;30;30;515;-255;715;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_svazek;LPG;1;241;519;116;375;-327;713;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_svazek_multiventil;LPG;1;3205;571;367;-1341;-303;440;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_svazek_prepinac;LPG;1;1045;642;88;-260;-268;780;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_tryska_1;LPG;1;10;10;20;400;56;690;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_tryska_2;LPG;1;10;10;20;400;-20;690;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_tryska_3;LPG;1;10;10;20;400;-95;690;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_tryska_4;LPG;1;10;10;20;400;-171;690;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+LPG_vedeni;LPG;1;2726;506;287;-1580;-251;380;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Blok_valcu;Motor;1;210;315;250;220;-58;465;"https://www.motorreviewer.com/engine.php?engine_id=47 (litinovy blok, SOHC 16V); https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (vrtani 69, zdvih 76.8); rozmery bloku odhad"
+Hlava_valcu;Motor;1;200;305;100;220;-58;640;https://www.motorreviewer.com/engine.php?engine_id=47
+Kryt_rozvodu;Motor;1;220;35;380;220;-233;520;https://www.motorreviewer.com/engine.php?engine_id=47
+Kryt_vahadel;Motor;2;180;295;50;220;-58;715;https://www.renaultbook.ru/en/Logan/2/power/exhaust/blok-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Merka_oleje;Motor;2;127;40;370;389;-145;584;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii
+Merka_oleje_rukojet;Motor;1;28;28;20;455;-160;775;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Odvetrani_klikove_skrine;Motor;2;70;45;35;271;67;750;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-katushki-zazhiganiya-dvigatelya-d4f-1-2-l
+Olejova_vana;Motor;1;175;280;80;222;-60;300;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Olejovy_filtr;Motor;1;80;76;76;365;-80;450;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Plnici_hrdlo_oleje;Motor;1;40;40;40;280;-150;750;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Remen_prislusenstvi;Motor;1;198;10;219;286;-270;445;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Remenice_klikoveho_hridele;Motor;1;120;20;120;220;-265;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Setrvacnik;Motor;1;280;20;280;220;115;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Stitek_motoru;Motor;2;3;50;20;326;25;480;https://www.renaultbook.ru/en/Logan/2/power/petrol-1-2/obschie-svedeniya-o-benzinovom-dvigatele-1-2-l
+Studna_svicky_1;Motor;1;32;32;10;220;56;736;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Studna_svicky_2;Motor;1;32;32;10;220;-20;736;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Studna_svicky_3;Motor;1;32;32;10;220;-95;736;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Studna_svicky_4;Motor;1;32;32;10;220;-171;736;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Tahlo_motoru_zadni;Motor;1;266;30;88;-10;80;250;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Ulozeni_motoru_prave;Motor;1;80;80;60;250;-320;650;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Ulozeni_prevodovky_leve;Motor;1;80;80;60;150;460;570;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Valec_1;Motor;2;69;69;120;220;56;530;"vrtani 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; roztec valcu odhad"
+Valec_2;Motor;2;69;69;120;220;-20;530;"vrtani 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; roztec valcu odhad"
+Valec_3;Motor;2;69;69;120;220;-95;530;"vrtani 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; roztec valcu odhad"
+Valec_4;Motor;2;69;69;120;220;-171;530;"vrtani 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; roztec valcu odhad"
+Vypustny_sroub;Motor;1;18;18;12;250;-60;255;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Absorber_par;Palivo_Sani;2;100;100;180;550;-660;450;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+Hadice_odvetrani_nadrze;Palivo_Sani;1;2652;468;105;-775;-430;311;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Hadice_podtlak_posilovac;Palivo_Sani;1;777;282;108;57;186;713;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Hadice_purge;Palivo_Sani;1;98;514;147;505;-405;610;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Palivova_lista;Palivo_Sani;2;18;280;17;355;-60;685;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Palivova_nadrz;Palivo_Sani;2;640;720;100;-2100;110;265;"objem 50 l: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; tvar odhad"
+Palivova_nadrz_kopule;Palivo_Sani;2;400;500;20;-2100;150;324;"objem 50 l: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; tvar odhad"
+Palivove_cerpadlo_modul;Palivo_Sani;2;120;120;50;-2050;150;355;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Palivove_vedeni;Palivo_Sani;1;2412;606;483;-847;-151;462;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Palivovy_filtr;Palivo_Sani;1;120;60;60;-1600;-450;220;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Plnici_hrdlo_benzin;Palivo_Sani;1;50;40;50;-2950;-840;780;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Plnici_trubka_benzin;Palivo_Sani;2;621;631;522;-2656;-522;534;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Poklop_cerpadla;Palivo_Sani;1;160;160;5;-2050;150;382;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Sani_plenum;Palivo_Sani;2;70;260;160;435;-70;580;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Sani_rameno_1;Palivo_Sani;1;145;34;127;383;56;608;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Sani_rameno_2;Palivo_Sani;1;145;34;127;383;-20;608;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Sani_rameno_3;Palivo_Sani;1;145;34;127;383;-95;608;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Sani_rameno_4;Palivo_Sani;1;145;34;127;383;-171;608;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Sani_snorchl;Palivo_Sani;2;311;80;106;573;-110;786;https://www.renaultbook.ru/en/Logan/2/power/exhaust/blok-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Sani_vstup_mrizka;Palivo_Sani;1;20;80;40;720;-120;760;https://www.renaultbook.ru/en/Logan/2/power/exhaust/blok-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Ventil_odvetrani_absorberu;Palivo_Sani;1;40;30;30;470;-180;690;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+Vstrikovac_1;Palivo_Sani;2;16;16;50;350;56;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Vstrikovac_2;Palivo_Sani;2;16;16;50;350;-20;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Vstrikovac_3;Palivo_Sani;2;16;16;50;350;-95;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Vstrikovac_4;Palivo_Sani;2;16;16;50;350;-171;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Vzduchovy_filtr_skrin;Palivo_Sani;2;320;280;100;260;-80;810;https://www.renaultbook.ru/en/Logan/2/power/exhaust/blok-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Vzduchovy_filtr_vlozka;Palivo_Sani;1;240;240;40;260;-80;810;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Vzduchovy_filtr_vystup;Palivo_Sani;1;103;156;210;406;115;681;https://www.renaultbook.ru/en/Logan/2/power/exhaust/blok-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+ECU;Rizeni_motoru;1;170;40;180;165;580;640;"https://www.renaultbook.ru/en/Logan/2/power/fuel/blok-upravleniya-dvigatelem; poloha odhad"
+Kabel_lambda_dolni;Rizeni_motoru;1;46;144;174;-20;50;465;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kabel_lambda_horni;Rizeni_motoru;1;16;11;166;95;-133;622;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kabel_snimace_PMH;Rizeni_motoru;1;19;6;19;363;120;543;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Konektor_ECU_A;Rizeni_motoru;1;60;35;30;125;580;745;https://www.renaultbook.ru/en/Logan/2/power/fuel/blok-upravleniya-dvigatelem
+Konektor_ECU_B;Rizeni_motoru;1;60;35;30;205;580;745;https://www.renaultbook.ru/en/Logan/2/power/fuel/blok-upravleniya-dvigatelem
+Konektor_MAP;Rizeni_motoru;1;20;15;15;435;-25;690;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Konektor_klepani;Rizeni_motoru;1;15;20;20;350;-20;500;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii
+Konektor_lambda_dolni;Rizeni_motoru;1;25;20;20;-40;120;560;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Konektor_lambda_horni;Rizeni_motoru;1;25;20;20;90;-130;715;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Konektor_palivove_cerpadlo;Rizeni_motoru;1;25;20;12;-2050;190;390;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Konektor_pedal_plynu;Rizeni_motoru;1;20;25;15;-930;300;490;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Konektor_rychlosti;Rizeni_motoru;1;15;20;20;75;400;360;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Konektor_skrtici_klapky;Rizeni_motoru;1;25;20;20;475;95;675;https://www.renaultbook.ru/en/Logan/2/power/exhaust/drosselnaya-zaslonka
+Konektor_snimace_PMH;Rizeni_motoru;1;20;20;20;370;120;560;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-polozheniya-kolenchatogo-vala
+Konektor_teploty_kapaliny;Rizeni_motoru;1;15;20;20;320;120;580;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-temperatury-ohlazhdayuschey-zhidkosti
+Konektor_teploty_vzduchu;Rizeni_motoru;1;18;15;15;440;40;690;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Konektor_tlaku_oleje;Rizeni_motoru;1;12;15;15;357;-20;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Konektor_ventilu_absorberu;Rizeni_motoru;1;12;15;15;490;-180;690;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Konektor_vstrikovace_1;Rizeni_motoru;1;20;20;15;350;71;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Konektor_vstrikovace_2;Rizeni_motoru;1;20;20;15;350;-5;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Konektor_vstrikovace_3;Rizeni_motoru;1;20;20;15;350;-80;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Konektor_vstrikovace_4;Rizeni_motoru;1;20;20;15;350;-156;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Lambda_dolni;Rizeni_motoru;1;50;54;49;18;-40;362;seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l
+Lambda_horni;Rizeni_motoru;1;32;45;60;83;-115;515;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l; seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Pojistka_Ef11;Rizeni_motoru;2;6;20;20;383;510;690;https://fuseandrelay.com/?p=2606
+Pojistka_Ef13;Rizeni_motoru;2;6;20;20;393;510;690;https://fuseandrelay.com/?p=2606
+Prochodka_prepazky;Rizeni_motoru;1;40;60;60;-580;530;810;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Rele_cerpadla_Er3;Rizeni_motoru;2;30;30;30;355;475;695;https://fuseandrelay.com/?p=2606
+Rele_hlavni_Er5;Rizeni_motoru;2;30;30;30;315;475;695;https://fuseandrelay.com/?p=2606
+Skrtici_klapka;Rizeni_motoru;2;70;60;70;430;95;600;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/drosselnaya-zaslonka; https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html"
+Skrtici_klapka_hrdlo;Rizeni_motoru;2;40;62;40;430;95;600;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html
+Skrtici_klapka_motor;Rizeni_motoru;2;35;50;40;472;95;640;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html
+Snimac_PMH;Rizeni_motoru;1;34;18;34;344;120;524;"https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-polozheniya-kolenchatogo-vala; seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Snimac_klepani;Rizeni_motoru;2;20;30;30;335;-20;470;"https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii; seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Snimac_rychlosti;Rizeni_motoru;1;40;24;24;100;400;360;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Snimac_teploty_kapaliny;Rizeni_motoru;1;30;16;16;300;120;580;"https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-temperatury-ohlazhdayuschey-zhidkosti; seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Snimac_teploty_vzduchu;Rizeni_motoru;2;16;16;30;440;40;665;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor; seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Snimac_tlaku_oleje;Rizeni_motoru;1;30;24;24;335;-20;400;seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l
+Snimac_tlaku_sani;Rizeni_motoru;2;30;30;20;435;-25;670;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor; seznam soucasti D4F: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Svazek_OBD;Rizeni_motoru;1;394;98;257;-795;575;685;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_do_kabiny;Rizeni_motoru;1;789;70;70;-187;555;786;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_MAP;Rizeni_motoru;1;62;62;195;463;-53;597;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_civce;Rizeni_motoru;1;154;87;39;175;160;726;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_klepani;Rizeni_motoru;1;143;67;21;420;-50;507;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_lambda_dolni;Rizeni_motoru;1;146;87;146;29;160;641;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_lambda_horni;Rizeni_motoru;1;8;26;23;90;-140;720;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_rychlosti;Rizeni_motoru;1;169;28;255;156;410;497;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_skrtici_klapce;Rizeni_motoru;1;22;32;150;483;108;594;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_snimaci_PMH;Rizeni_motoru;1;38;103;21;355;170;577;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-polozheniya-kolenchatogo-vala
+Svazek_k_teplote_kapaliny;Rizeni_motoru;1;28;103;21;330;170;587;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_teplote_vzduchu;Rizeni_motoru;1;57;86;175;465;81;607;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_tlaku_oleje;Rizeni_motoru;1;137;186;98;425;-110;456;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_k_ventilu_absorberu;Rizeni_motoru;1;8;26;184;490;-191;592;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_motoru;Rizeni_motoru;1;387;789;281;308;194;629;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_motoru_zadni;Rizeni_motoru;1;165;575;105;164;137;665;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_palivove_cerpadlo;Rizeni_motoru;1;1457;427;476;-1325;402;574;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_pedal_plynu;Rizeni_motoru;1;326;237;316;-760;415;655;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Svazek_vstrikovace;Rizeni_motoru;1;137;325;197;425;-39;616;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Diferencial;Spojka_Prevodovka;1;200;180;200;40;300;300;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kloub_vnejsi_leva;Spojka_Prevodovka;1;84;80;84;0;640;311;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kloub_vnejsi_prava;Spojka_Prevodovka;1;84;80;84;0;-640;311;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kloub_vnitrni_leva;Spojka_Prevodovka;1;84;80;84;40;440;300;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kloub_vnitrni_prava;Spojka_Prevodovka;1;84;80;84;40;160;300;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Lamela_spojky;Spojka_Prevodovka;1;180;8;180;220;135;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Lanko_razeni_1;Spojka_Prevodovka;1;904;290;209;-449;160;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Lanko_razeni_2;Spojka_Prevodovka;1;904;290;209;-449;190;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Lanko_spojky;Spojka_Prevodovka;1;833;244;48;-164;339;600;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Odvetrani_prevodovky;Spojka_Prevodovka;2;107;255;226;200;176;651;https://www.renaultbook.ru/en/Logan/2/power/exhaust/blok-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Poloosa_leva;Spojka_Prevodovka;1;66;284;36;20;540;306;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Poloosa_prava;Spojka_Prevodovka;1;66;881;36;20;-240;306;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Prevodovka_JH3;Spojka_Prevodovka;1;340;260;300;150;330;390;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Pritlacny_talir;Spojka_Prevodovka;1;200;20;200;220;150;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Skrin_spojky;Spojka_Prevodovka;1;320;100;320;220;150;400;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Vidlicka_spojky;Spojka_Prevodovka;1;40;20;40;250;220;560;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Expanzni_komora;Vyfuk;1;400;110;110;-1300;-20;200;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Katalyzator;Vyfuk;1;110;110;120;60;-60;430;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Koncovka;Vyfuk;1;150;40;38;-3475;-480;220;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Koncovy_tlumic;Vyfuk;1;450;180;180;-3180;-480;270;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Predni_trubka;Vyfuk;1;1166;88;215;-517;-40;285;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Priruba_katalyzatoru;Vyfuk;1;120;120;14;65;-60;492;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Stredni_trubka;Vyfuk;1;1458;503;117;-2226;-250;232;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Tepelny_stit_svodu;Vyfuk;1;15;280;150;38;-60;565;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Vyfukove_svody;Vyfuk;2;70;260;120;85;-60;560;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Zaveseni_1;Vyfuk;1;40;12;40;-800;-20;260;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Zaveseni_2;Vyfuk;1;40;12;40;-1600;-30;260;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Zaveseni_3;Vyfuk;1;40;12;40;-2980;-480;380;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Zaveseni_4;Vyfuk;1;40;12;40;-3360;-480;380;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Civka_vystup_1;Zapalovani;1;16;12;16;220;95;640;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Civka_vystup_2;Zapalovani;1;16;12;16;220;95;660;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Civka_vystup_3;Zapalovani;1;16;12;16;220;95;680;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Civka_vystup_4;Zapalovani;1;16;12;16;220;95;700;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Drzak_kabelu_VN;Zapalovani;1;60;20;15;220;-90;748;odhad (L1, obrys a poloha podle bezneho usporadani D4F napric)
+Kabel_VN_1;Zapalovani;1;17;45;113;215;76;696;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+Kabel_VN_2;Zapalovani;1;7;118;93;220;39;706;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+Kabel_VN_3;Zapalovani;1;17;194;54;225;1;725;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+Kabel_VN_4;Zapalovani;1;27;270;74;230;-37;715;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+Koncovka_VN_1;Zapalovani;1;22;22;46;220;56;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Koncovka_VN_2;Zapalovani;1;22;22;46;220;-20;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Koncovka_VN_3;Zapalovani;1;22;22;46;220;-95;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Koncovka_VN_4;Zapalovani;1;22;22;46;220;-171;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Konektor_civky;Zapalovani;1;30;20;20;250;120;730;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-katushki-zazhiganiya-dvigatelya-d4f-1-2-l
+Svicka_1;Zapalovani;1;12;12;90;220;56;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Svicka_2;Zapalovani;1;12;12;90;220;-20;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Svicka_3;Zapalovani;1;12;12;90;220;-95;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Svicka_4;Zapalovani;1;12;12;90;220;-171;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Zapalovaci_civka;Zapalovani;1;100;40;100;220;120;670;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-katushki-zazhiganiya-dvigatelya-d4f-1-2-l

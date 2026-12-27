@@ -1,0 +1,17 @@
+objekt;system;rozmer;reference_mm;model_mm;rozdil_mm;rozdil_pct;stav;zdroj;soubor
+Chladic;Chlazeni;dy;510.0;540.0;30.0;5.9;ODCHYLKA;https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Nissens 637627, Logan II 1.2 od 10.2012, 55 kW);Pohon.csv
+Chladic;Chlazeni;dz;398.0;350.0;-48.0;-12.1;ODCHYLKA;https://spareto.com/products/nissens-radiator-engine-cooling/637627;Pohon.csv
+Chladic;Chlazeni;dx;16.0;30.0;14.0;87.5;ODCHYLKA;https://spareto.com/products/nissens-radiator-engine-cooling/637627;Pohon.csv
+Baterie;Elektrika;dx;207.0;242.0;35.0;16.9;ODCHYLKA;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf (Dacia OE L1 50 Ah 420 A 207x175x190, Logan II;Pohon.csv
+Baterie;Elektrika;dy;175.0;175.0;-0.0;-0.0;OK;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;Pohon.csv
+Baterie;Elektrika;dz;190.0;190.0;0.0;0.0;OK;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;Pohon.csv
+Valec_1;Motor;dx;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (vrtani 69 mm, zdvih 76.8 mm);Pohon.csv
+Valec_2;Motor;dx;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (vrtani 69 mm, zdvih 76.8 mm);Pohon.csv
+Valec_3;Motor;dx;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (vrtani 69 mm, zdvih 76.8 mm);Pohon.csv
+Valec_4;Motor;dx;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (vrtani 69 mm, zdvih 76.8 mm);Pohon.csv
+Valec_1;Motor;dy;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Pohon.csv
+Valec_2;Motor;dy;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Pohon.csv
+Valec_3;Motor;dy;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Pohon.csv
+Valec_4;Motor;dy;69.0;70.0;1.0;1.4;ODCHYLKA;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Pohon.csv
+Skrtici_klapka_hrdlo;;dx;40.0;;;;CHYBI_V_MODELU;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html (Pierburg 7.03703.00.0, D4F 732/734, elektricka);Pohon.csv
+Skrtici_klapka_hrdlo;;dz;40.0;;;;CHYBI_V_MODELU;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html;Pohon.csv

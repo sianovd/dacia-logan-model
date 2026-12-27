@@ -1,0 +1,24 @@
+objekt;rozmer;hodnota_mm;tolerance_mm;zdroj;poznamka
+Pneu_PL;cy;746.5;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;levé přední kolo = polovina předního rozchodu sedanu 2014
+Pneu_PP;cy;-746.5;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;pravé přední kolo
+Pneu_ZL;cy;738;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;levé zadní kolo
+Pneu_ZP;cy;-738;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;pravé zadní kolo
+Pneu_*;dz;621.5;5;výpočet z rozměru 185/65 R15 (registr; https://tirewheelguide.com/sizes/dacia/logan/2014/): 15×25,4 + 2×0,65×185;vnější průměr nového pneu
+Pneu_*;dy;185;12;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T na ráfku 15x6 ET40);šířka profilu; na ráfku 6J se boky mírně vyboulí, proto tolerance 12
+Brzdovy_kotouc_PL;ymax;786.5;3;výpočet: 1493/2 (largus.fr) + ET40 (https://tirewheelguide.com/sizes/dacia/logan/2014/ 15x6 ET40 4x100 DIA 60.1);vnější čelo klobouku kotouče = dosedací plocha disku kola
+Brzdovy_kotouc_PP;ymin;-786.5;3;výpočet: 1493/2 + ET40 (largus.fr, tirewheelguide.com);zrcadlově
+Brzdovy_buben_ZL;ymax;778;3;výpočet: 1476/2 (largus.fr) + ET40 (tirewheelguide.com);vnější čelo bubnu = dosedací plocha disku kola
+Brzdovy_buben_ZP;ymin;-778;3;výpočet: 1476/2 + ET40 (largus.fr, tirewheelguide.com);zrcadlově
+# sedan (MCV II 1.2 ma 258x22, viz L3_ZadekBrzdyKola.csv): Brzdovy_kotouc_*;dx;259;3;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21: 259 x 20,6, výška 41, min. 17,7, větraný);LOGAN II 1.2 55 kW od 10/12; od 06/2016 katalog uvádí 258 x 22 (09.C285.11) – na autě ověřit
+# sedan (MCV II 1.2 ma 258x22, viz L3_ZadekBrzdyKola.csv): Brzdovy_kotouc_*;dz;259;3;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21);průměr kotouče
+# sedan (MCV II 1.2 ma 258x22, viz L3_ZadekBrzdyKola.csv): Brzdovy_kotouc_*;dy;41;3;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21 Height 41);celková výška kotouče s kloboukem; třecí část 20,6
+Desticka_*;dy;18;2;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);tloušťka destičky s nosnou deskou
+# sedan (MCV II ma buben 9", viz L3_ZadekBrzdyKola.csv): Brzdovy_buben_*;dx;234;4;https://spareto.com/products/delphi-brake-drum/bfr624 (vnitřní 203, vnější 234, celková výška 76, s ložiskem, 4x100);vnější průměr bubnu
+# sedan (MCV II ma buben 9", viz L3_ZadekBrzdyKola.csv): Brzdovy_buben_*;dz;234;4;https://spareto.com/products/delphi-brake-drum/bfr624;vnější průměr bubnu
+# sedan (MCV II ma buben 9", viz L3_ZadekBrzdyKola.csv): Brzdovy_buben_*;dy;76;4;https://spareto.com/products/delphi-brake-drum/bfr624 (Total brake drum height 76);celková výška bubnu (s nábojem ložiska)
+# sedan (MCV II ma buben 9", viz L3_ZadekBrzdyKola.csv): Celist_*;dy;38;2;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000114211-1 (S 68 525 Bosch: 203 x 38);šířka čelisti; vnitřní průměr bubnu 203
+Tlumic_predni_*;dx;45;3;https://spareto.com/products/trw-shock-absorber/jgm1152t (přední tlumič Logan 2012-: průměr 45, délky 350/503, pístnice 20, nahoře čep);průměr pouzdra; osa stojky je v modelu nakloněná jen napříč, proto dx = průměr
+Pistnice_predni_*;dx;20;2;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);průměr pístnice
+Tlumic_zadni_*;dx;38;3;https://spareto.com/products/trw-shock-absorber/jgt1340t (zadní tlumič Logan 2012-: průměr 38, délky 362/607, pístnice 11, nahoře čep, dole oko);průměr tělesa; osa v modelu nakloněná jen napříč
+Pistnice_zadni_*;dx;11;2;https://spareto.com/products/trw-shock-absorber/jgt1340t (Piston rod diameter 11);průměr pístnice
+Spojovaci_tyc_*;dy;211;20;https://spareto.com/products/moog-tie-rod-axle-joint/re-ax-13417 (MOOG RE-AX-13417: délka 211, závity M14x1,5, LOGAN od 2012; motor stránka neuvádí);axiální kloub (vnitřní tyč) bez koncovky; tyč vede skoro napříč, proto dy ≈ délka; jiné značky 193–211

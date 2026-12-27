@@ -1,0 +1,8 @@
+objekt;rozmer;hodnota_mm;tolerance_mm;zdroj;poznamka
+OBD_zasuvka;cy;-300;250;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (The OBD II connector is located on the passenger side / at the bottom of the glove box);strana spolujezdce (-Y) na dne odkladaci schranky; poloha schranky je odhad, proto velka tolerance
+OBD_zasuvka;cz;610;80;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (at the bottom of the glove box);vyska dna schranky je odhad (Z 0.62)
+OBD_zasuvka;zmax;612;20;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (at the bottom of the glove box);celo zasuvky v urovni dna schranky (Z 0.614..0.626), ne nad nim
+LPG_prepinac;cy;0;120;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (Poste de conduite direction a gauche: 25 Frein a main, 26 Commande GPL, 27 Levier de vitesses);na konzole tunelu mezi pakou rucni brzdy a radici pakou; strana odhad
+LPG_prepinac;cx;-1300;150;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (legenda 25-26-27: mezi rucni brzdou a radici pakou);mezi hlavici radici paky (X -1.20) a pakou rucni brzdy (X -1.50..-1.86), poloha obou paku odhad
+Dvirka_pojistkove_skrine;cy;650;150;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 1.43: 38 Trappe a fusibles je posledni polozka legendy u vnejsiho konce palubky na strane ridice; u pravostranneho rizeni 12 Trappe na opacnem konci);strana ridice (+Y), vnejsi konec palubni desky; presna poloha odhad
+Pedal_plynu;cy;300;60;ROZHRANI.md (pedal near (-0.95, 0.30, 0.40));slapka v miste rozhrani; Y modulu i slapky

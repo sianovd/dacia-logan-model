@@ -1,0 +1,47 @@
+objekt;system;rozmer;reference_mm;model_mm;rozdil_mm;rozdil_pct;stav;zdroj;soubor
+Pneu_PL;Kola;cy;746.5;746.5;0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;Podvozek.csv
+Pneu_PP;Kola;cy;-746.5;-746.5;-0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;Podvozek.csv
+Pneu_ZL;Kola;cy;738.0;738.0;-0.0;-0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;Podvozek.csv
+Pneu_ZP;Kola;cy;-738.0;-738.0;0.0;-0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;Podvozek.csv
+Pneu_PL;Kola;dz;621.5;621.5;0.0;0.0;OK;výpočet z rozměru 185/65 R15 (registr;Podvozek.csv
+Pneu_PP;Kola;dz;621.5;621.5;0.0;0.0;OK;výpočet z rozměru 185/65 R15 (registr;Podvozek.csv
+Pneu_ZL;Kola;dz;621.5;621.5;0.0;0.0;OK;výpočet z rozměru 185/65 R15 (registr;Podvozek.csv
+Pneu_ZP;Kola;dz;621.5;621.5;0.0;0.0;OK;výpočet z rozměru 185/65 R15 (registr;Podvozek.csv
+Pneu_PL;Kola;dy;185.0;185.0;-0.0;-0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T na ráfku 15x6 ET40);Podvozek.csv
+Pneu_PP;Kola;dy;185.0;185.0;-0.0;-0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T na ráfku 15x6 ET40);Podvozek.csv
+Pneu_ZL;Kola;dy;185.0;185.0;0.0;0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T na ráfku 15x6 ET40);Podvozek.csv
+Pneu_ZP;Kola;dy;185.0;185.0;0.0;0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T na ráfku 15x6 ET40);Podvozek.csv
+Brzdovy_kotouc_PL;Brzdy;ymax;786.5;786.5;-0.0;-0.0;OK;výpočet: 1493/2 (largus.fr) + ET40 (https://tirewheelguide.com/sizes/dacia/logan/2014/ 15x6 ET40 4x100 DIA 60.1);Podvozek.csv
+Brzdovy_kotouc_PP;Brzdy;ymin;-786.5;-786.5;0.0;-0.0;OK;výpočet: 1493/2 + ET40 (largus.fr, tirewheelguide.com);Podvozek.csv
+Brzdovy_buben_ZL;Brzdy;ymax;778.0;778.0;-0.0;-0.0;OK;výpočet: 1476/2 (largus.fr) + ET40 (tirewheelguide.com);Podvozek.csv
+Brzdovy_buben_ZP;Brzdy;ymin;-778.0;-778.0;0.0;-0.0;OK;výpočet: 1476/2 + ET40 (largus.fr, tirewheelguide.com);Podvozek.csv
+Brzdovy_kotouc_PL;Brzdy;dx;259.0;240.0;-19.0;-7.3;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21: 259 x 20,6, výška 41, min. 17,7, větraný);Podvozek.csv
+Brzdovy_kotouc_PP;Brzdy;dx;259.0;240.0;-19.0;-7.3;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21: 259 x 20,6, výška 41, min. 17,7, větraný);Podvozek.csv
+Brzdovy_kotouc_PL;Brzdy;dz;259.0;240.0;-19.0;-7.3;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21);Podvozek.csv
+Brzdovy_kotouc_PP;Brzdy;dz;259.0;240.0;-19.0;-7.3;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21);Podvozek.csv
+Brzdovy_kotouc_PL;Brzdy;dy;41.0;30.0;-11.0;-26.8;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21 Height 41);Podvozek.csv
+Brzdovy_kotouc_PP;Brzdy;dy;41.0;30.0;-11.0;-26.8;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21 Height 41);Podvozek.csv
+Desticka_vnejsi_PL;Brzdy;dy;18.0;15.0;-3.0;-16.7;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Podvozek.csv
+Desticka_vnejsi_PP;Brzdy;dy;18.0;15.0;-3.0;-16.7;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Podvozek.csv
+Desticka_vnitrni_PL;Brzdy;dy;18.0;15.0;-3.0;-16.7;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Podvozek.csv
+Desticka_vnitrni_PP;Brzdy;dy;18.0;15.0;-3.0;-16.7;ODCHYLKA;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Podvozek.csv
+Brzdovy_buben_ZL;Brzdy;dx;234.0;230.0;-4.0;-1.7;OK;https://spareto.com/products/delphi-brake-drum/bfr624 (vnitřní 203, vnější 234, celková výška 76, s ložiskem, 4x100);Podvozek.csv
+Brzdovy_buben_ZP;Brzdy;dx;234.0;230.0;-4.0;-1.7;OK;https://spareto.com/products/delphi-brake-drum/bfr624 (vnitřní 203, vnější 234, celková výška 76, s ložiskem, 4x100);Podvozek.csv
+Brzdovy_buben_ZL;Brzdy;dz;234.0;230.0;-4.0;-1.7;OK;https://spareto.com/products/delphi-brake-drum/bfr624;Podvozek.csv
+Brzdovy_buben_ZP;Brzdy;dz;234.0;230.0;-4.0;-1.7;OK;https://spareto.com/products/delphi-brake-drum/bfr624;Podvozek.csv
+Brzdovy_buben_ZL;Brzdy;dy;76.0;60.0;-16.0;-21.1;ODCHYLKA;https://spareto.com/products/delphi-brake-drum/bfr624 (Total brake drum height 76);Podvozek.csv
+Brzdovy_buben_ZP;Brzdy;dy;76.0;60.0;-16.0;-21.1;ODCHYLKA;https://spareto.com/products/delphi-brake-drum/bfr624 (Total brake drum height 76);Podvozek.csv
+Celist_predni_ZL;Brzdy;dy;38.0;40.0;2.0;5.3;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000114211-1 (S 68 525 Bosch: 203 x 38);Podvozek.csv
+Celist_predni_ZP;Brzdy;dy;38.0;40.0;2.0;5.3;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000114211-1 (S 68 525 Bosch: 203 x 38);Podvozek.csv
+Celist_zadni_ZL;Brzdy;dy;38.0;40.0;2.0;5.3;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000114211-1 (S 68 525 Bosch: 203 x 38);Podvozek.csv
+Celist_zadni_ZP;Brzdy;dy;38.0;40.0;2.0;5.3;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000114211-1 (S 68 525 Bosch: 203 x 38);Podvozek.csv
+Tlumic_predni_PL;Predni_naprava;dx;45.0;56.0;11.0;24.4;ODCHYLKA;https://spareto.com/products/trw-shock-absorber/jgm1152t (přední tlumič Logan 2012-: průměr 45, délky 350/503, pístnice 20, nahoře čep);Podvozek.csv
+Tlumic_predni_PP;Predni_naprava;dx;45.0;56.0;11.0;24.4;ODCHYLKA;https://spareto.com/products/trw-shock-absorber/jgm1152t (přední tlumič Logan 2012-: průměr 45, délky 350/503, pístnice 20, nahoře čep);Podvozek.csv
+Pistnice_predni_PL;Predni_naprava;dx;20.0;22.0;2.0;10.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);Podvozek.csv
+Pistnice_predni_PP;Predni_naprava;dx;20.0;22.0;2.0;10.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);Podvozek.csv
+Tlumic_zadni_L;Zadni_naprava;dx;38.0;44.0;6.0;15.8;ODCHYLKA;https://spareto.com/products/trw-shock-absorber/jgt1340t (zadní tlumič Logan 2012-: průměr 38, délky 362/607, pístnice 11, nahoře čep, dole oko);Podvozek.csv
+Tlumic_zadni_P;Zadni_naprava;dx;38.0;44.0;6.0;15.8;ODCHYLKA;https://spareto.com/products/trw-shock-absorber/jgt1340t (zadní tlumič Logan 2012-: průměr 38, délky 362/607, pístnice 11, nahoře čep, dole oko);Podvozek.csv
+Pistnice_zadni_L;Zadni_naprava;dx;11.0;16.0;5.0;45.5;ODCHYLKA;https://spareto.com/products/trw-shock-absorber/jgt1340t (Piston rod diameter 11);Podvozek.csv
+Pistnice_zadni_P;Zadni_naprava;dx;11.0;16.0;5.0;45.5;ODCHYLKA;https://spareto.com/products/trw-shock-absorber/jgt1340t (Piston rod diameter 11);Podvozek.csv
+Spojovaci_tyc_PL;Rizeni;dy;211.0;191.8;-19.2;-9.1;OK;https://spareto.com/products/moog-tie-rod-axle-joint/re-ax-13417 (MOOG RE-AX-13417: délka 211, závity M14x1,5, LOGAN II 1.2 od 10/2012);Podvozek.csv
+Spojovaci_tyc_PP;Rizeni;dy;211.0;191.8;-19.2;-9.1;OK;https://spareto.com/products/moog-tie-rod-axle-joint/re-ax-13417 (MOOG RE-AX-13417: délka 211, závity M14x1,5, LOGAN II 1.2 od 10/2012);Podvozek.csv

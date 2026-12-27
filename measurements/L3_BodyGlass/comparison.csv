@@ -1,0 +1,33 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+@Body;Body;dx;4494.0;4489.2;-4.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): length 4.494;L3_BodyGlass.csv
+@Body;Body;xmax;818.0;815.2;-2.8;-0.3;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): front overhang 0.818;L3_BodyGlass.csv
+@Body;Body;xmin;-3676.0;-3674.0;2.0;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): wheelbase 2.634 + rear overhang 1.042;L3_BodyGlass.csv
+@Body;Body;dy;1994.0;2007.9;13.9;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): width with mirrors 1.994;L3_BodyGlass.csv
+@Body;Body;zmax;1550.0;1549.2;-0.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.550 with roof rails;L3_BodyGlass.csv
+Roof;Body;zmax;1519.0;1519.0;0.0;0.0;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.519 without roof rails;L3_BodyGlass.csv
+Roof_carrier_L;Body;zmax;1550.0;1549.2;-0.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.550 with roof rails;L3_BodyGlass.csv
+Roof_carrier_R;Body;zmax;1550.0;1549.2;-0.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.550 with roof rails;L3_BodyGlass.csv
+Mirror_L;Body;ymax;997.0;1004.0;7.0;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): width with mirrors 1.994 / 2;L3_BodyGlass.csv
+Mirror_R;Body;ymin;-997.0;-1004.0;-7.0;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): width with mirrors 1.994 / 2;L3_BodyGlass.csv
+Door_front_L;Body;ymax;866.0;866.5;0.5;0.1;OK;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);L3_BodyGlass.csv
+Door_front_R;Body;ymin;-866.0;-866.5;-0.5;0.1;OK;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);L3_BodyGlass.csv
+Bumper_front;Body;xmax;818.0;815.2;-2.8;-0.3;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): front overhang 0.818;L3_BodyGlass.csv
+Bumper_rear;Body;xmin;-3676.0;-3674.0;2.0;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): 2,634 + 1,042;L3_BodyGlass.csv
+Wiper_blade_driver;Glass;dy;560.0;560.0;0.0;0.0;OK;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Driver Side 560 mm);L3_BodyGlass.csv
+Wiper_blade_passenger;Glass;dy;510.0;510.0;-0.0;-0.0;OK;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Passenger Side 510 mm);L3_BodyGlass.csv
+Wiper_blade_rear;Glass;dy;290.0;290.0;-0.0;-0.0;OK;https://www.halfords.ie/motoring/wiper-blades/bosch-h840-wiper-blade---single-238183.html (Bosch H840 290 mm, Logan MCV II);L3_BodyGlass.csv
+Well_spare_wheel;Body;cx;-3200.0;-3200.0;-0.0;0.0;OK;INTERFACES.md (spare-wheel well centre -3.20/0);L3_BodyGlass.csv
+Load_sill;Body;zmax;600.0;600.0;0.0;0.0;OK;https://www.cars-data.com (Dacia Logan MCV 2013: loading sill height 600 mm);L3_BodyGlass.csv
+Tailgate;Body;zmin;606.0;606.0;0.0;0.0;OK;https://www.cars-data.com (sill 600 mm) + renaultbook fifth door/bumper gap 6 mm;L3_BodyGlass.csv
+Door_front_L;Body;xmax;-415.0;-415.2;-0.2;0.1;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): front edge of the front door px 1300;L3_BodyGlass.csv
+Door_rear_L;Body;xmin;-2504.0;-2503.9;0.1;-0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): rear edge of the rear door along the wheel arch;L3_BodyGlass.csv
+Pillar_A_L;Body;xmax;-190.0;-190.0;0.0;-0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): foot of the A-pillar at the windscreen;L3_BodyGlass.csv
+Glass_windscreen;Glass;xmax;-215.0;-215.0;-0.0;0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): lower edge of the windscreen;L3_BodyGlass.csv
+Glass_windscreen;Glass;zmax;1450.0;1450.0;0.0;0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): upper edge of the windscreen (roof ramp);L3_BodyGlass.csv
+Sill_L;Body;zmin;268.0;268.0;0.0;0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): lower edge of the sill;L3_BodyGlass.csv
+Bumper_front;Body;zmin;212.0;212.4;0.4;0.2;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): lower edge of the front bumper;L3_BodyGlass.csv
+Bumper_rear;Body;zmax;654.0;653.7;-0.3;-0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): upper edge of the rear bumper at the lamps (Z 0.655);L3_BodyGlass.csv
+Tower_damper_front_L;Body;cy;561.0;561.0;-0.0;-0.0;OK;INTERFACES.md + FrontAxle_L3 (top mount Y 0.561);L3_BodyGlass.csv
+Tower_damper_front_L;Body;zmax;887.0;887.0;-0.0;-0.0;OK;INTERFACES.md + FrontAxle_L3 (top mount Z 0.879, plate 8 mm);L3_BodyGlass.csv
+Mounting_damper_rear_L;Body;cx;-2709.0;-2709.0;-0.0;0.0;OK;RearBrakesWheels_L3 (damper top nut X -2.709);L3_BodyGlass.csv
+Mounting_damper_rear_L;Body;zmax;699.0;699.0;0.0;0.0;OK;RearBrakesWheels_L3 (nut at Z 0.700);L3_BodyGlass.csv

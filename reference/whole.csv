@@ -1,0 +1,4 @@
+object;dimension;value_mm;tolerance_mm;source;note
+@Dacia_Logan;dx;4494;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3, p. 6.8, Logan MCV: 0,818 + 2,634 + 1,042 = 4,494);overall length of the MCV II estate; Top Gear MCV 1.2 16V gives 4492
+@Dacia_Logan;dy;1994;20;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3, p. 6.8: 1,994);width including mirrors (the mirrors are in the model)
+@Dacia_Logan;dz;1550;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3, p. 6.8: 1,550 a vide, avec barres de toit);height with roof rails (they are in the model); without rails 1519; whether the car has them is not verified

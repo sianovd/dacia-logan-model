@@ -1,0 +1,45 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+Tyre_FL;Wheels;cy;746.5;746.5;0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;L3_RearBrakesWheels.csv
+Tyre_FR;Wheels;cy;-746.5;-746.5;-0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;L3_RearBrakesWheels.csv
+Tyre_RL;Wheels;cy;738.0;738.0;0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;L3_RearBrakesWheels.csv
+Tyre_RR;Wheels;cy;-738.0;-738.0;-0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;L3_RearBrakesWheels.csv
+Tyre_FL;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_FR;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RL;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RR;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_FL;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_FR;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RL;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RR;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Wheel_rim_FL;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Wheel_rim_FR;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Wheel_rim_RL;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Wheel_rim_RR;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;ymax;786.5;786.5;-0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40 from wheel centre 746.5 → wheel mounting face = outer face of the disc hat;L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;ymin;-786.5;-786.5;0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40;L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;dx;258.0;258.0;0.0;0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;dx;258.0;258.0;0.0;0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;dz;258.0;258.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;dz;258.0;258.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;dy;44.0;44.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;dy;44.0;44.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_drum_RL;Brakes;ymax;778.0;778.0;-0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40 from rear wheel centre 738;L3_RearBrakesWheels.csv
+Brake_drum_RR;Brakes;ymin;-778.0;-778.0;0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40;L3_RearBrakesWheels.csv
+Brake_drum_RL;Brakes;dx;261.0;261.0;-0.0;-0.0;OK;https://spareto.com/products/blue-print-brake-drum/adbp470023 (outer diameter 261);L3_RearBrakesWheels.csv
+Brake_drum_RR;Brakes;dx;261.0;261.0;-0.0;-0.0;OK;https://spareto.com/products/blue-print-brake-drum/adbp470023 (outer diameter 261);L3_RearBrakesWheels.csv
+Brake_drum_RL;Brakes;dy;89.0;89.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (14.E312.60: overall height 89);L3_RearBrakesWheels.csv
+Brake_drum_RR;Brakes;dy;89.0;89.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (14.E312.60: overall height 89);L3_RearBrakesWheels.csv
+Brake_shoe_front_RL;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_shoe_front_RR;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_shoe_rear_RL;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_shoe_rear_RR;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_pad_inner_FL;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Brake_pad_inner_FR;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Brake_pad_outer_FL;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Brake_pad_outer_FR;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Damper_rod_rear_L;Rear_axle;dx;11.0;11.0;0.0;0.0;OK;https://spareto.com/products/monroe-shock-absorber/g1137 (piston rod 11);L3_RearBrakesWheels.csv
+Damper_rod_rear_R;Rear_axle;dx;11.0;11.0;0.0;0.0;OK;https://spareto.com/products/monroe-shock-absorber/g1137 (piston rod 11);L3_RearBrakesWheels.csv
+Spring_rear_L;Rear_axle;dx;104.0;104.0;-0.0;-0.0;OK;https://spareto.com/products/kyb-coil-spring/ra5380 (outer diameter 103-104);L3_RearBrakesWheels.csv
+Spring_rear_R;Rear_axle;dx;104.0;104.0;-0.0;-0.0;OK;https://spareto.com/products/kyb-coil-spring/ra5380 (outer diameter 103-104);L3_RearBrakesWheels.csv
+Brake_booster;Brakes;cx;-450.0;-450.0;0.0;-0.0;OK;INTERFACES.md (servo centre);L3_RearBrakesWheels.csv
+Brake_booster;Brakes;cz;720.0;720.0;0.0;0.0;OK;INTERFACES.md (servo centre);L3_RearBrakesWheels.csv

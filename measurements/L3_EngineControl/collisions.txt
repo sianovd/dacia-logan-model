@@ -1,0 +1,132 @@
+# Collisions of Engine_control L3 with the other systems (BVH, dacia-logan.blend)
+Cable_lambda_upper x Exhaust_manifold.001 (Exhaust): 14 intersection(s)
+Connector_valve_canister x Valve_breather_canister.001 (Fuel_Intake): 12 intersection(s)
+Connector_injector_1 x Injector_1_socket (Fuel_Intake): 8 intersection(s)
+Connector_injector_2 x Injector_2_socket (Fuel_Intake): 8 intersection(s)
+Connector_injector_3 x Injector_3_socket (Fuel_Intake): 8 intersection(s)
+Connector_injector_4 x Injector_4_socket (Fuel_Intake): 8 intersection(s)
+Lambda_lower x Exhaust_bung_lambda_lower (Exhaust): 34 intersection(s)
+Lambda_upper x Exhaust_manifold.001 (Exhaust): 70 intersection(s)
+Lambda_upper x Exhaust_bung_lambda_upper (Exhaust): 26 intersection(s)
+Lambda_upper x Flange_catalyst.001 (Exhaust): 30 intersection(s)
+Fuse_Ef11 x Fusebox_engine.001 (Electrics): 4 intersection(s)
+Fuse_Ef11 x Socket_fuse_Ef11 (Electrics): 5 intersection(s)
+Fuse_Ef13 x Fusebox_engine.001 (Electrics): 4 intersection(s)
+Fuse_Ef13 x Socket_fuse_Ef13 (Electrics): 5 intersection(s)
+EC_Ground_point_MAR x Side_member_front_R.001 (Body): 26 intersection(s)
+EC_Ground_point_MAS x Side_member_front_L.001 (Body): 26 intersection(s)
+EC_Bolt_MAP x Intake_plenum.001 (Fuel_Intake): 12 intersection(s)
+EC_Bolt_throttle_body_1 x Intake_plenum.001 (Fuel_Intake): 12 intersection(s)
+EC_Bolt_throttle_body_3 x Intake_plenum.001 (Fuel_Intake): 12 intersection(s)
+Relay_pump_Er3 x Fusebox_engine.001 (Electrics): 4 intersection(s)
+Relay_pump_Er3 x Socket_relay_Er3 (Electrics): 6 intersection(s)
+Relay_main_Er5 x Fusebox_engine.001 (Electrics): 4 intersection(s)
+Relay_main_Er5 x Socket_relay_Er5 (Electrics): 5 intersection(s)
+Throttle_body x Air_filter_outlet.001 (Fuel_Intake): 26 intersection(s)
+Throttle_body_neck x Air_filter_outlet.001 (Fuel_Intake): 42 intersection(s)
+Sensor_knock x Cylinder_block.001 (Engine): 16 intersection(s)
+Sensor_speed x Gearbox_JH3.001 (Clutch_Gearbox): 30 intersection(s)
+Sensor_temperature_fluid x Water_chamber_thermostat.001 (Cooling): 96 intersection(s)
+Sensor_temperature_fluid x Ignition_coil.001 (Ignition): 6 intersection(s)
+Sensor_temperature_air x Intake_plenum.001 (Fuel_Intake): 104 intersection(s)
+Sensor_pressure_oil x Cylinder_block.001 (Engine): 16 intersection(s)
+Sensor_pressure_intake x Intake_plenum.001 (Fuel_Intake): 20 intersection(s)
+Harness_OBD x OBD_socket.001 (Interior): 49 intersection(s)
+Harness_to_temperature_fluid x Ignition_coil.001 (Ignition): 48 intersection(s)
+Harness_fuel_pump x Floor_rear.001 (Body): 8 intersection(s)
+
+# Within the package (intended: connector in its socket, cable in its sensor)
+ECU x Connector_ECU_A
+ECU x Connector_ECU_B
+ECU x EC_ECU_bracket
+ECU x EC_ECU_nut_1
+ECU x EC_ECU_nut_2
+Cable_lambda_lower x Connector_lambda_lower
+Cable_lambda_lower x Lambda_lower
+Cable_lambda_upper x Connector_lambda_upper
+Cable_lambda_upper x Lambda_upper
+Cable_lambda_upper x EC_Clamp_cable_lambda_upper
+Cable_lambda_upper x Harness_to_lambda_upper
+Cable_lambda_upper x Harness_engine_rear
+Cable_sensor_TDC x Connector_sensor_TDC
+Cable_sensor_TDC x Sensor_TDC
+Connector_ECU_A x Harness_engine
+Connector_ECU_B x Harness_to_cabin
+Connector_MAP x Sensor_pressure_intake
+Connector_MAP x Harness_to_MAP
+Connector_knock x Sensor_knock
+Connector_knock x Harness_to_knock
+Connector_lambda_lower x EC_Bracket_connector_lambda_lower
+Connector_lambda_lower x Harness_to_lambda_lower
+Connector_lambda_upper x EC_Bracket_connector_lambda_upper
+Connector_lambda_upper x Harness_to_lambda_upper
+Connector_lambda_upper x Harness_engine_rear
+Connector_speed x Sensor_speed
+Connector_throttle_body x Throttle_body_motor
+Connector_throttle_body x Harness_to_throttle_body
+Connector_sensor_TDC x EC_Bracket_harness_TDC
+Connector_sensor_TDC x Harness_to_sensor_TDC
+Connector_temperature_fluid x Sensor_temperature_fluid
+Connector_temperature_fluid x Harness_to_temperature_fluid
+Connector_temperature_air x Sensor_temperature_air
+Connector_temperature_air x Harness_to_temperature_air
+Connector_pressure_oil x Sensor_pressure_oil
+Connector_pressure_oil x Harness_to_pressure_oil
+Connector_valve_canister x Harness_to_valve_canister
+Connector_injector_1 x EC_Branch_injector_1
+Connector_injector_2 x EC_Branch_injector_2
+Connector_injector_3 x EC_Branch_injector_3
+Connector_injector_4 x EC_Branch_injector_4
+Grommet_bulkhead x Harness_OBD
+Grommet_bulkhead x Harness_to_cabin
+Grommet_bulkhead x Harness_fuel_pump
+Grommet_bulkhead x Harness_pedal_accelerator
+EC_ECU_bracket x EC_ECU_nut_1
+EC_ECU_bracket x EC_ECU_nut_2
+EC_Ground_wire_MAR x Harness_to_valve_canister
+EC_Ground_wire_MAR x Harness_engine
+EC_Ground_wire_MAS x Harness_to_speed
+EC_Ground_wire_MAS x Harness_engine
+EC_Ground_wire_MAS x Harness_engine_rear
+EC_Clamp_harness_1 x Harness_engine
+EC_Clamp_harness_2 x Harness_engine
+EC_Clamp_harness_3 x Harness_to_sensor_TDC
+EC_Clamp_harness_3 x Harness_engine
+EC_Clamp_harness_4 x Harness_engine
+EC_Clamp_harness_5 x Harness_to_MAP
+EC_Clamp_harness_5 x Harness_engine
+EC_Bolt_MAP x Sensor_pressure_intake
+EC_Bolt_throttle_body_1 x Throttle_body
+EC_Bolt_throttle_body_1 x Throttle_body_motor
+EC_Bolt_throttle_body_2 x Throttle_body
+EC_Bolt_throttle_body_3 x Throttle_body
+EC_Bolt_throttle_body_4 x Throttle_body
+EC_Bolt_sensor_TDC_1 x Sensor_TDC
+EC_Bolt_sensor_TDC_2 x Sensor_TDC
+EC_Branch_injector_1 x EC_Branch_injector_2
+EC_Branch_injector_1 x Harness_injector
+EC_Branch_injector_3 x Harness_injector
+EC_Branch_injector_4 x Harness_injector
+Throttle_body x Throttle_body_neck
+Throttle_body x Throttle_body_motor
+Harness_OBD x Harness_to_cabin
+Harness_OBD x Harness_fuel_pump
+Harness_OBD x Harness_pedal_accelerator
+Harness_to_cabin x Harness_fuel_pump
+Harness_to_cabin x Harness_pedal_accelerator
+Harness_to_coil x Harness_engine_rear
+Harness_to_knock x Harness_engine
+Harness_to_lambda_upper x Harness_to_pressure_oil
+Harness_to_lambda_upper x Harness_engine_rear
+Harness_to_speed x Harness_engine
+Harness_to_speed x Harness_engine_rear
+Harness_to_throttle_body x Harness_engine
+Harness_to_throttle_body x Harness_injector
+Harness_to_sensor_TDC x Harness_to_temperature_fluid
+Harness_to_sensor_TDC x Harness_engine
+Harness_to_temperature_fluid x Harness_engine
+Harness_to_pressure_oil x Harness_engine_rear
+Harness_to_valve_canister x Harness_engine
+Harness_engine x Harness_engine_rear
+Harness_engine x Harness_injector
+Harness_fuel_pump x Harness_pedal_accelerator

@@ -1,0 +1,220 @@
+object;system;level;dx_mm;dy_mm;dz_mm;cx_mm;cy_mm;cz_mm;source
+Breather_gearbox;Clutch_Gearbox;2;107;255;226;200;176;651;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Cable_clutch;Clutch_Gearbox;1;833;244;48;-164;339;600;estimate (L1, outline and position from the usual transverse D4F layout)
+Cable_shift_1;Clutch_Gearbox;1;904;290;209;-449;160;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Cable_shift_2;Clutch_Gearbox;1;904;290;209;-449;190;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Differential;Clutch_Gearbox;1;200;180;200;40;300;300;estimate (L1, outline and position from the usual transverse D4F layout)
+Driveshaft_left;Clutch_Gearbox;1;66;284;36;20;540;306;estimate (L1, outline and position from the usual transverse D4F layout)
+Driveshaft_right;Clutch_Gearbox;1;66;881;36;20;-240;306;estimate (L1, outline and position from the usual transverse D4F layout)
+Friction_disc_clutch;Clutch_Gearbox;1;180;8;180;220;135;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Gearbox_JH3;Clutch_Gearbox;1;340;260;300;150;330;390;estimate (L1, outline and position from the usual transverse D4F layout)
+Housing_clutch;Clutch_Gearbox;1;320;100;320;220;150;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Joint_inner_left;Clutch_Gearbox;1;84;80;84;40;440;300;estimate (L1, outline and position from the usual transverse D4F layout)
+Joint_inner_right;Clutch_Gearbox;1;84;80;84;40;160;300;estimate (L1, outline and position from the usual transverse D4F layout)
+Joint_outer_left;Clutch_Gearbox;1;84;80;84;0;640;311;estimate (L1, outline and position from the usual transverse D4F layout)
+Joint_outer_right;Clutch_Gearbox;1;84;80;84;0;-640;311;estimate (L1, outline and position from the usual transverse D4F layout)
+Pressure_plate;Clutch_Gearbox;1;200;20;200;220;150;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Release_fork_clutch;Clutch_Gearbox;1;40;20;40;250;220;560;estimate (L1, outline and position from the usual transverse D4F layout)
+Cap_expansion_tank;Cooling;1;50;50;20;450;-520;730;estimate (L1, outline and position from the usual transverse D4F layout)
+Expansion_tank;Cooling;1;140;160;170;450;-520;635;estimate (L1, outline and position from the usual transverse D4F layout)
+Fan;Cooling;1;40;320;320;630;0;470;estimate (L1, outline and position from the usual transverse D4F layout)
+Fan_cover;Cooling;1;20;500;380;655;0;470;estimate (L1, outline and position from the usual transverse D4F layout)
+Hose_expansion;Cooling;1;12;209;257;450;-340;436;estimate (L1, outline and position from the usual transverse D4F layout)
+Hose_heater_outlet;Cooling;1;774;228;62;-194;5;602;estimate (L1, outline and position from the usual transverse D4F layout)
+Hose_heater_supply;Cooling;1;774;208;62;-194;45;622;estimate (L1, outline and position from the usual transverse D4F layout)
+Hose_lower;Cooling;1;573;75;131;378;-220;349;estimate (L1, outline and position from the usual transverse D4F layout)
+Hose_upper;Cooling;1;389;141;81;474;187;596;estimate (L1, outline and position from the usual transverse D4F layout)
+Radiator;Cooling;2;16;510;398;680;0;470;core 510 x 398 x 16 mm, necks 35 mm: https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Logan II 1.2 from 10.2012)
+Radiator_chamber_left;Cooling;1;30;35;420;680;273;470;estimate (L1, outline and position from the usual transverse D4F layout)
+Radiator_chamber_right;Cooling;1;30;35;420;680;-273;470;estimate (L1, outline and position from the usual transverse D4F layout)
+Water_chamber_thermostat;Cooling;1;100;50;50;240;125;590;https://www.renaultbook.ru/en/Logan/2/power/cooling/snyatie-i-ustanovka-termostata
+Water_pump;Cooling;1;80;25;80;170;-235;500;estimate (L1, outline and position from the usual transverse D4F layout)
+Alternator;Electrics;1;130;130;130;395;-190;420;estimate (L1, outline and position from the usual transverse D4F layout)
+Battery;Electrics;2;207;175;190;524;500;595;"50 Ah / 420 A, 207 x 175 x 190 mm (L1): https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/and3and1f8731c.pdf (figure from a search result; the S&S version is 60 Ah 242 mm); on the left next to the fuse box: https://fuseandrelay.com/?p=2606"
+Cable_alternator;Electrics;1;25;264;78;402;-28;457;estimate (L1, outline and position from the usual transverse D4F layout)
+Cable_battery_minus;Electrics;2;47;81;196;432;585;617;https://www.renaultbook.ru/en/Logan/2/electrics/device/perechen-soedineniy-s-massoy
+Cable_starter;Electrics;1;91;391;316;411;260;556;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-startera-dvigatel-d4f-1-2-l
+Fusebox_cabin;Electrics;1;60;160;150;-870;580;625;estimate (L1, outline and position from the usual transverse D4F layout)
+Fusebox_engine;Electrics;2;130;160;100;345;500;630;https://fuseandrelay.com/?p=2606
+Ground_point_MHD;Electrics;2;30;10;40;485;600;450;https://www.renaultbook.ru/en/Logan/2/electrics/device/perechen-soedineniy-s-massoy
+Ground_strap_engine;Electrics;2;191;405;61;390;400;475;https://www.renaultbook.ru/en/Logan/2/electrics/device/perechen-soedineniy-s-massoy
+Ground_strap_gearbox;Electrics;1;52;144;21;80;520;505;estimate (L1, outline and position from the usual transverse D4F layout)
+Starter;Electrics;1;80;140;80;370;30;330;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-startera-dvigatel-d4f-1-2-l
+Starter_solenoid;Electrics;1;44;70;44;370;65;385;estimate (L1, outline and position from the usual transverse D4F layout)
+Terminal_minus;Electrics;1;24;24;20;450;550;700;estimate (L1, outline and position from the usual transverse D4F layout)
+Terminal_plus;Electrics;1;24;24;20;450;450;700;estimate (L1, outline and position from the usual transverse D4F layout)
+Accessory_belt;Engine;1;198;10;219;286;-270;445;estimate (L1, outline and position from the usual transverse D4F layout)
+Breather_crankcase;Engine;2;70;45;35;271;67;750;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-katushki-zazhiganiya-dvigatelya-d4f-1-2-l
+Cover_timing;Engine;1;220;35;380;220;-233;520;https://www.motorreviewer.com/engine.php?engine_id=47
+Cylinder_block;Engine;1;210;315;250;220;-58;465;"https://www.motorreviewer.com/engine.php?engine_id=47 (cast-iron block, SOHC 16V); https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8); block dimensions estimated"
+Cylinder_bore_1;Engine;2;69;69;120;220;56;530;"bore 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; cylinder spacing estimated"
+Cylinder_bore_2;Engine;2;69;69;120;220;-20;530;"bore 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; cylinder spacing estimated"
+Cylinder_bore_3;Engine;2;69;69;120;220;-95;530;"bore 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; cylinder spacing estimated"
+Cylinder_bore_4;Engine;2;69;69;120;220;-171;530;"bore 69 mm: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; cylinder spacing estimated"
+Cylinder_head;Engine;1;200;305;100;220;-58;640;https://www.motorreviewer.com/engine.php?engine_id=47
+Dipstick_oil;Engine;2;127;40;370;389;-145;584;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii
+Dipstick_oil_grip;Engine;1;28;28;20;455;-160;775;estimate (L1, outline and position from the usual transverse D4F layout)
+Drain_bolt;Engine;1;18;18;12;250;-60;255;estimate (L1, outline and position from the usual transverse D4F layout)
+Flywheel;Engine;1;280;20;280;220;115;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Label_engine;Engine;2;3;50;20;326;25;480;https://www.renaultbook.ru/en/Logan/2/power/petrol-1-2/obschie-svedeniya-o-benzinovom-dvigatele-1-2-l
+Link_engine_rear;Engine;1;266;30;88;-10;80;250;estimate (L1, outline and position from the usual transverse D4F layout)
+Mount_engine_right;Engine;1;80;80;60;250;-320;650;estimate (L1, outline and position from the usual transverse D4F layout)
+Mount_gearbox_left;Engine;1;80;80;60;150;460;570;estimate (L1, outline and position from the usual transverse D4F layout)
+Oil_filler_neck;Engine;1;40;40;40;280;-150;750;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Oil_filter;Engine;1;80;76;76;365;-80;450;estimate (L1, outline and position from the usual transverse D4F layout)
+Oil_sump;Engine;1;175;280;80;222;-60;300;estimate (L1, outline and position from the usual transverse D4F layout)
+Pulley_crankshaft;Engine;1;120;20;120;220;-265;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Rocker_cover;Engine;2;180;295;50;220;-58;715;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Spark_plug_well_1;Engine;1;32;32;10;220;56;736;estimate (L1, outline and position from the usual transverse D4F layout)
+Spark_plug_well_2;Engine;1;32;32;10;220;-20;736;estimate (L1, outline and position from the usual transverse D4F layout)
+Spark_plug_well_3;Engine;1;32;32;10;220;-95;736;estimate (L1, outline and position from the usual transverse D4F layout)
+Spark_plug_well_4;Engine;1;32;32;10;220;-171;736;estimate (L1, outline and position from the usual transverse D4F layout)
+Cable_lambda_lower;Engine_control;1;46;144;174;-20;50;465;estimate (L1, outline and position from the usual transverse D4F layout)
+Cable_lambda_upper;Engine_control;1;16;11;166;95;-133;622;estimate (L1, outline and position from the usual transverse D4F layout)
+Cable_sensor_TDC;Engine_control;1;19;6;19;363;120;543;estimate (L1, outline and position from the usual transverse D4F layout)
+Connector_ECU_A;Engine_control;1;60;35;30;125;580;745;https://www.renaultbook.ru/en/Logan/2/power/fuel/block-upravleniya-dvigatelem
+Connector_ECU_B;Engine_control;1;60;35;30;205;580;745;https://www.renaultbook.ru/en/Logan/2/power/fuel/block-upravleniya-dvigatelem
+Connector_MAP;Engine_control;1;20;15;15;435;-25;690;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Connector_fuel_pump;Engine_control;1;25;20;12;-2050;190;390;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Connector_injector_1;Engine_control;1;20;20;15;350;71;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Connector_injector_2;Engine_control;1;20;20;15;350;-5;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Connector_injector_3;Engine_control;1;20;20;15;350;-80;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Connector_injector_4;Engine_control;1;20;20;15;350;-156;700;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Connector_knock;Engine_control;1;15;20;20;350;-20;500;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii
+Connector_lambda_lower;Engine_control;1;25;20;20;-40;120;560;estimate (L1, outline and position from the usual transverse D4F layout)
+Connector_lambda_upper;Engine_control;1;25;20;20;90;-130;715;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Connector_pedal_accelerator;Engine_control;1;20;25;15;-930;300;490;estimate (L1, outline and position from the usual transverse D4F layout)
+Connector_pressure_oil;Engine_control;1;12;15;15;357;-20;400;estimate (L1, outline and position from the usual transverse D4F layout)
+Connector_sensor_TDC;Engine_control;1;20;20;20;370;120;560;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-polozheniya-kolenchatogo-vala
+Connector_speed;Engine_control;1;15;20;20;75;400;360;estimate (L1, outline and position from the usual transverse D4F layout)
+Connector_temperature_air;Engine_control;1;18;15;15;440;40;690;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Connector_temperature_fluid;Engine_control;1;15;20;20;320;120;580;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-temperatury-ohlazhdayuschey-zhidkosti
+Connector_throttle_body;Engine_control;1;25;20;20;475;95;675;https://www.renaultbook.ru/en/Logan/2/power/exhaust/drosselnaya-zaslonka
+Connector_valve_canister;Engine_control;1;12;15;15;490;-180;690;estimate (L1, outline and position from the usual transverse D4F layout)
+ECU;Engine_control;1;170;40;180;165;580;640;"https://www.renaultbook.ru/en/Logan/2/power/fuel/block-upravleniya-dvigatelem; position estimate"
+Fuse_Ef11;Engine_control;2;6;20;20;383;510;690;https://fuseandrelay.com/?p=2606
+Fuse_Ef13;Engine_control;2;6;20;20;393;510;690;https://fuseandrelay.com/?p=2606
+Grommet_bulkhead;Engine_control;1;40;60;60;-580;530;810;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_OBD;Engine_control;1;457;835;197;-825;115;715;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_engine;Engine_control;1;387;789;281;308;194;629;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_engine_rear;Engine_control;1;165;575;105;164;137;665;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_fuel_pump;Engine_control;1;1457;427;476;-1325;402;574;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_injector;Engine_control;1;137;325;197;425;-39;616;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_pedal_accelerator;Engine_control;1;326;237;316;-760;415;655;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_MAP;Engine_control;1;62;62;195;463;-53;597;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_cabin;Engine_control;1;789;70;70;-187;555;786;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_coil;Engine_control;1;154;87;39;175;160;726;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_knock;Engine_control;1;143;67;21;420;-50;507;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_lambda_lower;Engine_control;1;146;87;146;29;160;641;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_lambda_upper;Engine_control;1;8;26;23;90;-140;720;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_pressure_oil;Engine_control;1;137;186;98;425;-110;456;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_sensor_TDC;Engine_control;1;38;103;21;355;170;577;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-polozheniya-kolenchatogo-vala
+Harness_to_speed;Engine_control;1;169;28;255;156;410;497;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_temperature_air;Engine_control;1;57;86;175;465;81;607;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_temperature_fluid;Engine_control;1;28;103;21;330;170;587;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_throttle_body;Engine_control;1;22;32;150;483;108;594;estimate (L1, outline and position from the usual transverse D4F layout)
+Harness_to_valve_canister;Engine_control;1;8;26;184;490;-191;592;estimate (L1, outline and position from the usual transverse D4F layout)
+Lambda_lower;Engine_control;1;50;54;49;18;-40;362;D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l
+Lambda_upper;Engine_control;1;32;45;60;83;-115;515;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l; D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Relay_main_Er5;Engine_control;2;30;30;30;315;475;695;https://fuseandrelay.com/?p=2606
+Relay_pump_Er3;Engine_control;2;30;30;30;355;475;695;https://fuseandrelay.com/?p=2606
+Sensor_TDC;Engine_control;1;34;18;34;344;120;524;"https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-polozheniya-kolenchatogo-vala; D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Sensor_knock;Engine_control;2;20;30;30;335;-20;470;"https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii; D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Sensor_pressure_intake;Engine_control;2;30;30;20;435;-25;670;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor; D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Sensor_pressure_oil;Engine_control;1;30;24;24;335;-20;400;D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l
+Sensor_speed;Engine_control;1;40;24;24;100;400;360;estimate (L1, outline and position from the usual transverse D4F layout)
+Sensor_temperature_air;Engine_control;2;16;16;30;440;40;665;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor; D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Sensor_temperature_fluid;Engine_control;1;30;16;16;300;120;580;"https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-temperatury-ohlazhdayuschey-zhidkosti; D4F parts list: https://www.renaultbook.ru/en/Logan/2/power/fuel/komponenty-sistemy-upravleniya-dvigatelem-d4f-1-2-l"
+Throttle_body;Engine_control;2;70;60;70;430;95;600;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/drosselnaya-zaslonka; https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html"
+Throttle_body_motor;Engine_control;2;35;50;40;472;95;640;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html
+Throttle_body_neck;Engine_control;2;40;62;40;430;95;600;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html
+Catalyst;Exhaust;1;110;110;120;60;-60;430;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Exhaust_manifold;Exhaust;2;70;260;120;85;-60;560;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Expansion_chamber;Exhaust;1;400;110;110;-1300;-20;200;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Flange_catalyst;Exhaust;1;120;120;14;65;-60;492;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Front_pipe;Exhaust;1;1166;88;215;-517;-40;285;estimate (L1, outline and position from the usual transverse D4F layout)
+Hanger_1;Exhaust;1;40;12;40;-800;-20;260;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Hanger_2;Exhaust;1;40;12;40;-1600;-30;260;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Hanger_3;Exhaust;1;40;12;40;-3100;-480;380;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Hanger_4;Exhaust;1;40;12;40;-3480;-480;380;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Heat_shield_manifold;Exhaust;1;15;280;150;38;-60;565;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Middle_pipe;Exhaust;1;1576;504;117;-2285;-250;232;estimate (L1, outline and position from the usual transverse D4F layout)
+Rear_silencer;Exhaust;1;450;180;180;-3300;-480;270;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vyhlopnoy-truboprovod
+Tailpipe;Exhaust;1;120;40;38;-3580;-480;220;estimate (L1, outline and position from the usual transverse D4F layout)
+Air_filter_element;Fuel_Intake;1;240;240;40;260;-80;810;estimate (L1, outline and position from the usual transverse D4F layout)
+Air_filter_housing;Fuel_Intake;2;320;280;100;260;-80;810;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_outlet;Fuel_Intake;1;103;156;210;406;115;681;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Canister_vapour;Fuel_Intake;2;100;100;180;550;-660;450;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+Filler_neck_petrol;Fuel_Intake;1;50;40;50;-2950;-840;780;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Filler_pipe_petrol;Fuel_Intake;2;621;631;522;-2656;-522;534;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_filter;Fuel_Intake;1;120;60;60;-1600;-450;220;estimate (L1, outline and position from the usual transverse D4F layout)
+Fuel_line;Fuel_Intake;1;2412;606;483;-847;-151;462;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Fuel_pump_module;Fuel_Intake;2;120;120;50;-2050;150;355;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_rail;Fuel_Intake;2;18;280;17;355;-60;685;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Fuel_tank;Fuel_Intake;2;640;720;100;-2100;110;265;"capacity 50 l: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; shape estimated"
+Fuel_tank_dome;Fuel_Intake;2;400;500;20;-2100;150;324;"capacity 50 l: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; shape estimated"
+Hatch_pump;Fuel_Intake;1;160;160;5;-2050;150;382;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Hose_breather_tank;Fuel_Intake;1;2652;468;105;-775;-430;311;estimate (L1, outline and position from the usual transverse D4F layout)
+Hose_purge;Fuel_Intake;1;98;514;147;505;-405;610;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Hose_vacuum_booster;Fuel_Intake;1;777;282;108;57;186;713;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l
+Injector_1;Fuel_Intake;2;16;16;50;350;56;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_2;Fuel_Intake;2;16;16;50;350;-20;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_3;Fuel_Intake;2;16;16;50;350;-95;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_4;Fuel_Intake;2;16;16;50;350;-171;665;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Intake_inlet_grille;Fuel_Intake;1;20;80;40;720;-120;760;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Intake_plenum;Fuel_Intake;2;70;260;160;435;-70;580;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_runner_1;Fuel_Intake;1;145;34;127;383;56;608;estimate (L1, outline and position from the usual transverse D4F layout)
+Intake_runner_2;Fuel_Intake;1;145;34;127;383;-20;608;estimate (L1, outline and position from the usual transverse D4F layout)
+Intake_runner_3;Fuel_Intake;1;145;34;127;383;-95;608;estimate (L1, outline and position from the usual transverse D4F layout)
+Intake_runner_4;Fuel_Intake;1;145;34;127;383;-171;608;estimate (L1, outline and position from the usual transverse D4F layout)
+Intake_snorkel;Fuel_Intake;2;311;80;106;573;-110;786;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Valve_breather_canister;Fuel_Intake;1;40;30;30;470;-180;690;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+Bracket_HT_lead;Ignition;1;60;20;15;220;-90;748;estimate (L1, outline and position from the usual transverse D4F layout)
+Coil_outlet_1;Ignition;1;16;12;16;220;95;640;estimate (L1, outline and position from the usual transverse D4F layout)
+Coil_outlet_2;Ignition;1;16;12;16;220;95;660;estimate (L1, outline and position from the usual transverse D4F layout)
+Coil_outlet_3;Ignition;1;16;12;16;220;95;680;estimate (L1, outline and position from the usual transverse D4F layout)
+Coil_outlet_4;Ignition;1;16;12;16;220;95;700;estimate (L1, outline and position from the usual transverse D4F layout)
+Connector_coil;Ignition;1;30;20;20;250;120;730;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-katushki-zazhiganiya-dvigatelya-d4f-1-2-l
+HT_boot_1;Ignition;1;22;22;46;220;56;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+HT_boot_2;Ignition;1;22;22;46;220;-20;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+HT_boot_3;Ignition;1;22;22;46;220;-95;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+HT_boot_4;Ignition;1;22;22;46;220;-171;722;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+HT_lead_1;Ignition;1;17;45;113;215;76;696;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+HT_lead_2;Ignition;1;7;118;93;220;39;706;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+HT_lead_3;Ignition;1;17;194;54;225;1;725;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+HT_lead_4;Ignition;1;27;270;74;230;-37;715;https://tutoriels.oscaro.com/Guide/Changing+the+ignition+coil+and+harness+on+Renault+Twingo+1/4425?lang=fr
+Ignition_coil;Ignition;1;100;40;100;220;120;670;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-katushki-zazhiganiya-dvigatelya-d4f-1-2-l
+Spark_plug_1;Ignition;1;12;12;90;220;56;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Spark_plug_2;Ignition;1;12;12;90;220;-20;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Spark_plug_3;Ignition;1;12;12;90;220;-95;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+Spark_plug_4;Ignition;1;12;12;90;220;-171;645;https://www.renaultbook.ru/en/Logan/2/power/electrics/snyatie-i-ustanovka-svechey-zazhiganiya-dvigatel-d4f-1-2-l
+LPG_ECU;LPG;1;120;30;120;260;-585;680;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_breather_cover;LPG;1;63;63;254;-3070;80;327;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_connector_ECU;LPG;1;60;20;20;260;-585;755;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_cover_multivalve;LPG;1;120;120;70;-3090;0;465;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_filler_line;LPG;1;148;744;277;-3020;-431;585;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_filler_neck;LPG;1;36;40;36;-2950;-840;720;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_filter;LPG;1;70;50;50;470;-300;720;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_harness;LPG;1;241;519;116;375;-327;713;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_harness_multivalve;LPG;1;3355;571;367;-1416;-303;440;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_harness_switch;LPG;1;1563;637;337;-520;-270;655;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_hose_cooling_outlet;LPG;1;192;387;98;-211;-251;558;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_hose_cooling_supply;LPG;1;192;446;38;-211;-222;633;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_hose_filter_rail;LPG;1;31;159;113;498;-224;670;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_hose_reducer_filter;LPG;1;507;155;135;190;-370;660;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_line;LPG;1;2876;506;287;-1655;-251;380;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_multivalve;LPG;1;80;80;40;-3090;0;460;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_nozzle_1;LPG;1;10;10;20;400;56;690;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_nozzle_2;LPG;1;10;10;20;400;-20;690;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_nozzle_3;LPG;1;10;10;20;400;-95;690;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_nozzle_4;LPG;1;10;10;20;400;-171;690;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_rail_injectors;LPG;1;40;160;40;490;-70;620;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_reducer;LPG;1;120;120;120;-120;-440;580;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_reducer_sensor_temperature;LPG;1;14;30;14;-120;-380;620;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_sensor_pressure;LPG;1;30;30;30;515;-255;715;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_small_hose_1;LPG;1;93;100;67;446;8;671;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_small_hose_2;LPG;1;93;56;66;446;-45;671;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_small_hose_3;LPG;1;93;11;66;446;-98;671;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_small_hose_4;LPG;1;93;46;66;446;-150;671;estimate (L1, outline and position from the usual transverse D4F layout)
+LPG_solenoid_valve;LPG;1;60;50;60;-230;-485;530;https://lpgtech.ua/assets/uploads/files/42296-Instruktsiya-po-oborudovaniyu-propan-3,4-tsilindra.pdf
+LPG_tank;LPG;2;600;600;210;-3200;0;360;"32 l (usable volume): https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-lpg-17987; in place of the spare wheel: https://www.largus.fr/actualite-automobile/prix-de-la-gamme-dacia-gpl-10218397.html, INTERFACES.md; size estimate"

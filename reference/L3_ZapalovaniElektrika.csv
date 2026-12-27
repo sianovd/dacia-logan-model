@@ -1,7 +1,0 @@
-objekt;rozmer;hodnota_mm;tolerance_mm;zdroj;poznamka
-Baterie;dx;207;5;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf (Dacia OE L1 50 Ah 420 A 207x175x190, Logan II; udaj z vysledku vyhledavani);delka baterie, orientace delkou podel X je odhad
-Baterie;dy;175;5;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;sirka baterie
-Baterie;dz;190;5;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;vyska baterie
-Svicka_zavit_*;dx;12;0.5;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html (NGK LZKAR7B, OE 8200662185, D4F 732/734);zavit M12 x 1,25
-Svicka_zavit_*;dy;12;0.5;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;zavit M12 x 1,25
-Svicka_zavit_*;dz;26.5;0.5;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;delka zavitu (dosah) 26,5 mm

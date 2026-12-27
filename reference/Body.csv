@@ -1,0 +1,25 @@
+object;dimension;value_mm;tolerance_mm;source;note
+@Body;dx;4494;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3 p. 6.8, Logan MCV: length 4.494);overall length of the estate; Top Gear and auto-data 4492
+@Body;xmax;818;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: front overhang 0.818);foremost point ahead of the front axle line; auto-data gives 813
+@Body;xmin;-3676;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: wheelbase 2.634 + rear overhang 1.042);rearmost point behind the front axle line; auto-data gives rear overhang 1046
+@Body;dy;1994;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: width with mirrors 1.994);width including mirrors (the mirrors are in the Body collection); auto-data agrees
+@Body;zmax;1550;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.550 with roof rails, unladen);the collection contains roof rails; whether the modelled car has them is not verified (without them 1519 applies)
+Roof;zmax;1519;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.519 without roof rails, unladen);highest point of the roof (without aerial and rails); Top Gear 1519
+Roof_carrier_L;zmax;1550;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.550 with roof rails);top edge of the longitudinal rail
+Roof_carrier_R;zmax;1550;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.550 with roof rails);top edge of the longitudinal rail
+Mirror_L;ymax;997;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, width with mirrors 1.994 / 2);outer edge of the mirror
+Mirror_R;ymin;-997;10;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, width with mirrors 1.994 / 2);outer edge of the mirror
+Door_front_L;ymax;866;10;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);width without mirrors; assumption: the widest point of the side is at the doors (shoulder line)
+Door_front_R;ymin;-866;10;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);width without mirrors; assumption: the widest point of the side is at the doors
+Bumper_front;xmax;818;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: front overhang 0.818);the bumper is the foremost part
+Bumper_rear;xmin;-3676;15;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV: 2,634 + 1,042);the bumper is the rearmost part
+Wiper_blade_driver;dy;560;10;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Driver Side 22 in 560 mm);the blade in the parked position lies along Y; applies to the Logan II including the MCV (common windscreen)
+Wiper_blade_passenger;dy;510;10;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Passenger Side 20 in 510 mm);the blade in the parked position lies along Y
+Wiper_blade_rear;dy;290;10;https://www.halfords.ie/motoring/wiper-blades/bosch-h840-wiper-blade---single-238183.html (Bosch H840, Blade length 290mm; Logan MCV II [K8] 03.13-02.15 a 03.15->);the rear wiper in the parked position lies along Y; other shops give 11 in (280 mm)
+OBD_socket;cy;-300;250;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (The OBD II connector is located on the passenger side / at the bottom of the glove box);passenger side (-Y) at the bottom of the glove box; the exact position of the glove box is an estimate, hence the large tolerance
+OBD_socket;cz;610;80;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (at the bottom of the glove box);the height of the glove box floor is an estimate (Z 0.62), the tolerance covers the whole glove box
+LPG_switch;cy;0;120;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (Poste de conduite direction a gauche: 25 Frein a main, 26 Commande GPL, 27 Levier de vitesses);on the centre console/tunnel between the handbrake lever and the gear lever; side estimated
+Well_spare_wheel;cx;-3200;10;INTERFACES.md (spare-wheel well centre -3.20/0, the Powertrain LPG tank in it);an interface, not a source about the car: checks that the well sits on the LPG tank
+# Track 1497/1486 (handbook p. 6.8) belongs to the group Chassis (wheels), not measured here
+# Ground clearance: auto-data MCV 142 mm (sedan 155) is measured to the lowest point of the car (exhaust), not to the body - not measured here
+# Boot volume 573 l (Top Gear, auto-data) is not measured from the bounding box; the shape of the boot is an estimate

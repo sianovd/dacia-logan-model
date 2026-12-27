@@ -1,0 +1,15 @@
+object;dimension;value_mm;tolerance_mm;source;note
+Radiator;dy;510;5;https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Nissens 637627, Logan II 1.2 od 10.2012, 55 kW);radiator core length
+Radiator;dz;398;5;https://spareto.com/products/nissens-radiator-engine-cooling/637627;core height
+Radiator;dx;16;2;https://spareto.com/products/nissens-radiator-engine-cooling/637627;core depth
+Radiator_neck_inlet;dy;35;1;https://spareto.com/products/nissens-radiator-engine-cooling/637627;inlet neck O 35 mm
+Radiator_neck_outlet;dy;35;1;https://spareto.com/products/nissens-radiator-engine-cooling/637627;outlet neck O 35 mm
+Cylinder_bore_*;dx;69;0.5;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8); Renault TN 6004A;cylinder bore
+Cylinder_bore_*;dy;69;0.5;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;cylinder bore
+Piston_*;dx;69;0.5;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;piston diameter = bore
+Cylinder_head;dz;99;0.5;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (Renault Technical Note 6004A D4D/D4F: head height 99 +- 0.05 mm);cylinder head height
+Head_gasket;dz;0.49;0.04;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (TN 6004A: 0.49 +- 0.04 mm);head gasket thickness
+Crankshaft;dx;44;0.5;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (TN 6004A: main journals O 44 mm);main journal diameter
+Oil_filter;dy;65;2;https://carparts247.co.uk/hengst-filter-121648390.html (Hengst H97W12, 1.2 16V: O 65 x 64 mm); renaultbook tool Mot. 1330 O 66 mm;oil filter diameter
+Oil_filter;dx;64;2;https://carparts247.co.uk/hengst-filter-121648390.html;oil filter height (axis along X)
+Spark_plug_well_*;dz;117;3;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover; +2 mm ring above the cover);spark plug well depth

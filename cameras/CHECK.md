@@ -1,0 +1,84 @@
+# Model check against the photos
+
+Created by `scripts/Photo_cameras.py compare`. The camera is solved from the `fit` points; `check` points are only measured.
+The deviation in cm is converted from pixels at the point's distance from the camera (only across the line of sight).
+
+| Photo | Camera | Point | Deviation px | Deviation cm | Note |
+| --- | --- | --- | --- | --- | --- |
+| 19 | fit 29px | `Upper_mount_FR@0.5,0.5,1` | 10 | 0.2 | **matches** |
+| 19 | fit 29px | `Cap_expansion_tank@0.5,0.5,1` | 231 | 4.6 | ok |
+| 19 | fit 29px | `Aircon_receiver_drier@0.5,0.5,1` | 573 | 10.3 | **DIFFERENCE** |
+| 19 | fit 29px | `Cap_oil_filler_neck@0.5,0.5,1` | 831 | 9.7 | **DIFFERENCE** |
+| 19 | fit 29px | `Air_filter_cover@0,0,1` | 1104 | 13.7 | **DIFFERENCE** |
+| 28 | fit 29px | `Cap_reservoir_brake_fluid@0.5,0.5,1` | 7 | 0.2 | **matches** |
+| 28 | fit 29px | `Cap_oil_filler_neck@0.5,0.5,1` | 448 | 5.2 | ok |
+| 28 | fit 29px | `Dipstick_oil_grip@0.5,0.5,1` | 609 | 7.9 | ok |
+| 28 | fit 29px | `Cover_terminal_plus@0.5,0.5,1` | 186 | 4.2 | ok |
+| 28 | fit 29px | `Air_filter_cover@0,0,1` | 781 | 13.8 | **DIFFERENCE** |
+| 28 | fit 29px | `Air_filter_cover@1,0,1` | 644 | 6.5 | ok |
+| 28 | fit 29px | `Air_filter_cover@1,1,1` | 1204 | 15.1 | **DIFFERENCE** |
+| 28 | fit 29px | `Air_filter_cover_lug@0,1,1` | 864 | 16.8 | **DIFFERENCE** |
+| 30 | fit 29px | `Upper_mount_FR@0.5,0.5,1` | 31 | 0.7 | **matches** |
+| 30 | fit 29px | `Cap_expansion_tank@0.5,0.5,1` | 187 | 4.5 | ok |
+| 30 | fit 29px | `Cap_oil_filler_neck@0.5,0.5,1` | 527 | 8.7 | **DIFFERENCE** |
+| 30 | fit 29px | `Dipstick_oil_grip@0.5,0.5,1` | 677 | 10.4 | **DIFFERENCE** |
+| 30 | fit 29px | `Aircon_receiver_drier@0.5,0.5,1` | 494 | 11.2 | **DIFFERENCE** |
+| 30 | fit 29px | `Air_filter_cover@1,0,1` | 646 | 8.6 | **DIFFERENCE** |
+| 30 | fit 29px | `Air_filter_cover@0,0,1` | 667 | 12.0 | **DIFFERENCE** |
+| 31 | fit 29px | `Upper_mount_FR@0.5,0.5,1` | 37 | 0.9 | **matches** |
+| 31 | fit 29px | `Cap_reservoir_brake_fluid@0.5,0.5,1` | 31 | 0.8 | **matches** |
+| 31 | fit 29px | `Cap_oil_filler_neck@0.5,0.5,1` | 254 | 4.1 | ok |
+| 31 | fit 29px | `Dipstick_oil_grip@0.5,0.5,1` | 405 | 6.6 | ok |
+| 31 | fit 29px | `Cover_terminal_plus@0.5,0.5,1` | 175 | 4.1 | ok |
+| 31 | fit 29px | `Air_filter_cover@0,0,1` | 600 | 13.0 | **DIFFERENCE** |
+| 31 | fit 29px | `Air_filter_cover@1,0,1` | 315 | 4.4 | ok |
+| 31 | fit 29px | `Air_filter_cover@1,1,1` | 833 | 11.3 | **DIFFERENCE** |
+| 31 | fit 29px | `Air_filter_cover_lug@0,1,1` | 766 | 15.7 | **DIFFERENCE** |
+| 31 | fit 29px | `Aircon_receiver_drier@0.5,0.5,1` | 818 | 17.9 | **DIFFERENCE** |
+| 32 | fit 29px | `Upper_mount_FL@0.5,0.5,1` | 28 | 0.6 | **matches** |
+| 32 | fit 29px | `Cap_reservoir_brake_fluid@0.5,0.5,1` | 12 | 0.3 | **matches** |
+| 32 | fit 29px | `Cover_terminal_plus@0.5,0.5,1` | 111 | 2.3 | **matches** |
+| 32 | fit 29px | `Battery@0,0,1` | 41 | 0.9 | **matches** |
+| 32 | fit 29px | `Battery@0,1,1` | 95 | 2.3 | **matches** |
+| 32 | fit 29px | `Battery@1,0,1` | 92 | 1.6 | **matches** |
+| 32 | fit 29px | `Battery@1,1,1` | 30 | 0.6 | **matches** |
+| 32 | fit 29px | `Power_steering_reservoir@0.5,0.5,1` | 18 | 0.3 | **matches** |
+| 32 | fit 29px | `Fusebox_engine_cover@0.5,0.5,1` | 115 | 2.7 | **matches** |
+| 33 | fit 29px | `Upper_mount_FR@0.5,0.5,1` | 1 | 0.0 | **matches** |
+| 33 | fit 29px | `Upper_mount_FL@0.5,0.5,1` | 2 | 0.1 | **matches** |
+| 33 | fit 29px | `Cap_reservoir_brake_fluid@0.5,0.5,1` | 54 | 2.7 | **matches** |
+| 33 | fit 29px | `Cap_expansion_tank@0.5,0.5,1` | 78 | 3.4 | **matches** |
+| 33 | fit 29px | `Battery@1,0,1` | 78 | 3.2 | **matches** |
+| 33 | fit 29px | `Battery@1,1,1` | 83 | 3.3 | **matches** |
+| 33 | fit 29px | `Battery@0,0,1` | 45 | 2.1 | **matches** |
+| 33 | fit 29px | `Battery@0,1,1` | 103 | 4.8 | ok |
+| 33 | fit 29px | `Cap_oil_filler_neck@0.5,0.5,1` | 146 | 5.3 | ok |
+| 33 | fit 29px | `Dipstick_oil_grip@0.5,0.5,1` | 124 | 4.5 | ok |
+| 33 | fit 29px | `Cover_terminal_plus@0.5,0.5,1` | 88 | 3.9 | **matches** |
+| 33 | fit 29px | `Air_filter_cover@1,0,1` | 252 | 8.8 | **DIFFERENCE** |
+| 33 | fit 29px | `Air_filter_cover@1,1,1` | 232 | 8.1 | **DIFFERENCE** |
+| 33 | fit 29px | `Air_filter_cover@0,0,1` | 286 | 12.6 | **DIFFERENCE** |
+| 34 | fit 29px | `Upper_mount_FR@0.5,0.5,1` | 46 | 1.6 | **matches** |
+| 34 | fit 29px | `Cap_expansion_tank@0.5,0.5,1` | 81 | 2.6 | **matches** |
+| 34 | fit 29px | `Cap_reservoir_brake_fluid@0.5,0.5,1` | 15 | 0.5 | **matches** |
+| 34 | fit 29px | `Cap_oil_filler_neck@0.5,0.5,1` | 230 | 5.8 | ok |
+| 34 | fit 29px | `Dipstick_oil_grip@0.5,0.5,1` | 287 | 7.1 | ok |
+| 34 | fit 29px | `Aircon_receiver_drier@0.5,0.5,1` | 428 | 13.5 | **DIFFERENCE** |
+| 34 | fit 29px | `Battery@0,0,1` | 48 | 1.6 | **matches** |
+| 34 | fit 29px | `Cover_terminal_plus@0.5,0.5,1` | 97 | 3.0 | **matches** |
+| 34 | fit 29px | `Air_filter_cover@0,0,1` | 444 | 13.8 | **DIFFERENCE** |
+| 34 | fit 29px | `Air_filter_cover@1,0,1` | 230 | 5.3 | ok |
+| 34 | fit 29px | `Air_filter_cover@1,1,1` | 469 | 10.1 | **DIFFERENCE** |
+| 35 | fit 29px | `Upper_mount_FL@0.5,0.5,1` | 82 | 2.8 | **matches** |
+| 35 | fit 29px | `Cap_reservoir_brake_fluid@0.5,0.5,1` | 9 | 0.3 | **matches** |
+| 35 | fit 29px | `Cover_terminal_plus@0.5,0.5,1` | 67 | 2.2 | **matches** |
+| 35 | fit 29px | `Battery@0,0,1` | 23 | 0.8 | **matches** |
+| 35 | fit 29px | `Battery@0,1,1` | 35 | 1.2 | **matches** |
+| 35 | fit 29px | `Battery@1,0,1` | 147 | 4.2 | ok |
+| 35 | fit 29px | `Battery@1,1,1` | 32 | 0.9 | **matches** |
+| 35 | fit 29px | `Power_steering_reservoir@0.5,0.5,1` | 35 | 0.9 | **matches** |
+| 35 | fit 29px | `Cap_oil_filler_neck@0.5,0.5,1` | 144 | 3.4 | **matches** |
+| 35 | fit 29px | `Dipstick_oil_grip@0.5,0.5,1` | 156 | 3.7 | **matches** |
+| 35 | fit 29px | `Air_filter_cover@1,1,1` | 212 | 4.8 | ok |
+| 35 | fit 29px | `Air_filter_cover_lug@0,1,1` | 292 | 9.0 | **DIFFERENCE** |
+| 35 | fit 29px | `Fusebox_engine_cover@0.5,0.5,1` | 111 | 3.8 | **matches** |

@@ -1,0 +1,11 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+Friction_disc_clutch;Clutch_Gearbox;dx;180.0;180.0;0.0;0.0;OK;https://www.winparts.co.uk/drivetrain-suspension/clutches/clutch-plate-clutch-kits/c843/clutch-kit-luk-repset-pro-618-3086-34/p409647.html (LuK 618 3086 34, Blue Print ADR163024, Borg & Beck HK2048 - all 180 mm for the Logan II 1.2);L3_GearboxExhaust.csv
+Friction_disc_clutch;Clutch_Gearbox;dz;180.0;180.0;0.0;0.0;OK;https://www.winparts.co.uk/drivetrain-suspension/clutches/clutch-plate-clutch-kits/c843/clutch-kit-luk-repset-pro-618-3086-34/p409647.html (LuK 618 3086 34, Blue Print ADR163024, Borg & Beck HK2048 - all 180 mm for the Logan II 1.2);L3_GearboxExhaust.csv
+Differential;Clutch_Gearbox;cx;40.0;40.0;-0.0;-0.0;OK;INTERFACES.md (differential / inner joint point);L3_GearboxExhaust.csv
+Differential;Clutch_Gearbox;cz;300.0;300.0;0.0;0.0;OK;INTERFACES.md;L3_GearboxExhaust.csv
+Joint_inner_right;Clutch_Gearbox;ymax;200.0;210.9;10.9;5.4;OK;INTERFACES.md (right inner joint 0.10 from the differential);L3_GearboxExhaust.csv
+Flange_boot_seal_left;Clutch_Gearbox;ymin;400.0;392.7;-7.3;-1.8;OK;INTERFACES.md (left inner joint 0.10 from the differential);L3_GearboxExhaust.csv
+Nut_driveshaft_left;Clutch_Gearbox;cy;802.0;801.5;-0.5;-0.1;OK;INTERFACES.md (hub centre Y +TRACK_FRONT/2);L3_GearboxExhaust.csv
+Nut_driveshaft_left;Clutch_Gearbox;cz;311.0;312.5;1.5;0.5;OK;INTERFACES.md (wheel centre Z = WHEEL_RADIUS);L3_GearboxExhaust.csv
+Rear_silencer;Exhaust;cx;-3300.0;-3300.0;0.0;-0.0;OK;L3 brief (rear silencer X -3.30 on the right);L3_GearboxExhaust.csv
+Tailpipe;Exhaust;xmin;-3645.0;-3647.0;-2.0;0.1;OK;Dacia handbook p. 6.8 (rear end of the car X -3.676);L3_GearboxExhaust.csv

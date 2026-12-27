@@ -1,0 +1,8 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+Throttle_body_neck;Engine_control;dx;40.0;40.0;0.0;0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html (Pierburg 7.03703.00.0, D4F 732 i D4F 734 LPG, Logan II od 10.2012);L3_EngineControl.csv
+Throttle_body_neck;Engine_control;dz;40.0;40.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html;L3_EngineControl.csv
+Sensor_knock;Engine_control;dz;24.0;24.0;-0.0;-0.0;OK;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii (24 mm socket Emb. 1797, 20 Nm);L3_EngineControl.csv
+Harness_OBD;Engine_control;xmin;-1060.0;-1061.8;-1.8;0.2;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 and INTERFACES.md (OBD socket (-1.06, -0.30, 0.61));L3_EngineControl.csv
+Harness_OBD;Engine_control;ymin;-310.0;-303.9;6.1;-2.0;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 and INTERFACES.md;L3_EngineControl.csv
+Connector_pedal_accelerator;Engine_control;cx;-630.0;-630.0;0.0;-0.0;OK;pedal catalogue OE 180022703R according to InteriorLights L3 (connector on top of the module at (-0.63, 0.30, 0.65));L3_EngineControl.csv
+Connector_pedal_accelerator;Engine_control;cy;300.0;289.3;-10.7;-3.6;OK;pedal catalogue OE 180022703R according to InteriorLights L3;L3_EngineControl.csv

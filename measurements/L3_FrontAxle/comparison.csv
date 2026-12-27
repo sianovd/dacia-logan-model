@@ -1,0 +1,27 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+Damper_front_FL;Front_axle;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: diameter 45, length 350/503, piston rod 20, stud at the top);L3_FrontAxle.csv
+Damper_front_FR;Front_axle;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: diameter 45, length 350/503, piston rod 20, stud at the top);L3_FrontAxle.csv
+Damper_rod_front_FL;Front_axle;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);L3_FrontAxle.csv
+Damper_rod_front_FR;Front_axle;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);L3_FrontAxle.csv
+Upper_mount_FL;Front_axle;zmax;877.0;878.7;1.7;0.2;OK;INTERFACES.md (Front top mounts: Y ±0.561, top Z 0.877);L3_FrontAxle.csv
+Upper_mount_FR;Front_axle;zmax;877.0;878.7;1.7;0.2;OK;INTERFACES.md (Front top mounts: Y ±0.561, top Z 0.877);L3_FrontAxle.csv
+Upper_mount_FL;Front_axle;cy;561.0;564.2;3.2;0.6;OK;INTERFACES.md (Front top mounts: Y ±0.561);L3_FrontAxle.csv
+Upper_mount_FR;Front_axle;cy;-561.0;-564.2;-3.2;0.6;OK;INTERFACES.md (Front top mounts: Y ±0.561);L3_FrontAxle.csv
+Bearing_front_FL;Front_axle;dx;72.0;72.0;-0.0;-0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);L3_FrontAxle.csv
+Bearing_front_FR;Front_axle;dx;72.0;72.0;-0.0;-0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);L3_FrontAxle.csv
+Bearing_front_FL;Front_axle;dy;37.0;37.0;0.0;0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);L3_FrontAxle.csv
+Bearing_front_FR;Front_axle;dy;37.0;37.0;0.0;0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);L3_FrontAxle.csv
+Lower_arm_FL;Front_axle;dx;234.0;234.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);L3_FrontAxle.csv
+Lower_arm_FR;Front_axle;dx;234.0;234.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);L3_FrontAxle.csv
+Lower_arm_FL;Front_axle;dy;371.0;371.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);L3_FrontAxle.csv
+Lower_arm_FR;Front_axle;dy;371.0;371.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);L3_FrontAxle.csv
+Lower_arm_FL;Front_axle;dz;92.0;92.0;0.0;0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);L3_FrontAxle.csv
+Lower_arm_FR;Front_axle;dz;92.0;92.0;0.0;0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);L3_FrontAxle.csv
+Tie_rod_FL;Steering;dy;210.0;211.8;1.8;0.9;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36;L3_FrontAxle.csv
+Tie_rod_FR;Steering;dy;210.0;211.8;1.8;0.9;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36;L3_FrontAxle.csv
+Tie_rod_FL;Steering;dx;36.0;36.0;0.0;0.0;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);L3_FrontAxle.csv
+Tie_rod_FR;Steering;dx;36.0;36.0;0.0;0.0;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);L3_FrontAxle.csv
+Tie_rod_FL;Steering;ymax;505.5;506.0;0.5;0.1;OK;https://spareto.com/products/elstock-steering-gear/11-1882 (Elstock 11-1882: Length 1011) / 2;L3_FrontAxle.csv
+Tie_rod_FR;Steering;ymin;-505.5;-506.0;-0.5;0.1;OK;https://spareto.com/products/elstock-steering-gear/11-1882 (Length 1011) / 2;L3_FrontAxle.csv
+Link_rod_anti_roll_bar_FL;Front_axle;dz;78.0;78.0;0.0;0.0;OK;oscaro.com / piecesauto.fr – Logan II 1.2 16V anti-roll bar links: 74–80 mm, most often 78 (found by search engine, pages not loaded);L3_FrontAxle.csv
+Link_rod_anti_roll_bar_FR;Front_axle;dz;78.0;78.0;0.0;0.0;OK;oscaro.com / piecesauto.fr – Logan II 1.2 16V anti-roll bar links: 74–80 mm, most often 78 (found by search engine, pages not loaded);L3_FrontAxle.csv

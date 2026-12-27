@@ -1,0 +1,54 @@
+{
+ "33": {
+  "note": "whole car from the front, bonnet open",
+  "fit": [
+   [
+    "Upper_mount_FR@0.5,0.5,1",
+    809,
+    1157
+   ],
+   [
+    "Upper_mount_FL@0.5,0.5,1",
+    3223,
+    1157
+   ],
+   [
+    "Cap_reservoir_brake_fluid@0.5,0.5,1",
+    2451,
+    1323
+   ],
+   [
+    "Lock_bonnet@0.5,0.5,1",
+    2100,
+    2148
+   ]
+  ],
+  "check": [
+   [
+    "Cap_expansion_tank@0.5,0.5,1",
+    586,
+    1309
+   ],
+   [
+    "Cap_oil_filler_neck@0.5,0.5,1",
+    1143,
+    1706
+   ],
+   [
+    "Dipstick_oil_grip@0.5,0.5,1",
+    1628,
+    1806
+   ],
+   [
+    "Battery@1,1,1",
+    3314,
+    1708
+   ],
+   [
+    "Battery@1,0,1",
+    2551,
+    1691
+   ]
+  ]
+ }
+}

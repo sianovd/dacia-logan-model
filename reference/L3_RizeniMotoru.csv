@@ -1,8 +1,0 @@
-objekt;rozmer;hodnota_mm;tolerance_mm;zdroj;poznamka
-Skrtici_klapka_hrdlo;dx;40;1;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html (Pierburg 7.03703.00.0, D4F 732 i D4F 734 LPG, Logan II od 10.2012);prumer otvoru skrtici klapky
-Skrtici_klapka_hrdlo;dz;40;1;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html;prumer otvoru skrtici klapky
-Snimac_klepani;dz;24;1;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii (hlavice 24 mm Emb. 1797, 20 Nm);sestihran snimace klepani pres plochy (osa X, plochy nahoru a dolu)
-Svazek_OBD;xmin;-1060;20;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 a ROZHRANI.md (OBD zasuvka (-1.06, -0.30, 0.61));konec svazku v OBD zasuvce dole v odkladaci schrance spolujezdce
-Svazek_OBD;ymin;-310;20;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 a ROZHRANI.md;konec svazku vpravo (strana spolujezdce)
-Konektor_pedal_plynu;cx;-630;20;katalog pedalu OE 180022703R podle InterierSvetla L3 (konektor nahore na modulu u (-0.63, 0.30, 0.65));konektor modulu pedalu plynu
-Konektor_pedal_plynu;cy;300;20;katalog pedalu OE 180022703R podle InterierSvetla L3;konektor modulu pedalu plynu

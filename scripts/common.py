@@ -9,13 +9,13 @@ Rear axle is at X = -WHEELBASE.
 
 Every system lives in its own collection named after SYSTEMS keys, so the
 assembled file can show/hide/explode whole systems. Which group script owns
-which system: GROUPS below; STAV.md "Kdo co vlastni" lists the interfaces.
+which system: GROUPS below; STATUS.md "Who owns what" lists the interfaces.
 """
 import bpy
 import bmesh
 from mathutils import Vector
 
-# --- Reference dimensions (sources: reference/celek.csv, STAV.md "Zdroje") ---
+# --- Reference dimensions (sources: reference/whole.csv, STATUS.md "Sources") ---
 # The car is a Logan MCV II (estate, K52). Dacia handbook Sandero_2_-_993-8_FRA.pdf,
 # "Dimensions (3/3)" p. 6.8 (Logan MCV): 0.818 + 2.634 + 1.042 = 4.494, width 1.994 with
 # mirrors, track 1.497/1.486, height 1.519 without roof bars, 1.550 with roof bars (empty).
@@ -36,46 +36,46 @@ GROUND_CLEARANCE = 0.155   # largus.fr Logan II 2014 (sedan figure; MCV not foun
 
 # Colour per system, so a part's system is readable at a glance.
 SYSTEMS = {
-    "Karoserie":        (0.25, 0.40, 0.70, 0.40),  # the real car is blue; see-through to show what is inside
-    "Skla":             (0.60, 0.75, 0.85, 0.30),
-    "Interier":         (0.20, 0.20, 0.22, 1.0),
-    "Osvetleni":        (1.00, 0.95, 0.80, 1.0),
-    "Motor":            (0.75, 0.25, 0.20, 1.0),
-    "Chlazeni":         (0.20, 0.45, 0.85, 1.0),
-    "Palivo_Sani":      (0.90, 0.65, 0.10, 1.0),
+    "Body":        (0.25, 0.40, 0.70, 0.40),  # the real car is blue; see-through to show what is inside
+    "Glass":             (0.60, 0.75, 0.85, 0.30),
+    "Interior":         (0.20, 0.20, 0.22, 1.0),
+    "Lighting":        (1.00, 0.95, 0.80, 1.0),
+    "Engine":            (0.75, 0.25, 0.20, 1.0),
+    "Cooling":         (0.20, 0.45, 0.85, 1.0),
+    "Fuel_Intake":      (0.90, 0.65, 0.10, 1.0),
     "LPG":              (0.95, 0.45, 0.05, 1.0),
-    "Zapalovani":       (0.95, 0.90, 0.20, 1.0),
-    "Rizeni_motoru":    (0.10, 0.85, 0.95, 1.0),   # ECU, sensors, wiring, connectors: the stalling suspects
-    "Elektrika":        (0.70, 0.70, 0.15, 1.0),
-    "Spojka_Prevodovka": (0.55, 0.35, 0.70, 1.0),
-    "Vyfuk":            (0.45, 0.30, 0.20, 1.0),
-    "Predni_naprava":   (0.25, 0.65, 0.35, 1.0),
-    "Zadni_naprava":    (0.20, 0.55, 0.50, 1.0),
-    "Brzdy":            (0.85, 0.20, 0.45, 1.0),
-    "Rizeni":           (0.40, 0.60, 0.20, 1.0),
-    "Kola":             (0.08, 0.08, 0.08, 1.0),
+    "Ignition":       (0.95, 0.90, 0.20, 1.0),
+    "Engine_control":    (0.10, 0.85, 0.95, 1.0),   # ECU, sensors, wiring, connectors: the stalling suspects
+    "Electrics":        (0.70, 0.70, 0.15, 1.0),
+    "Clutch_Gearbox": (0.55, 0.35, 0.70, 1.0),
+    "Exhaust":            (0.45, 0.30, 0.20, 1.0),
+    "Front_axle":   (0.25, 0.65, 0.35, 1.0),
+    "Rear_axle":    (0.20, 0.55, 0.50, 1.0),
+    "Brakes":            (0.85, 0.20, 0.45, 1.0),
+    "Steering":           (0.40, 0.60, 0.20, 1.0),
+    "Wheels":             (0.08, 0.08, 0.08, 1.0),
 }
 
 # Which group script builds which system collections (assemble.py checks nobody else does).
 GROUPS = {
-    "Karoserie": ["Karoserie", "Skla", "Interier", "Osvetleni"],
-    "Pohon": ["Motor", "Chlazeni", "Palivo_Sani", "LPG", "Zapalovani", "Rizeni_motoru",
-              "Elektrika", "Spojka_Prevodovka", "Vyfuk"],
-    "Podvozek": ["Predni_naprava", "Zadni_naprava", "Brzdy", "Rizeni", "Kola"],
+    "Body": ["Body", "Glass", "Interior", "Lighting"],
+    "Powertrain": ["Engine", "Cooling", "Fuel_Intake", "LPG", "Ignition", "Engine_control",
+              "Electrics", "Clutch_Gearbox", "Exhaust"],
+    "Chassis": ["Front_axle", "Rear_axle", "Brakes", "Steering", "Wheels"],
 }
 
 # L3 is built per work package, so several agents can refine in parallel without sharing a
 # file: scripts/<Package>_L3.py writes parts/<Package>_L3.blend holding only these systems.
 PACKAGES = {
-    "MotorChlazeni": ["Motor", "Chlazeni"],
-    "PalivoLPG": ["Palivo_Sani", "LPG"],
-    "ZapalovaniElektrika": ["Zapalovani", "Elektrika"],
-    "RizeniMotoru": ["Rizeni_motoru"],
-    "PrevodovkaVyfuk": ["Spojka_Prevodovka", "Vyfuk"],
-    "PredniNaprava": ["Predni_naprava", "Rizeni"],
-    "ZadekBrzdyKola": ["Zadni_naprava", "Brzdy", "Kola"],
-    "KaroserieSkla": ["Karoserie", "Skla"],
-    "InterierSvetla": ["Interier", "Osvetleni"],
+    "EngineCooling": ["Engine", "Cooling"],
+    "FuelLPG": ["Fuel_Intake", "LPG"],
+    "IgnitionElectrics": ["Ignition", "Electrics"],
+    "EngineControl": ["Engine_control"],
+    "GearboxExhaust": ["Clutch_Gearbox", "Exhaust"],
+    "FrontAxle": ["Front_axle", "Steering"],
+    "RearBrakesWheels": ["Rear_axle", "Brakes", "Wheels"],
+    "BodyGlass": ["Body", "Glass"],
+    "InteriorLights": ["Interior", "Lighting"],
 }
 
 
@@ -113,17 +113,17 @@ def material(name, rgba=None, metallic=0.0, roughness=0.5):
     return mat
 
 
-def tag(obj, system, level, source, note="", poruchy=""):
-    """Record what a part is, so STAV.md can be checked against the file.
+def tag(obj, system, level, source, note="", faults=""):
+    """Record what a part is, so STATUS.md can be checked against the file.
 
-    poruchy: Czech, typical faults of this part and the symptoms they give (every part
+    faults: Czech, typical faults of this part and the symptoms they give (every part
     that can fail gets it; the stalling suspects in most detail).
     """
     obj["system"] = system
-    obj["level"] = level          # 0 = hrubý blok ... 4 = změřeno na autě
+    obj["level"] = level          # 0 = rough block ... 4 = measured on the car
     obj["source"] = source
     obj["note"] = note
-    obj["poruchy"] = poruchy
+    obj["faults"] = faults
 
 
 def link(obj, col):
@@ -207,7 +207,7 @@ def preview(path, size=900, view=(1.0, -1.25, 0.55), only=None, distance=3.1, hi
     """Workbench render framing everything visible (or only the named objects/collections).
 
     only: iterable of objects to frame (default: all meshes and curves).
-    hide: collection names hidden for this render (e.g. ("Karoserie", "Skla") to see inside).
+    hide: collection names hidden for this render (e.g. ("Body", "Glass") to see inside).
     """
     scene = bpy.context.scene
     try:

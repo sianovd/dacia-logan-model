@@ -1,0 +1,246 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+@Body;Body;dx;4494.0;4730.2;236.2;5.3;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3 p. 6.8, Logan MCV: length 4.494);Body.csv
+@Body;Body;xmax;818.0;815.2;-2.8;-0.3;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: front overhang 0.818);Body.csv
+@Body;Body;xmin;-3676.0;-3915.0;-239.0;6.5;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: wheelbase 2.634 + rear overhang 1.042);Body.csv
+@Body;Body;dy;1994.0;2007.9;13.9;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: width with mirrors 1.994);Body.csv
+@Body;Body;zmax;1550.0;1577.5;27.5;1.8;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.550 with roof rails, unladen);Body.csv
+Roof;Body;zmax;1519.0;1519.0;0.0;0.0;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.519 without roof rails, unladen);Body.csv
+Roof_carrier_L;Body;zmax;1550.0;1549.2;-0.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.550 with roof rails);Body.csv
+Roof_carrier_R;Body;zmax;1550.0;1549.2;-0.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: height 1.550 with roof rails);Body.csv
+Mirror_L;Body;ymax;997.0;1004.0;7.0;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, width with mirrors 1.994 / 2);Body.csv
+Mirror_R;Body;ymin;-997.0;-1004.0;-7.0;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, width with mirrors 1.994 / 2);Body.csv
+Door_front_L;Body;ymax;866.0;866.5;0.5;0.1;OK;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);Body.csv
+Door_front_R;Body;ymin;-866.0;-866.5;-0.5;0.1;OK;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);Body.csv
+Bumper_front;Body;xmax;818.0;815.2;-2.8;-0.3;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV: front overhang 0.818);Body.csv
+Bumper_rear;Body;xmin;-3676.0;-3674.0;2.0;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV: 2,634 + 1,042);Body.csv
+Wiper_blade_driver;Glass;dy;560.0;560.0;0.0;0.0;OK;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Driver Side 22 in 560 mm);Body.csv
+Wiper_blade_passenger;Glass;dy;510.0;510.0;-0.0;-0.0;OK;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Passenger Side 20 in 510 mm);Body.csv
+Wiper_blade_rear;Glass;dy;290.0;290.0;-0.0;-0.0;OK;https://www.halfords.ie/motoring/wiper-blades/bosch-h840-wiper-blade---single-238183.html (Bosch H840, Blade length 290mm;Body.csv
+OBD_socket;Interior;cy;-300.0;-300.0;-0.0;0.0;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (The OBD II connector is located on the passenger side / at the bottom of the glove box);Body.csv
+OBD_socket;Interior;cz;610.0;580.6;-29.4;-4.8;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (at the bottom of the glove box);Body.csv
+LPG_switch;Interior;cy;0.0;45.0;45.0;0.0;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (Poste de conduite direction a gauche: 25 Frein a main, 26 Commande GPL, 27 Levier de vitesses);Body.csv
+Well_spare_wheel;Body;cx;-3200.0;-3200.0;-0.0;0.0;OK;INTERFACES.md (spare-wheel well centre -3.20/0, the Powertrain LPG tank in it);Body.csv
+Tyre_FL;Wheels;cy;746.5;746.5;0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;Chassis.csv
+Tyre_FR;Wheels;cy;-746.5;-746.5;-0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;Chassis.csv
+Tyre_RL;Wheels;cy;738.0;738.0;0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;Chassis.csv
+Tyre_RR;Wheels;cy;-738.0;-738.0;-0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;Chassis.csv
+Tyre_FL;Wheels;dz;621.5;621.6;0.1;0.0;OK;calculated from the size 185/65 R15 (register;Chassis.csv
+Tyre_FR;Wheels;dz;621.5;621.6;0.1;0.0;OK;calculated from the size 185/65 R15 (register;Chassis.csv
+Tyre_RL;Wheels;dz;621.5;621.6;0.1;0.0;OK;calculated from the size 185/65 R15 (register;Chassis.csv
+Tyre_RR;Wheels;dz;621.5;621.6;0.1;0.0;OK;calculated from the size 185/65 R15 (register;Chassis.csv
+Tyre_FL;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T on a 15x6 ET40 rim);Chassis.csv
+Tyre_FR;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T on a 15x6 ET40 rim);Chassis.csv
+Tyre_RL;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T on a 15x6 ET40 rim);Chassis.csv
+Tyre_RR;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T on a 15x6 ET40 rim);Chassis.csv
+Brake_disc_FL;Brakes;ymax;786.5;786.5;-0.0;-0.0;OK;calculation: 1493/2 (largus.fr) + ET40 (https://tirewheelguide.com/sizes/dacia/logan/2014/ 15x6 ET40 4x100 DIA 60.1);Chassis.csv
+Brake_disc_FR;Brakes;ymin;-786.5;-786.5;0.0;-0.0;OK;calculation: 1493/2 + ET40 (largus.fr, tirewheelguide.com);Chassis.csv
+Brake_drum_RL;Brakes;ymax;778.0;778.0;-0.0;-0.0;OK;calculation: 1476/2 (largus.fr) + ET40 (tirewheelguide.com);Chassis.csv
+Brake_drum_RR;Brakes;ymin;-778.0;-778.0;0.0;-0.0;OK;calculation: 1476/2 + ET40 (largus.fr, tirewheelguide.com);Chassis.csv
+Brake_pad_inner_FL;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Chassis.csv
+Brake_pad_inner_FR;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Chassis.csv
+Brake_pad_outer_FL;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Chassis.csv
+Brake_pad_outer_FR;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);Chassis.csv
+Damper_front_FL;Front_axle;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (front damper Logan 2012-: diameter 45, lengths 350/503, piston rod 20, stud at the top);Chassis.csv
+Damper_front_FR;Front_axle;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (front damper Logan 2012-: diameter 45, lengths 350/503, piston rod 20, stud at the top);Chassis.csv
+Damper_rod_front_FL;Front_axle;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);Chassis.csv
+Damper_rod_front_FR;Front_axle;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);Chassis.csv
+Damper_rear_L;Rear_axle;dx;38.0;38.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgt1340t (rear damper Logan 2012-: diameter 38, lengths 362/607, piston rod 11, stud at the top, eye at the bottom);Chassis.csv
+Damper_rear_R;Rear_axle;dx;38.0;38.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgt1340t (rear damper Logan 2012-: diameter 38, lengths 362/607, piston rod 11, stud at the top, eye at the bottom);Chassis.csv
+Damper_rod_rear_L;Rear_axle;dx;11.0;11.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgt1340t (Piston rod diameter 11);Chassis.csv
+Damper_rod_rear_R;Rear_axle;dx;11.0;11.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgt1340t (Piston rod diameter 11);Chassis.csv
+Tie_rod_FL;Steering;dy;211.0;211.8;0.8;0.4;OK;https://spareto.com/products/moog-tie-rod-axle-joint/re-ax-13417 (MOOG RE-AX-13417: length 211, threads M14x1.5, LOGAN from 2012;Chassis.csv
+Tie_rod_FR;Steering;dy;211.0;211.8;0.8;0.4;OK;https://spareto.com/products/moog-tie-rod-axle-joint/re-ax-13417 (MOOG RE-AX-13417: length 211, threads M14x1.5, LOGAN from 2012;Chassis.csv
+@Body;Body;dx;4494.0;4730.2;236.2;5.3;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): length 4.494;L3_BodyGlass.csv
+@Body;Body;xmax;818.0;815.2;-2.8;-0.3;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): front overhang 0.818;L3_BodyGlass.csv
+@Body;Body;xmin;-3676.0;-3915.0;-239.0;6.5;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): wheelbase 2.634 + rear overhang 1.042;L3_BodyGlass.csv
+@Body;Body;dy;1994.0;2007.9;13.9;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): width with mirrors 1.994;L3_BodyGlass.csv
+@Body;Body;zmax;1550.0;1577.5;27.5;1.8;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.550 with roof rails;L3_BodyGlass.csv
+Roof;Body;zmax;1519.0;1519.0;0.0;0.0;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.519 without roof rails;L3_BodyGlass.csv
+Roof_carrier_L;Body;zmax;1550.0;1549.2;-0.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.550 with roof rails;L3_BodyGlass.csv
+Roof_carrier_R;Body;zmax;1550.0;1549.2;-0.8;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): height 1.550 with roof rails;L3_BodyGlass.csv
+Mirror_L;Body;ymax;997.0;1004.0;7.0;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): width with mirrors 1.994 / 2;L3_BodyGlass.csv
+Mirror_R;Body;ymin;-997.0;-1004.0;-7.0;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): width with mirrors 1.994 / 2;L3_BodyGlass.csv
+Door_front_L;Body;ymax;866.0;866.5;0.5;0.1;OK;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);L3_BodyGlass.csv
+Door_front_R;Body;ymin;-866.0;-866.5;-0.5;0.1;OK;https://www.auto-data.net/en/dacia-logan-ii-mcv-1.2-75hp-18335 (Width 1733 mm / 2);L3_BodyGlass.csv
+Bumper_front;Body;xmax;818.0;815.2;-2.8;-0.3;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 6.8, Logan MCV): front overhang 0.818;L3_BodyGlass.csv
+Bumper_rear;Body;xmin;-3676.0;-3674.0;2.0;-0.1;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (s. 6.8, Logan MCV): 2,634 + 1,042;L3_BodyGlass.csv
+Wiper_blade_driver;Glass;dy;560.0;560.0;0.0;0.0;OK;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Driver Side 560 mm);L3_BodyGlass.csv
+Wiper_blade_passenger;Glass;dy;510.0;510.0;-0.0;-0.0;OK;https://www.wiperblades.co.uk/collections/dacia-logan-2012-to-2015-windscreen-wiper-blades (Passenger Side 510 mm);L3_BodyGlass.csv
+Wiper_blade_rear;Glass;dy;290.0;290.0;-0.0;-0.0;OK;https://www.halfords.ie/motoring/wiper-blades/bosch-h840-wiper-blade---single-238183.html (Bosch H840 290 mm, Logan MCV II);L3_BodyGlass.csv
+Well_spare_wheel;Body;cx;-3200.0;-3200.0;-0.0;0.0;OK;INTERFACES.md (spare-wheel well centre -3.20/0);L3_BodyGlass.csv
+Load_sill;Body;zmax;600.0;600.0;0.0;0.0;OK;https://www.cars-data.com (Dacia Logan MCV 2013: loading sill height 600 mm);L3_BodyGlass.csv
+Tailgate;Body;zmin;606.0;606.0;0.0;0.0;OK;https://www.cars-data.com (sill 600 mm) + renaultbook fifth door/bumper gap 6 mm;L3_BodyGlass.csv
+Door_front_L;Body;xmax;-415.0;-415.2;-0.2;0.1;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): front edge of the front door px 1300;L3_BodyGlass.csv
+Door_rear_L;Body;xmin;-2504.0;-2503.9;0.1;-0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): rear edge of the rear door along the wheel arch;L3_BodyGlass.csv
+Pillar_A_L;Body;xmax;-190.0;-190.0;0.0;-0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): foot of the A-pillar at the windscreen;L3_BodyGlass.csv
+Glass_windscreen;Glass;xmax;-215.0;-215.0;-0.0;0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): lower edge of the windscreen;L3_BodyGlass.csv
+Glass_windscreen;Glass;zmax;1450.0;1450.0;0.0;0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): upper edge of the windscreen (roof ramp);L3_BodyGlass.csv
+Sill_L;Body;zmin;268.0;268.0;0.0;0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): lower edge of the sill;L3_BodyGlass.csv
+Bumper_front;Body;zmin;212.0;212.4;0.4;0.2;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): lower edge of the front bumper;L3_BodyGlass.csv
+Bumper_rear;Body;zmax;654.0;653.7;-0.3;-0.0;OK;https://getoutlines.com/blueprints/24254 / the-blueprints.com 58097 (Logan MCV II side view, 2.50 mm/px from the 2634 wheelbase): upper edge of the rear bumper at the lamps (Z 0.655);L3_BodyGlass.csv
+Tower_damper_front_L;Body;cy;561.0;561.0;-0.0;-0.0;OK;INTERFACES.md + FrontAxle_L3 (top mount Y 0.561);L3_BodyGlass.csv
+Tower_damper_front_L;Body;zmax;887.0;887.0;-0.0;-0.0;OK;INTERFACES.md + FrontAxle_L3 (top mount Z 0.879, plate 8 mm);L3_BodyGlass.csv
+Mounting_damper_rear_L;Body;cx;-2709.0;-2709.0;-0.0;0.0;OK;RearBrakesWheels_L3 (damper top nut X -2.709);L3_BodyGlass.csv
+Mounting_damper_rear_L;Body;zmax;699.0;699.0;0.0;0.0;OK;RearBrakesWheels_L3 (nut at Z 0.700);L3_BodyGlass.csv
+Throttle_body_neck;Engine_control;dx;40.0;40.0;0.0;0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html (Pierburg 7.03703.00.0, D4F 732 i D4F 734 LPG, Logan II od 10.2012);L3_EngineControl.csv
+Throttle_body_neck;Engine_control;dz;40.0;40.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html;L3_EngineControl.csv
+Sensor_knock;Engine_control;dz;24.0;24.0;-0.0;-0.0;OK;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii (24 mm socket Emb. 1797, 20 Nm);L3_EngineControl.csv
+Harness_OBD;Engine_control;xmin;-1060.0;-1061.8;-1.8;0.2;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 and INTERFACES.md (OBD socket (-1.06, -0.30, 0.61));L3_EngineControl.csv
+Harness_OBD;Engine_control;ymin;-310.0;-303.9;6.1;-2.0;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 and INTERFACES.md;L3_EngineControl.csv
+Connector_pedal_accelerator;Engine_control;cx;-630.0;-630.0;0.0;-0.0;OK;pedal catalogue OE 180022703R according to InteriorLights L3 (connector on top of the module at (-0.63, 0.30, 0.65));L3_EngineControl.csv
+Connector_pedal_accelerator;Engine_control;cy;300.0;289.3;-10.7;-3.6;OK;pedal catalogue OE 180022703R according to InteriorLights L3;L3_EngineControl.csv
+Radiator;Cooling;dy;510.0;510.0;-0.0;-0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Nissens 637627, Logan II 1.2 od 10.2012, 55 kW);L3_EngineCooling.csv
+Radiator;Cooling;dz;398.0;398.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Radiator;Cooling;dx;16.0;16.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Radiator_neck_inlet;Cooling;dy;35.0;35.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Radiator_neck_outlet;Cooling;dy;35.0;35.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Cylinder_bore_1;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_2;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_3;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_4;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_1;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_bore_2;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_bore_3;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_bore_4;Engine;dy;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_1;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_2;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_3;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_4;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_head;Engine;dz;99.0;99.0;0.0;0.0;OK;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (Renault Technical Note 6004A D4D/D4F: head height 99 +- 0.05 mm);L3_EngineCooling.csv
+Head_gasket;Engine;dz;0.5;0.5;0.0;0.0;OK;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (TN 6004A: 0.49 +- 0.04 mm);L3_EngineCooling.csv
+Crankshaft;Engine;dx;44.0;44.0;-0.0;-0.0;OK;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (TN 6004A: main journals O 44 mm);L3_EngineCooling.csv
+Oil_filter;Engine;dy;65.0;65.0;-0.0;-0.0;OK;https://carparts247.co.uk/hengst-filter-121648390.html (Hengst H97W12, 1.2 16V: O 65 x 64 mm);L3_EngineCooling.csv
+Oil_filter;Engine;dx;64.0;64.0;0.0;0.0;OK;https://carparts247.co.uk/hengst-filter-121648390.html;L3_EngineCooling.csv
+Spark_plug_well_1;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv
+Spark_plug_well_2;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv
+Spark_plug_well_3;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv
+Spark_plug_well_4;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv
+Damper_front_FL;Front_axle;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: diameter 45, length 350/503, piston rod 20, stud at the top);L3_FrontAxle.csv
+Damper_front_FR;Front_axle;dx;45.0;45.0;0.0;0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: diameter 45, length 350/503, piston rod 20, stud at the top);L3_FrontAxle.csv
+Damper_rod_front_FL;Front_axle;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);L3_FrontAxle.csv
+Damper_rod_front_FR;Front_axle;dx;20.0;20.0;-0.0;-0.0;OK;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);L3_FrontAxle.csv
+Upper_mount_FL;Front_axle;zmax;877.0;878.7;1.7;0.2;OK;INTERFACES.md (Front top mounts: Y ±0.561, top Z 0.877);L3_FrontAxle.csv
+Upper_mount_FR;Front_axle;zmax;877.0;878.7;1.7;0.2;OK;INTERFACES.md (Front top mounts: Y ±0.561, top Z 0.877);L3_FrontAxle.csv
+Upper_mount_FL;Front_axle;cy;561.0;564.2;3.2;0.6;OK;INTERFACES.md (Front top mounts: Y ±0.561);L3_FrontAxle.csv
+Upper_mount_FR;Front_axle;cy;-561.0;-564.2;-3.2;0.6;OK;INTERFACES.md (Front top mounts: Y ±0.561);L3_FrontAxle.csv
+Bearing_front_FL;Front_axle;dx;72.0;72.0;-0.0;-0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);L3_FrontAxle.csv
+Bearing_front_FR;Front_axle;dx;72.0;72.0;-0.0;-0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);L3_FrontAxle.csv
+Bearing_front_FL;Front_axle;dy;37.0;37.0;0.0;0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);L3_FrontAxle.csv
+Bearing_front_FR;Front_axle;dy;37.0;37.0;0.0;0.0;OK;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);L3_FrontAxle.csv
+Lower_arm_FL;Front_axle;dx;234.0;234.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);L3_FrontAxle.csv
+Lower_arm_FR;Front_axle;dx;234.0;234.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);L3_FrontAxle.csv
+Lower_arm_FL;Front_axle;dy;371.0;371.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);L3_FrontAxle.csv
+Lower_arm_FR;Front_axle;dy;371.0;371.0;-0.0;-0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);L3_FrontAxle.csv
+Lower_arm_FL;Front_axle;dz;92.0;92.0;0.0;0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);L3_FrontAxle.csv
+Lower_arm_FR;Front_axle;dz;92.0;92.0;0.0;0.0;OK;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);L3_FrontAxle.csv
+Tie_rod_FL;Steering;dy;210.0;211.8;1.8;0.9;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36;L3_FrontAxle.csv
+Tie_rod_FR;Steering;dy;210.0;211.8;1.8;0.9;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36;L3_FrontAxle.csv
+Tie_rod_FL;Steering;dx;36.0;36.0;0.0;0.0;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);L3_FrontAxle.csv
+Tie_rod_FR;Steering;dx;36.0;36.0;0.0;0.0;OK;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);L3_FrontAxle.csv
+Tie_rod_FL;Steering;ymax;505.5;506.0;0.5;0.1;OK;https://spareto.com/products/elstock-steering-gear/11-1882 (Elstock 11-1882: Length 1011) / 2;L3_FrontAxle.csv
+Tie_rod_FR;Steering;ymin;-505.5;-506.0;-0.5;0.1;OK;https://spareto.com/products/elstock-steering-gear/11-1882 (Length 1011) / 2;L3_FrontAxle.csv
+Link_rod_anti_roll_bar_FL;Front_axle;dz;78.0;78.0;0.0;0.0;OK;oscaro.com / piecesauto.fr – Logan II 1.2 16V anti-roll bar links: 74–80 mm, most often 78 (found by search engine, pages not loaded);L3_FrontAxle.csv
+Link_rod_anti_roll_bar_FR;Front_axle;dz;78.0;78.0;0.0;0.0;OK;oscaro.com / piecesauto.fr – Logan II 1.2 16V anti-roll bar links: 74–80 mm, most often 78 (found by search engine, pages not loaded);L3_FrontAxle.csv
+LPG_tank;LPG;dx;600.0;600.0;-0.0;-0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw (STAKO 600/200/42, standard 42 l toroidal tank);L3_FuelLPG.csv
+LPG_tank;LPG;dy;600.0;600.0;0.0;0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;L3_FuelLPG.csv
+LPG_tank;LPG;dz;200.0;200.0;0.0;0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;L3_FuelLPG.csv
+LPG_tank;LPG;cx;-3200.0;-3200.0;-0.0;0.0;OK;INTERFACES.md (LPG tank centre);L3_FuelLPG.csv
+LPG_tank;LPG;cy;0.0;0.0;0.0;0.0;OK;INTERFACES.md;L3_FuelLPG.csv
+LPG_tank;LPG;cz;360.0;360.0;0.0;0.0;OK;INTERFACES.md;L3_FuelLPG.csv
+LPG_nozzle_1;LPG;dx;8.0;8.0;0.0;0.0;OK;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf (Omegas handbook: M8x1 nozzle);L3_FuelLPG.csv
+LPG_nozzle_1;LPG;dy;8.0;8.0;0.0;0.0;OK;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf;L3_FuelLPG.csv
+Friction_disc_clutch;Clutch_Gearbox;dx;180.0;180.0;0.0;0.0;OK;https://www.winparts.co.uk/drivetrain-suspension/clutches/clutch-plate-clutch-kits/c843/clutch-kit-luk-repset-pro-618-3086-34/p409647.html (LuK 618 3086 34, Blue Print ADR163024, Borg & Beck HK2048 - all 180 mm for the Logan II 1.2);L3_GearboxExhaust.csv
+Friction_disc_clutch;Clutch_Gearbox;dz;180.0;180.0;0.0;0.0;OK;https://www.winparts.co.uk/drivetrain-suspension/clutches/clutch-plate-clutch-kits/c843/clutch-kit-luk-repset-pro-618-3086-34/p409647.html (LuK 618 3086 34, Blue Print ADR163024, Borg & Beck HK2048 - all 180 mm for the Logan II 1.2);L3_GearboxExhaust.csv
+Differential;Clutch_Gearbox;cx;40.0;40.0;-0.0;-0.0;OK;INTERFACES.md (differential / inner joint point);L3_GearboxExhaust.csv
+Differential;Clutch_Gearbox;cz;300.0;260.0;-40.0;-13.3;DEVIATION;INTERFACES.md;L3_GearboxExhaust.csv
+Joint_inner_right;Clutch_Gearbox;ymax;200.0;210.9;10.9;5.4;OK;INTERFACES.md (right inner joint 0.10 from the differential);L3_GearboxExhaust.csv
+Flange_boot_seal_left;Clutch_Gearbox;ymin;400.0;392.7;-7.3;-1.8;OK;INTERFACES.md (left inner joint 0.10 from the differential);L3_GearboxExhaust.csv
+Nut_driveshaft_left;Clutch_Gearbox;cy;802.0;801.5;-0.5;-0.1;OK;INTERFACES.md (hub centre Y +TRACK_FRONT/2);L3_GearboxExhaust.csv
+Nut_driveshaft_left;Clutch_Gearbox;cz;311.0;312.5;1.5;0.5;OK;INTERFACES.md (wheel centre Z = WHEEL_RADIUS);L3_GearboxExhaust.csv
+Rear_silencer;Exhaust;cx;-3300.0;-3250.0;50.0;-1.5;DEVIATION;L3 brief (rear silencer X -3.30 on the right);L3_GearboxExhaust.csv
+Tailpipe;Exhaust;xmin;-3645.0;-3455.0;190.0;-5.2;DEVIATION;Dacia handbook p. 6.8 (rear end of the car X -3.676);L3_GearboxExhaust.csv
+Battery;Electrics;dx;207.0;175.0;-32.0;-15.5;DEVIATION;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf (Dacia OE L1 50 Ah 420 A 207x175x190, Logan II;L3_IgnitionElectrics.csv
+Battery;Electrics;dy;175.0;278.0;103.0;58.9;DEVIATION;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;L3_IgnitionElectrics.csv
+Battery;Electrics;dz;190.0;160.0;-30.0;-15.8;DEVIATION;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;L3_IgnitionElectrics.csv
+Spark_plug_thread_1;Ignition;dx;12.0;12.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html (NGK LZKAR7B, OE 8200662185, D4F 732/734);L3_IgnitionElectrics.csv
+Spark_plug_thread_2;Ignition;dx;12.0;12.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html (NGK LZKAR7B, OE 8200662185, D4F 732/734);L3_IgnitionElectrics.csv
+Spark_plug_thread_3;Ignition;dx;12.0;12.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html (NGK LZKAR7B, OE 8200662185, D4F 732/734);L3_IgnitionElectrics.csv
+Spark_plug_thread_4;Ignition;dx;12.0;12.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html (NGK LZKAR7B, OE 8200662185, D4F 732/734);L3_IgnitionElectrics.csv
+Spark_plug_thread_1;Ignition;dy;12.0;12.0;0.0;0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+Spark_plug_thread_2;Ignition;dy;12.0;12.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+Spark_plug_thread_3;Ignition;dy;12.0;12.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+Spark_plug_thread_4;Ignition;dy;12.0;12.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+Spark_plug_thread_1;Ignition;dz;26.5;26.5;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+Spark_plug_thread_2;Ignition;dz;26.5;26.5;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+Spark_plug_thread_3;Ignition;dz;26.5;26.5;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+Spark_plug_thread_4;Ignition;dz;26.5;26.5;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/ignition/spark-plugs/c53/spark-plug-lzkar7b-ngk/p157054.html;L3_IgnitionElectrics.csv
+OBD_socket;Interior;cy;-300.0;-300.0;-0.0;0.0;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (The OBD II connector is located on the passenger side / at the bottom of the glove box);L3_InteriorLights.csv
+OBD_socket;Interior;cz;610.0;580.6;-29.4;-4.8;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (at the bottom of the glove box);L3_InteriorLights.csv
+OBD_socket;Interior;zmax;612.0;612.5;0.5;0.1;OK;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 (at the bottom of the glove box);L3_InteriorLights.csv
+LPG_switch;Interior;cy;0.0;45.0;45.0;0.0;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (Poste de conduite direction a gauche: 25 Frein a main, 26 Commande GPL, 27 Levier de vitesses);L3_InteriorLights.csv
+LPG_switch;Interior;cx;-1300.0;-1300.0;0.0;-0.0;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (legend 25-26-27: between the handbrake and the gear lever);L3_InteriorLights.csv
+Flap_fusebox;Interior;cy;650.0;529.5;-120.5;-18.5;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (p. 1.43: 38 Trappe a fusibles is the last item of the legend at the outer end of the dashboard on the driver's side;L3_InteriorLights.csv
+Pedal_accelerator;Interior;cy;300.0;275.0;-25.0;-8.3;OK;INTERFACES.md (pedal near (-0.95, 0.30, 0.40));L3_InteriorLights.csv
+Tyre_FL;Wheels;cy;746.5;746.5;0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;L3_RearBrakesWheels.csv
+Tyre_FR;Wheels;cy;-746.5;-746.5;-0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;L3_RearBrakesWheels.csv
+Tyre_RL;Wheels;cy;738.0;738.0;0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;L3_RearBrakesWheels.csv
+Tyre_RR;Wheels;cy;-738.0;-738.0;-0.0;0.0;OK;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;L3_RearBrakesWheels.csv
+Tyre_FL;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_FR;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RL;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RR;Wheels;dz;621.5;621.6;0.1;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_FL;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_FR;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RL;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Tyre_RR;Wheels;dy;185.0;185.0;0.0;0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);L3_RearBrakesWheels.csv
+Wheel_rim_FL;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Wheel_rim_FR;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Wheel_rim_RL;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Wheel_rim_RR;Wheels;dz;415.5;415.0;-0.5;-0.1;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;ymax;786.5;786.5;-0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40 from wheel centre 746.5 → wheel mounting face = outer face of the disc hat;L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;ymin;-786.5;-786.5;0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40;L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;dx;258.0;258.0;0.0;0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;dx;258.0;258.0;0.0;0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;dz;258.0;258.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;dz;258.0;258.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FL;Brakes;dy;44.0;44.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_disc_FR;Brakes;dy;44.0;44.0;-0.0;-0.0;OK;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);L3_RearBrakesWheels.csv
+Brake_drum_RL;Brakes;ymax;778.0;778.0;-0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40 from rear wheel centre 738;L3_RearBrakesWheels.csv
+Brake_drum_RR;Brakes;ymin;-778.0;-778.0;0.0;-0.0;OK;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40;L3_RearBrakesWheels.csv
+Brake_drum_RL;Brakes;dx;261.0;261.0;-0.0;-0.0;OK;https://spareto.com/products/blue-print-brake-drum/adbp470023 (outer diameter 261);L3_RearBrakesWheels.csv
+Brake_drum_RR;Brakes;dx;261.0;261.0;-0.0;-0.0;OK;https://spareto.com/products/blue-print-brake-drum/adbp470023 (outer diameter 261);L3_RearBrakesWheels.csv
+Brake_drum_RL;Brakes;dy;89.0;89.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (14.E312.60: overall height 89);L3_RearBrakesWheels.csv
+Brake_drum_RR;Brakes;dy;89.0;89.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (14.E312.60: overall height 89);L3_RearBrakesWheels.csv
+Brake_shoe_front_RL;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_shoe_front_RR;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_shoe_rear_RL;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_shoe_rear_RR;Brakes;dy;42.0;42.0;-0.0;-0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);L3_RearBrakesWheels.csv
+Brake_pad_inner_FL;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Brake_pad_inner_FR;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Brake_pad_outer_FL;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Brake_pad_outer_FR;Brakes;dy;18.0;18.0;0.0;0.0;OK;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);L3_RearBrakesWheels.csv
+Damper_rod_rear_L;Rear_axle;dx;11.0;11.0;0.0;0.0;OK;https://spareto.com/products/monroe-shock-absorber/g1137 (piston rod 11);L3_RearBrakesWheels.csv
+Damper_rod_rear_R;Rear_axle;dx;11.0;11.0;0.0;0.0;OK;https://spareto.com/products/monroe-shock-absorber/g1137 (piston rod 11);L3_RearBrakesWheels.csv
+Spring_rear_L;Rear_axle;dx;104.0;104.0;-0.0;-0.0;OK;https://spareto.com/products/kyb-coil-spring/ra5380 (outer diameter 103-104);L3_RearBrakesWheels.csv
+Spring_rear_R;Rear_axle;dx;104.0;104.0;-0.0;-0.0;OK;https://spareto.com/products/kyb-coil-spring/ra5380 (outer diameter 103-104);L3_RearBrakesWheels.csv
+Brake_booster;Brakes;cx;-450.0;-187.0;263.0;-58.4;DEVIATION;INTERFACES.md (servo centre);L3_RearBrakesWheels.csv
+Brake_booster;Brakes;cz;720.0;630.0;-90.0;-12.5;DEVIATION;INTERFACES.md (servo centre);L3_RearBrakesWheels.csv
+Radiator;Cooling;dy;510.0;510.0;-0.0;-0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Nissens 637627, Logan II 1.2 od 10.2012, 55 kW);Powertrain.csv
+Radiator;Cooling;dz;398.0;398.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;Powertrain.csv
+Radiator;Cooling;dx;16.0;16.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;Powertrain.csv
+Battery;Electrics;dx;207.0;175.0;-32.0;-15.5;DEVIATION;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf (Dacia OE L1 50 Ah 420 A 207x175x190, Logan II;Powertrain.csv
+Battery;Electrics;dy;175.0;278.0;103.0;58.9;DEVIATION;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;Powertrain.csv
+Battery;Electrics;dz;190.0;160.0;-30.0;-15.8;DEVIATION;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;Powertrain.csv
+Cylinder_bore_1;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69 mm, stroke 76.8 mm);Powertrain.csv
+Cylinder_bore_2;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69 mm, stroke 76.8 mm);Powertrain.csv
+Cylinder_bore_3;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69 mm, stroke 76.8 mm);Powertrain.csv
+Cylinder_bore_4;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69 mm, stroke 76.8 mm);Powertrain.csv
+Cylinder_bore_1;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Powertrain.csv
+Cylinder_bore_2;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Powertrain.csv
+Cylinder_bore_3;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Powertrain.csv
+Cylinder_bore_4;Engine;dy;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;Powertrain.csv
+Throttle_body_neck;Engine_control;dx;40.0;40.0;0.0;0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html (Pierburg 7.03703.00.0, D4F 732/734, electric);Powertrain.csv
+Throttle_body_neck;Engine_control;dz;40.0;40.0;-0.0;-0.0;OK;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html;Powertrain.csv
+@Dacia_Logan;Dacia_Logan;dx;4494.0;4730.2;236.2;5.3;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3, p. 6.8, Logan MCV: 0,818 + 2,634 + 1,042 = 4,494);whole.csv
+@Dacia_Logan;Dacia_Logan;dy;1994.0;2007.9;13.9;0.7;OK;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3, p. 6.8: 1,994);whole.csv
+@Dacia_Logan;Dacia_Logan;dz;1550.0;1577.6;27.6;1.8;DEVIATION;https://www.user-manual.dacia.com/sites/dacia/files/Sandero_2_-_993-8_FRA.pdf (DIMENSIONS 3/3, p. 6.8: 1,550 a vide, avec barres de toit);whole.csv

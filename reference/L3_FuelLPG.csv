@@ -1,0 +1,9 @@
+object;dimension;value_mm;tolerance_mm;source;note
+LPG_tank;dx;600;5;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw (STAKO 600/200/42, standard 42 l toroidal tank);outer diameter of the toroid; the Dacia OE tank is unverified, type chosen by the 32-34 l usable volume
+LPG_tank;dy;600;5;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;outer diameter of the toroid
+LPG_tank;dz;200;5;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;height of the toroid
+LPG_tank;cx;-3200;5;INTERFACES.md (LPG tank centre);tank centre = spare-wheel well centre
+LPG_tank;cy;0;5;INTERFACES.md;tank centre
+LPG_tank;cz;360;5;INTERFACES.md;tank centre
+LPG_nozzle_1;dx;8;1;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf (Omegas handbook: M8x1 nozzle);M8 nozzle thread into the intake runner
+LPG_nozzle_1;dy;8;1;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf;M8 nozzle thread

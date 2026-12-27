@@ -1,0 +1,15 @@
+object;dimension;value_mm;tolerance_mm;source;note
+Friction_disc_clutch;dx;180;3;https://www.winparts.co.uk/drivetrain-suspension/clutches/clutch-plate-clutch-kits/c843/clutch-kit-luk-repset-pro-618-3086-34/p409647.html (LuK 618 3086 34, Blue Print ADR163024, Borg & Beck HK2048 - all 180 mm for the Logan II 1.2);clutch disc diameter (axis along Y)
+Friction_disc_clutch;dz;180;3;https://www.winparts.co.uk/drivetrain-suspension/clutches/clutch-plate-clutch-kits/c843/clutch-kit-luk-repset-pro-618-3086-34/p409647.html (LuK 618 3086 34, Blue Print ADR163024, Borg & Beck HK2048 - all 180 mm for the Logan II 1.2);clutch disc diameter
+Differential;cx;40;5;INTERFACES.md (differential / inner joint point);differential axis position X
+Differential;cz;300;5;INTERFACES.md;differential axis position Z
+Joint_inner_right;ymax;200;12;INTERFACES.md (right inner joint 0.10 from the differential);right differential output
+Flange_boot_seal_left;ymin;400;8;INTERFACES.md (left inner joint 0.10 from the differential);flange seating face of the left boot (the flange is perpendicular to the slanted driveshaft, hence ymin a few mm lower)
+Nut_driveshaft_left;cy;802;8;INTERFACES.md (hub centre Y +TRACK_FRONT/2); nut on the outer joint stub just past the hub flange
+Nut_driveshaft_left;cz;311;5;INTERFACES.md (wheel centre Z = WHEEL_RADIUS);hub axis height
+# 2026-12-25 no longer valid, the position was an estimate; now status/L4_Exhaust.md: Exhaust_bung_lambda_upper;cx;77;8;position of the tip of the Lambda_upper sensor (Engine_control, renaultbook: upper lambda at the exhaust manifold outlet);the boss must hold the sensor
+# 2026-12-25 no longer valid, the position was an estimate; now status/L4_Exhaust.md: Exhaust_bung_lambda_upper;cz;494;8;position of the Lambda_upper sensor (Engine_control);the boss must hold the sensor
+# 2026-12-25 no longer valid, the position was an estimate; now status/L4_Exhaust.md: Exhaust_bung_lambda_lower;cz;347;8;position of the Lambda_lower sensor (Engine_control);the boss must hold the sensor
+# 2026-12-25 no longer valid, the position was an estimate; now status/L4_Exhaust.md: Catalyst;zmax;492;5;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l (catalytic converter bolted directly under the exhaust manifold);converter inlet = manifold flange
+Rear_silencer;cx;-3300;10;L3 brief (rear silencer X -3.30 on the right);rear silencer position
+Tailpipe;xmin;-3645;31;Dacia handbook p. 6.8 (rear end of the car X -3.676);the tailpipe must not protrude past the rear bumper

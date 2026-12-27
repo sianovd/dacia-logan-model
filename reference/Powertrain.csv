@@ -1,0 +1,11 @@
+object;dimension;value_mm;tolerance_mm;source;note
+Radiator;dy;510;5;https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Nissens 637627, Logan II 1.2 od 10.2012, 55 kW);radiator core length
+Radiator;dz;398;5;https://spareto.com/products/nissens-radiator-engine-cooling/637627;core height (core width)
+Radiator;dx;16;2;https://spareto.com/products/nissens-radiator-engine-cooling/637627;core depth
+Battery;dx;207;5;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf (Dacia OE L1 50 Ah 420 A 207x175x190, Logan II; figure from search results);battery length, orientation lengthwise along X is an estimate
+Battery;dy;175;5;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;battery width
+Battery;dz;190;5;https://cdn.group.renault.com/dac/ro/promotii-service/BateriiOEDacia.pdf.asset.pdf/a3a1f8731c.pdf;battery height
+Cylinder_bore_*;dx;69;0.5;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69 mm, stroke 76.8 mm);cylinder bore
+Cylinder_bore_*;dy;69;0.5;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;cylinder bore
+Throttle_body_neck;dx;40;1;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html (Pierburg 7.03703.00.0, D4F 732/734, electric);throttle body bore diameter
+Throttle_body_neck;dz;40;1;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html;throttle body bore diameter

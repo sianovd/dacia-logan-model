@@ -1,9 +1,0 @@
-objekt;system;rozmer;reference_mm;model_mm;rozdil_mm;rozdil_pct;stav;zdroj;soubor
-LPG_nadrz;LPG;dx;600.0;600.0;-0.0;-0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw (STAKO 600/200/42, typova toroidni nadrz 42 l);L3_PalivoLPG.csv
-LPG_nadrz;LPG;dy;600.0;600.0;0.0;0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;L3_PalivoLPG.csv
-LPG_nadrz;LPG;dz;200.0;200.0;0.0;0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;L3_PalivoLPG.csv
-LPG_nadrz;LPG;cx;-3200.0;-3200.0;-0.0;0.0;OK;ROZHRANI.md (LPG tank centre);L3_PalivoLPG.csv
-LPG_nadrz;LPG;cy;0.0;0.0;0.0;0.0;OK;ROZHRANI.md;L3_PalivoLPG.csv
-LPG_nadrz;LPG;cz;360.0;360.0;0.0;0.0;OK;ROZHRANI.md;L3_PalivoLPG.csv
-LPG_tryska_1;LPG;dx;8.0;8.0;0.0;0.0;OK;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf (Omegas prirucka: tryska M8x1);L3_PalivoLPG.csv
-LPG_tryska_1;LPG;dy;8.0;8.0;0.0;0.0;OK;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf;L3_PalivoLPG.csv

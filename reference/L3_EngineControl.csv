@@ -1,0 +1,8 @@
+object;dimension;value_mm;tolerance_mm;source;note
+Throttle_body_neck;dx;40;1;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html (Pierburg 7.03703.00.0, D4F 732 i D4F 734 LPG, Logan II od 10.2012);throttle body bore diameter
+Throttle_body_neck;dz;40;1;https://www.winparts.co.uk/engine-parts-accessories/valves-regulators/throttle-body/c1186/throttle-body-7-03703-00-0-pierburg/p270697.html;throttle body bore diameter
+Sensor_knock;dz;24;1;https://www.renaultbook.ru/en/Logan/2/power/fuel/datchik-detonacii (24 mm socket Emb. 1797, 20 Nm);knock sensor hexagon across flats (axis X, flats up and down)
+Harness_OBD;xmin;-1060;20;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 and INTERFACES.md (OBD socket (-1.06, -0.30, 0.61));end of the harness in the OBD socket at the bottom of the passenger's glove box
+Harness_OBD;ymin;-310;20;https://www.klavkarr.com/location-plug-connector-obd/Dacia-logan-2-1 and INTERFACES.md;end of the harness on the right (passenger side)
+Connector_pedal_accelerator;cx;-630;20;pedal catalogue OE 180022703R according to InteriorLights L3 (connector on top of the module at (-0.63, 0.30, 0.65));accelerator pedal module connector
+Connector_pedal_accelerator;cy;300;20;pedal catalogue OE 180022703R according to InteriorLights L3;accelerator pedal module connector

@@ -1,0 +1,9 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+LPG_tank;LPG;dx;600.0;600.0;-0.0;-0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw (STAKO 600/200/42, standard 42 l toroidal tank);L3_FuelLPG.csv
+LPG_tank;LPG;dy;600.0;600.0;0.0;0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;L3_FuelLPG.csv
+LPG_tank;LPG;dz;200.0;200.0;0.0;0.0;OK;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw;L3_FuelLPG.csv
+LPG_tank;LPG;cx;-3200.0;-3200.0;-0.0;0.0;OK;INTERFACES.md (LPG tank centre);L3_FuelLPG.csv
+LPG_tank;LPG;cy;0.0;0.0;0.0;0.0;OK;INTERFACES.md;L3_FuelLPG.csv
+LPG_tank;LPG;cz;360.0;360.0;0.0;0.0;OK;INTERFACES.md;L3_FuelLPG.csv
+LPG_nozzle_1;LPG;dx;8.0;8.0;0.0;0.0;OK;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf (Omegas handbook: M8x1 nozzle);L3_FuelLPG.csv
+LPG_nozzle_1;LPG;dy;8.0;8.0;0.0;0.0;OK;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf;L3_FuelLPG.csv

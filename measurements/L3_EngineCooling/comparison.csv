@@ -1,0 +1,27 @@
+object;system;dimension;reference_mm;model_mm;difference_mm;difference_pct;status;source;file
+Radiator;Cooling;dy;510.0;510.0;-0.0;-0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627 (Nissens 637627, Logan II 1.2 od 10.2012, 55 kW);L3_EngineCooling.csv
+Radiator;Cooling;dz;398.0;398.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Radiator;Cooling;dx;16.0;16.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Radiator_neck_inlet;Cooling;dy;35.0;35.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Radiator_neck_outlet;Cooling;dy;35.0;35.0;0.0;0.0;OK;https://spareto.com/products/nissens-radiator-engine-cooling/637627;L3_EngineCooling.csv
+Cylinder_bore_1;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_2;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_3;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_4;Engine;dx;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608 (bore 69, stroke 76.8);L3_EngineCooling.csv
+Cylinder_bore_1;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_bore_2;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_bore_3;Engine;dy;69.0;69.0;-0.0;-0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_bore_4;Engine;dy;69.0;69.0;0.0;0.0;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_1;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_2;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_3;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Piston_4;Engine;dx;69.0;68.6;-0.4;-0.6;OK;https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608;L3_EngineCooling.csv
+Cylinder_head;Engine;dz;99.0;99.0;0.0;0.0;OK;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (Renault Technical Note 6004A D4D/D4F: head height 99 +- 0.05 mm);L3_EngineCooling.csv
+Head_gasket;Engine;dz;0.5;0.5;0.0;0.0;OK;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (TN 6004A: 0.49 +- 0.04 mm);L3_EngineCooling.csv
+Crankshaft;Engine;dx;44.0;44.0;-0.0;-0.0;OK;https://pdfcoffee.com/12-l-renault-d4f-i4-engine-manual-pdf-free.html (TN 6004A: main journals O 44 mm);L3_EngineCooling.csv
+Oil_filter;Engine;dy;65.0;65.0;-0.0;-0.0;OK;https://carparts247.co.uk/hengst-filter-121648390.html (Hengst H97W12, 1.2 16V: O 65 x 64 mm);L3_EngineCooling.csv
+Oil_filter;Engine;dx;64.0;64.0;0.0;0.0;OK;https://carparts247.co.uk/hengst-filter-121648390.html;L3_EngineCooling.csv
+Spark_plug_well_1;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv
+Spark_plug_well_2;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv
+Spark_plug_well_3;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv
+Spark_plug_well_4;Engine;dz;117.0;118.5;1.5;1.3;OK;renaultbook + IgnitionElectrics_L3 (spark plug seat Z 0.625, depth 115 mm from the top of the cover;L3_EngineCooling.csv

@@ -1,0 +1,16 @@
+object;dimension;value_mm;tolerance_mm;source;note
+Damper_front_*;dx;45;3;https://spareto.com/products/trw-shock-absorber/jgm1152t (TRW JGM1152T: diameter 45, length 350/503, piston rod 20, stud at the top);body diameter (the fork is a separate object Fork_damper_*); axis tilted only sideways, hence dx = diameter
+Damper_rod_front_*;dx;20;2;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);piston rod diameter
+Upper_mount_*;zmax;877;3;INTERFACES.md (Front top mounts: Y ±0.561, top Z 0.877);top point of the top mount including the piston rod nut = interface point with the strut tower (Body)
+Upper_mount_FL;cy;561;5;INTERFACES.md (Front top mounts: Y ±0.561);centre of the top mount (bounding box of the lower cup; the strut axis is tilted, hence a few mm deviation)
+Upper_mount_FR;cy;-561;5;INTERFACES.md (Front top mounts: Y ±0.561);mirrored
+Bearing_front_*;dx;72;1;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37 ABS, LOGAN MCV II 1.2 i LPG);outer diameter of the bearing
+Bearing_front_*;dy;37;1;https://shop.rolling.hu/catalog-item/SCHAEFFLER/passenger-cars-wheel-hub/18580 (VKBA 3637: 37x72x37);bearing width (wheel axis = Y)
+Lower_arm_*;dx;234;6;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920, OE 545010294R: Width 234);arm outline lengthwise (from the face of the front bushing to the rear sleeve)
+Lower_arm_*;dy;371;6;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Length 371);outline crosswise (from the ball joint socket to the inner edge of the front sleeve)
+Lower_arm_*;dz;92;6;https://spareto.com/products/delphi-track-control-arm/tc3920 (Delphi TC3920: Height 92);height = vertical sleeve of the rear bushing
+Tie_rod_*;dy;210;5;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Length 210, Height 36, Width 36; MOOG RE-AX-13417 211);overall length of the axial joint including the socket; the rod runs almost exactly crosswise, so dy = length. 193 (TRW) and 185 (Febi) are a different way of measuring, see status
+Tie_rod_*;dx;36;2;https://spareto.com/products/delphi-tie-rod-axle-joint/ta2890 (Delphi TA2890: Width 36);diameter of the ball joint socket
+Tie_rod_FL;ymax;505.5;4;https://spareto.com/products/elstock-steering-gear/11-1882 (Elstock 11-1882: Length 1011) / 2;end of the axial joint thread = half the rack length in the straight-ahead position
+Tie_rod_FR;ymin;-505.5;4;https://spareto.com/products/elstock-steering-gear/11-1882 (Length 1011) / 2;mirrored
+Link_rod_anti_roll_bar_*;dz;78;6;oscaro.com / piecesauto.fr – Logan II 1.2 16V anti-roll bar links: 74–80 mm, most often 78 (found by search engine, pages not loaded);overall length of the link bolt including M8 nuts (vertical)

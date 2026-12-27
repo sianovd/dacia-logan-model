@@ -1,0 +1,25 @@
+object;dimension;value_mm;tolerance_mm;source;note
+Tyre_FL;cy;746.5;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;left front wheel; interface point unchanged
+Tyre_FR;cy;-746.5;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;right front wheel
+Tyre_RL;cy;738;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;left rear wheel
+Tyre_RR;cy;-738;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;right rear wheel
+Tyre_*;dz;621.5;5;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100); 15x25,4 + 2x0,65x185;outer diameter of a new tyre
+Tyre_*;dy;185;12;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100);section width, sidewalls slightly bulged on a 6J rim
+Wheel_rim_*;dz;415.5;5;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100) (15-inch rim: bead seat diameter 381) + J flange 17.3 according to ETRTO/ISO 4000-2;outer diameter of the rim over the flanges
+Brake_disc_FL;ymax;786.5;1;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40 from wheel centre 746.5 → wheel mounting face = outer face of the disc hat;left disc
+Brake_disc_FR;ymin;-786.5;1;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40;right disc
+Brake_disc_*;dx;258;2;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);disc diameter
+Brake_disc_*;dz;258;2;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);disc diameter
+Brake_disc_*;dy;44;2;https://www.winparts.co.uk/brake-system/brake-discs/c632/brake-disc-df6534-trw/p445355.html (TRW DF6534, Logan MCV II 1.2 D4F 732/734: 258 x 22, height 44);disc height (hat + 22 friction disc)
+Brake_drum_RL;ymax;778;1;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40 from rear wheel centre 738;left drum = wheel mounting face
+Brake_drum_RR;ymin;-778;1;https://koleso.ee/en/valuveljed/dacia/logan-mcv/953/l52-k52-2013-2017/1887 (Logan MCV II L52/K52 2013-2017: 185/65R15 88T, 6Jx15 ET40, 4x100): ET40;right drum
+Brake_drum_*;dx;261;3;https://spareto.com/products/blue-print-brake-drum/adbp470023 (outer diameter 261);outer diameter of the 9-inch drum
+Brake_drum_*;dy;89;3;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (14.E312.60: overall height 89);width of the drum with hub
+Brake_shoe_front_*;dy;42;1;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);brake shoe lining width
+Brake_shoe_rear_*;dy;42;1;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2/000059714-1 (K 68 077: 228 x 42);brake shoe lining width
+Brake_pad_inner_*;dy;18;1;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);brake pad thickness with backing plate
+Brake_pad_outer_*;dy;18;1;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: thickness 18);brake pad thickness
+Damper_rod_rear_*;dx;11;1;https://spareto.com/products/monroe-shock-absorber/g1137 (piston rod 11);rear damper piston rod diameter
+Spring_rear_*;dx;104;4;https://spareto.com/products/kyb-coil-spring/ra5380 (outer diameter 103-104);MCV II spring for other engines; not found for D4F
+Brake_booster;cx;-450;5;INTERFACES.md (servo centre);interface point unchanged
+Brake_booster;cz;720;5;INTERFACES.md (servo centre);interface point unchanged

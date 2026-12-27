@@ -1,0 +1,24 @@
+object;dimension;value_mm;tolerance_mm;source;note
+Tyre_FL;cy;746.5;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;left front wheel = half the front track of the 2014 saloon
+Tyre_FR;cy;-746.5;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie avant 1,493 m) /2;right front wheel
+Tyre_RL;cy;738;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;left rear wheel
+Tyre_RR;cy;-738;5;https://www.largus.fr/fiche-technique/Dacia/Logan/II+L52/2014/Berline+4+Portes/12+16v+75ch-1106475.html (voie arrière 1,476 m) /2;right rear wheel
+Tyre_*;dz;621.5;5;calculated from the size 185/65 R15 (register; https://tirewheelguide.com/sizes/dacia/logan/2014/): 15×25,4 + 2×0,65×185;outer diameter of a new tyre
+Tyre_*;dy;185;12;https://tirewheelguide.com/sizes/dacia/logan/2014/ (185/65R15 88T on a 15x6 ET40 rim);section width; on a 6J rim the sidewalls bulge slightly, hence tolerance 12
+Brake_disc_FL;ymax;786.5;3;calculation: 1493/2 (largus.fr) + ET40 (https://tirewheelguide.com/sizes/dacia/logan/2014/ 15x6 ET40 4x100 DIA 60.1);outer face of the disc hat = wheel rim mounting face
+Brake_disc_FR;ymin;-786.5;3;calculation: 1493/2 + ET40 (largus.fr, tirewheelguide.com);mirrored
+Brake_drum_RL;ymax;778;3;calculation: 1476/2 (largus.fr) + ET40 (tirewheelguide.com);outer face of the drum = wheel rim mounting face
+Brake_drum_RR;ymin;-778;3;calculation: 1476/2 + ET40 (largus.fr, tirewheelguide.com);mirrored
+# sedan (MCV II 1.2 has 258x22, see L3_RearBrakesWheels.csv): Brake_disc_*;dx;259;3;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21: 259 x 20.6, height 41, min. 17.7, vented);LOGAN II 1.2 55 kW od 10/12; from 06/2016 the catalogue gives 258 x 22 (09.C285.11) – verify on the car
+# sedan (MCV II 1.2 has 258x22, see L3_RearBrakesWheels.csv): Brake_disc_*;dz;259;3;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21);disc diameter
+# sedan (MCV II 1.2 has 258x22, see L3_RearBrakesWheels.csv): Brake_disc_*;dy;41;3;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000058614-1 (09.5802.21 Height 41);overall height of the disc with hat; friction part 20.6
+Brake_pad_*;dy;18;2;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-mcv-ii-1-2-lpg/000059720-1 (P 68 059: 140 x 18, Teves, do 04/2015);brake pad thickness with backing plate
+"# sedan (MCV II has a 9"" drum, see L3_RearBrakesWheels.csv): Brake_drum_*";dx;234;4;https://spareto.com/products/delphi-brake-drum/bfr624 (inner 203, outer 234, overall height 76, with bearing, 4x100);drum outer diameter
+"# sedan (MCV II has a 9"" drum, see L3_RearBrakesWheels.csv): Brake_drum_*";dz;234;4;https://spareto.com/products/delphi-brake-drum/bfr624;drum outer diameter
+"# sedan (MCV II has a 9"" drum, see L3_RearBrakesWheels.csv): Brake_drum_*";dy;76;4;https://spareto.com/products/delphi-brake-drum/bfr624 (Total brake drum height 76);overall drum height (with bearing hub)
+"# sedan (MCV II has a 9"" drum, see L3_RearBrakesWheels.csv): Brake_shoe_*";dy;38;2;https://www.bremboparts.com/europe/en/catalogue/dacia-logan-ii-1-2/000114211-1 (S 68 525 Bosch: 203 x 38);brake shoe width; drum inner diameter 203
+Damper_front_*;dx;45;3;https://spareto.com/products/trw-shock-absorber/jgm1152t (front damper Logan 2012-: diameter 45, lengths 350/503, piston rod 20, stud at the top);body diameter; the strut axis in the model is tilted only sideways, hence dx = diameter
+Damper_rod_front_*;dx;20;2;https://spareto.com/products/trw-shock-absorber/jgm1152t (Piston rod diameter 20);piston rod diameter
+Damper_rear_*;dx;38;3;https://spareto.com/products/trw-shock-absorber/jgt1340t (rear damper Logan 2012-: diameter 38, lengths 362/607, piston rod 11, stud at the top, eye at the bottom);body diameter; axis in the model tilted only sideways
+Damper_rod_rear_*;dx;11;2;https://spareto.com/products/trw-shock-absorber/jgt1340t (Piston rod diameter 11);piston rod diameter
+Tie_rod_*;dy;211;20;https://spareto.com/products/moog-tie-rod-axle-joint/re-ax-13417 (MOOG RE-AX-13417: length 211, threads M14x1.5, LOGAN from 2012; the page does not state the engine);axial joint (inner tie rod) without the tie rod end; the rod runs almost crosswise, hence dy ≈ length; other brands 193–211

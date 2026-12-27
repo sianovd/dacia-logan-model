@@ -1,0 +1,160 @@
+object;system;level;dx_mm;dy_mm;dz_mm;cx_mm;cy_mm;cz_mm;source
+Air_filter_bolt_1;Fuel_Intake;2;9;10;44;115;-205;845;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_bolt_2;Fuel_Intake;2;9;10;44;260;-205;845;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_bolt_3;Fuel_Intake;2;9;10;44;405;-205;845;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_bolt_4;Fuel_Intake;2;9;10;44;115;45;845;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_bolt_5;Fuel_Intake;2;9;10;44;260;45;845;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_bolt_6;Fuel_Intake;2;9;10;44;405;45;845;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_clamp_flap;Fuel_Intake;3;58;12;58;430;136;600;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l; https://www.renaultbook.ru/en/Logan/2/power/exhaust/drosselnaya-zaslonka"
+Air_filter_clip_1;Fuel_Intake;2;20;20;25;160;-100;754;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_clip_2;Fuel_Intake;2;20;20;25;360;-100;754;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_cover;Fuel_Intake;3;320;280;45;260;-80;837;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_element;Fuel_Intake;1;250;230;39;260;-80;806;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_element_frame;Fuel_Intake;1;260;240;6;260;-80;815;estimate
+Air_filter_housing;Fuel_Intake;3;320;280;50;260;-80;790;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_neck_breather_oil;Fuel_Intake;2;18;14;18;250;64;774;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_neck_gearbox;Fuel_Intake;2;10;10;14;117;54;759;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_neck_snorkel;Fuel_Intake;2;30;58;58;430;-90;815;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Air_filter_outlet;Fuel_Intake;2;95;158;215;408;103;681;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Breather_filler_pipes;Fuel_Intake;1;793;704;422;-2642;-451;573;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Canister_vapour;Fuel_Intake;2;100;100;180;460;-745;500;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+Filler_neck_cap;Fuel_Intake;1;56;12;56;-2975;-853;790;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Filler_neck_petrol;Fuel_Intake;2;50;40;50;-2975;-840;790;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Filler_pipe_petrol;Fuel_Intake;2;695;597;522;-2720;-550;545;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_filter;Fuel_Intake;1;90;90;30;-2050;150;250;"https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l; https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody"
+Fuel_line;Fuel_Intake;2;2400;709;489;-854;-234;446;"https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivoprovody-sistemy-topliva; https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l"
+Fuel_pump_fitting_return;Fuel_Intake;3;16;16;30;-2050;90;393;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_pump_fitting_supply;Fuel_Intake;3;16;16;30;-2050;120;393;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_pump_module;Fuel_Intake;3;116;116;140;-2050;150;300;"https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody; https://www.winparts.co.uk/engine-parts-accessories/fuelsystem/fuel-pump/c721/fuel-supply-module/p1374436.html"
+Fuel_pump_nut;Fuel_Intake;3;170;170;12;-2050;150;372;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_pump_seal;Fuel_Intake;2;132;132;5;-2050;150;363;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_pump_socket;Fuel_Intake;2;30;30;6;-2050;190;381;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_rail;Fuel_Intake;3;18;290;17;355;-60;686;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Fuel_rail_bolt_1;Fuel_Intake;2;10;12;44;355;-185;690;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Fuel_rail_bolt_2;Fuel_Intake;2;10;12;44;355;40;690;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Fuel_rail_bracket_1;Fuel_Intake;1;20;20;24;355;-185;688;estimate
+Fuel_rail_bracket_2;Fuel_Intake;1;20;20;24;355;40;688;estimate
+Fuel_rail_fitting;Fuel_Intake;3;18;40;18;355;-225;686;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Fuel_tank;Fuel_Intake;2;600;720;110;-2130;110;290;"capacity 50 l: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; removal: https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody; shape estimated"
+Fuel_tank_bolt_1L;Fuel_Intake;1;13;15;36;-2370;490;234;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_tank_bolt_1R;Fuel_Intake;1;13;15;36;-2370;-270;234;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_tank_bolt_2L;Fuel_Intake;1;13;15;36;-1890;490;234;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_tank_bolt_2R;Fuel_Intake;1;13;15;36;-1890;-270;234;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_tank_dome;Fuel_Intake;2;400;335;22;-2100;68;355;"capacity 50 l: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-23608; shape estimated"
+Fuel_tank_heat_shield;Fuel_Intake;2;570;60;3;-2145;-270;228;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_tank_strap_1;Fuel_Intake;1;30;760;6;-2370;110;231;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Fuel_tank_strap_2;Fuel_Intake;1;30;760;6;-1890;110;231;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Hatch_pump;Fuel_Intake;2;180;180;12;-2050;150;443;https://www.renaultbook.ru/en/Logan/2/power/fuel/toplivnyy-bak-i-toplivoprovody
+Hose_breather_tank;Fuel_Intake;1;2588;552;312;-830;-473;357;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+Hose_purge;Fuel_Intake;1;114;561;129;396;-468;651;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+Hose_purge_intake;Fuel_Intake;2;12;45;41;453;-160;672;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Hose_vacuum_booster;Fuel_Intake;2;763;308;112;50;159;706;"https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor; https://www.renaultbook.ru/en/Logan/2/power/exhaust/vypusknoy-kollektor-dvigatelya-d4f-1-2-l"
+Injector_1;Fuel_Intake;3;17;17;64;350;75;648;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_1_clamp;Fuel_Intake;2;19;19;4;350;75;672;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_1_socket;Fuel_Intake;1;14;14;16;365;84;660;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_2;Fuel_Intake;3;17;17;64;350;-1;648;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_2_clamp;Fuel_Intake;2;19;19;4;350;-1;672;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_2_socket;Fuel_Intake;1;14;14;16;365;9;660;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_3;Fuel_Intake;3;17;17;64;350;-76;648;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_3_clamp;Fuel_Intake;2;19;19;4;350;-76;672;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_3_socket;Fuel_Intake;1;14;14;16;365;-67;660;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_4;Fuel_Intake;3;17;17;64;350;-152;648;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_4_clamp;Fuel_Intake;2;19;19;4;350;-152;672;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Injector_4_socket;Fuel_Intake;1;14;14;16;365;-142;660;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-pitaniya-dvigatelya-d4f-1-2-l
+Intake_bolt_cover_1;Fuel_Intake;2;10;12;34;400;-140;705;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_bolt_cover_2;Fuel_Intake;2;10;12;34;400;-60;705;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_bolt_cover_3;Fuel_Intake;2;10;12;34;400;10;705;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_bolt_head_1;Fuel_Intake;2;34;12;10;328;-190;645;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_bolt_head_2;Fuel_Intake;2;34;12;10;328;-115;645;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_bolt_head_3;Fuel_Intake;2;34;12;10;328;-40;645;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_bolt_head_4;Fuel_Intake;2;34;12;10;328;35;645;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_bolt_head_5;Fuel_Intake;2;34;12;10;328;95;645;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_flange_head;Fuel_Intake;2;15;310;55;330;-50;627;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_inlet_grille;Fuel_Intake;2;40;80;80;694;-110;716;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Intake_plenum;Fuel_Intake;3;75;267;155;438;-72;577;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_runner_1;Fuel_Intake;1;122;83;86;392;50;607;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_runner_2;Fuel_Intake;1;120;34;83;393;-1;606;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_runner_3;Fuel_Intake;1;120;34;83;393;-76;606;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_runner_4;Fuel_Intake;1;120;34;83;393;-152;606;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_seal;Fuel_Intake;2;2;310;51;322;-50;627;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Intake_seal_flap;Fuel_Intake;2;60;3;60;430;64;600;https://www.renaultbook.ru/en/Logan/2/power/exhaust/drosselnaya-zaslonka
+Intake_snorkel;Fuel_Intake;2;233;72;149;559;-100;766;https://www.renaultbook.ru/en/Logan/2/power/exhaust/block-vozdushnogo-filtra-dvigatel-d4f-1-2-l
+Intake_tongue_cover;Fuel_Intake;2;12;168;11;400;-66;712;https://www.renaultbook.ru/en/Logan/2/power/exhaust/vpusknoy-kollektor
+Valve_breather_canister;Fuel_Intake;1;34;30;30;467;-180;690;https://www.renaultbook.ru/en/Logan/2/power/fuel/sistema-ulavlivaniya-parov-topliva
+LPG_ECU;LPG;1;30;120;120;405;-600;660;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_breather_cover_1;LPG;1;20;19;190;-3185;-50;275;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_breather_cover_2;LPG;1;20;19;190;-3185;50;275;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_clamp_cooling_outlet;LPG;1;26;8;26;-200;-376;625;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_clamp_cooling_supply;LPG;1;26;8;26;-240;-376;665;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_clamp_filter_1;LPG;2;6;19;19;360;-330;665;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_clamp_filter_2;LPG;2;6;19;19;440;-330;665;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_ECU;LPG;2;25;70;30;405;-600;735;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_injector_1;LPG;2;16;14;12;495;20;755;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_injector_2;LPG;2;16;14;12;495;-20;755;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_injector_3;LPG;2;16;14;12;495;-60;755;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_injector_4;LPG;2;16;14;12;495;-100;755;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_level;LPG;1;16;14;12;-3108;25;462;estimate
+LPG_connector_multivalve;LPG;2;22;16;14;-3135;0;482;https://www.agsiedlik.pl/en/tomasetto-at02-sprint-multivalve-toroidal-height-20020430-standard-6-i4699.html
+LPG_connector_sensor_pressure;LPG;2;14;18;14;542;-145;700;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_temperature_reducer;LPG;2;14;12;10;-200;-420;715;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_connector_valve;LPG;1;20;16;12;-300;-450;742;estimate
+LPG_cover_multivalve;LPG;1;210;210;135;-3200;0;428;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_filler_line;LPG;2;288;797;582;-3030;-415;487;https://www.agsiedlik.pl/en/tomasetto-at02-sprint-multivalve-toroidal-height-20020430-standard-6-i4699.html
+LPG_filler_neck;LPG;2;40;45;40;-2918;-834;775;"https://www.se.pl/auto/testy/dacia-sandero-12-16v-lpg-test-opinie-zdjecia-dziennik-dzien-6-podsumowanie-wszystko-o-sandero-aa-gMHs-Rb1Z-hkrB.html; Flap_tank (Body)"
+LPG_filler_neck_plug;LPG;1;32;6;32;-2918;-859;775;https://www.se.pl/auto/testy/dacia-sandero-12-16v-lpg-test-opinie-zdjecia-dziennik-dzien-6-podsumowanie-wszystko-o-sandero-aa-gMHs-Rb1Z-hkrB.html
+LPG_filter;LPG;2;90;52;52;400;-330;665;"https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf; https://www.piecesgpl.fr/filtres-gpl/77-filtre-gpl-gazeux-male-14mm.html; https://roulez-serein.fr/probleme-dacia-sandero-gpl-pannes-injecteurs-voyant/"
+LPG_fuse;LPG;2;20;20;20;405;-525;745;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_grommet_bulkhead;LPG;1;35;40;40;-582;-270;620;estimate
+LPG_grommet_floor;LPG;1;60;160;25;-3170;0;222;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_harness;LPG;1;132;622;34;465;-291;764;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_harness_injector_petrol;LPG;1;146;135;42;454;-43;752;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_harness_multivalve;LPG;1;3583;633;628;-1382;-333;505;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_harness_reducer;LPG;1;710;201;103;54;-502;768;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_harness_switch;LPG;1;1713;642;552;-447;-281;543;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_hose_cooling_outlet;LPG;2;123;331;47;-250;-222;613;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_hose_cooling_supply;LPG;2;83;391;72;-270;-193;645;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_hose_filter_rail;LPG;2;96;189;56;489;-246;683;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_hose_reducer_filter;LPG;2;524;131;88;101;-385;674;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_injector_1;LPG;2;22;22;30;495;20;732;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_injector_2;LPG;2;22;22;30;495;-20;732;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_injector_3;LPG;2;22;22;30;495;-60;732;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_injector_4;LPG;2;22;22;30;495;-100;732;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_line;LPG;1;2840;656;506;-1753;-295;450;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_line_clip_1;LPG;1;20;16;10;-2400;-300;437;estimate
+LPG_line_clip_2;LPG;1;20;16;10;-2100;-300;437;estimate
+LPG_line_clip_3;LPG;1;20;16;10;-1400;-620;211;estimate
+LPG_line_clip_4;LPG;1;20;16;10;-1000;-620;211;estimate
+LPG_multivalve;LPG;2;70;70;70;-3130;0;395;"https://www.agsiedlik.pl/en/tomasetto-at02-sprint-multivalve-toroidal-height-20020430-standard-6-i4699.html; https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf"
+LPG_multivalve_coil;LPG;2;32;32;40;-3135;0;450;https://www.agsiedlik.pl/en/tomasetto-at02-sprint-multivalve-toroidal-height-20020430-standard-6-i4699.html
+LPG_nozzle_1;LPG;2;8;8;24;410;62;640;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_nozzle_2;LPG;2;8;8;24;410;-13;640;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_nozzle_3;LPG;2;8;8;24;410;-89;640;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_nozzle_4;LPG;2;8;8;24;410;-164;640;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_rail_bolt_1;LPG;2;10;12;24;495;-140;685;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_rail_bolt_2;LPG;2;10;12;24;495;10;685;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_rail_bracket;LPG;1;40;180;6;495;-65;680;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_rail_injectors;LPG;2;36;190;34;495;-65;700;"https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf; https://roulez-serein.fr/probleme-dacia-sandero-gpl-pannes-injecteurs-voyant/"
+LPG_reducer;LPG;1;124;124;85;-220;-450;643;"https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf; https://www.agsiedlik.pl/filter-fazy-cieklej-reduktora-lr-li10-dacia-renault-i2995.html"
+LPG_reducer_bolt_1;LPG;1;10;12;29;-162;-468;668;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_reducer_bolt_2;LPG;1;10;12;29;-85;-468;668;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_reducer_bracket;LPG;1;100;20;10;-120;-468;667;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_reducer_sensor_temperature;LPG;2;14;14;25;-200;-420;695;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_sensor_level;LPG;1;24;24;20;-3108;25;440;https://www.agsiedlik.pl/en/tomasetto-at02-sprint-multivalve-toroidal-height-20020430-standard-6-i4699.html
+LPG_sensor_pressure;LPG;2;22;22;22;524;-145;700;"https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf; https://roulez-serein.fr/probleme-dacia-sandero-gpl-pannes-injecteurs-voyant/"
+LPG_small_hose_1;LPG;2;79;53;62;443;42;687;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_small_hose_2;LPG;2;78;21;62;443;-16;687;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_small_hose_3;LPG;2;78;41;62;443;-74;687;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_small_hose_4;LPG;2;79;75;62;443;-133;687;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_small_hose_compensation;LPG;2;675;360;97;95;-295;708;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_solenoid_valve;LPG;2;36;36;36;-300;-450;680;"https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf; https://www.agsiedlik.pl/filter-fazy-cieklej-reduktora-lr-li10-dacia-renault-i2995.html"
+LPG_solenoid_valve_coil;LPG;2;32;32;35;-300;-450;715;https://hybridsupply.de/wp-content/uploads/hsd_9462.pdf
+LPG_tank;LPG;2;600;600;200;-3200;0;360;"size 600 x 200, 42 l / 33.6 l usable: https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw (type of tank, OE not verified); 32 l usable: https://www.auto-data.net/en/dacia-logan-ii-1.2-75hp-lpg-17987; 34 l under the boot: https://www.se.pl/auto/testy/dacia-sandero-12-16v-lpg-test-opinie-zdjecia-dziennik-dzien-6-podsumowanie-wszystko-o-sandero-aa-gMHs-Rb1Z-hkrB.html; position: INTERFACES.md"
+LPG_tank_bolt_1;LPG;1;17;20;77;-3059;141;237;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_bolt_2;LPG;1;17;20;77;-3341;141;237;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_bolt_3;LPG;1;17;20;77;-3341;-141;237;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_bolt_4;LPG;1;17;20;77;-3059;-141;237;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_console_1;LPG;1;40;40;31;-3059;141;247;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_console_2;LPG;1;40;40;31;-3341;141;247;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_console_3;LPG;1;40;40;31;-3341;-141;247;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_console_4;LPG;1;40;40;31;-3059;-141;247;https://nagaz24.com/stako-zbiornik-wewn-600-200-42-ztw
+LPG_tank_label;LPG;1;10;80;30;-3425;0;435;estimate

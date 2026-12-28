@@ -23,6 +23,35 @@ The same procedure as for the Lada 2112 model ([lada-2112-model](https://github.
 - Measurement: `blender -b dacia-logan.blend --python scripts\measure.py` writes `measurements/SUMMARY.md`.
 - L4 (from photos of the car in `photos/`): `scripts/Photos_L4.py` calls `assemble.py` after L3 has been assembled. Photo cameras: `scripts/Photo_cameras.py` (`cams --save`, `compare`) and data in `cameras/`. The description is in `status/L4_Photos.md`, the comparison in `renders/Photos_L4_comparison.jpg`.
 
+- Engine and gearbox internals for the simulation: `scripts/Engine_internals.py` (crankshaft, connecting rods, pistons, valves, camshaft,
+  rockers, springs, ports, throttle plate) and `scripts/Gearbox_internals.py` (shafts, five gear pairs, sleeves, differential).
+  `assemble.py` calls both at the end. Bore, stroke and gear ratios come from the sources; valve timing, valve lift and the shapes are estimates.
+- `scripts/Mechanisms.py` runs after them and adds what was missing: oil pump, strainer and galleries, reverse gear, synchroniser rings,
+  differential side gears and pinions, the insides of the starter, alternator, water pump, fuel pump and A/C compressor, both accessory
+  belts, immobiliser, cabin control unit and airbags. It also puts the visible parts of the engine bay in the colours seen in the photos.
+  - Placed from the photos: A/C compressor, alternator, refrigerant pipes and hoses. The compressor sits 6 cm lower and further forward
+    than measured, because the model's injectors are in the way.
+  - Two belts (parts catalogue): 3 ribs for the crankshaft and alternator, 4 ribs for the crankshaft, power steering pump, compressor and tensioner wheel.
+  - Unknown place: power steering pump, its pulley and the tensioner wheel. No photo shows them.
+  - Open discrepancy: the belt plane is at Y -0.27 in the model, the photos point to about -0.39. Either the whole engine sits too far
+    left or its belt end is too short. Not corrected.
+
+## Simulation
+
+`simulation/index.html` is an interactive 3D simulation of the healthy car: key, cold start, pedals, gears with reverse, brakes with ABS,
+handbrake, steering, suspension, slope and bump, lights, wipers, heating, A/C, petrol or LPG, time slowed down up to 500×.
+The page is in Czech. It needs the internet for three.js and fonts.
+
+- `engine.js`: the calculation, step by step along the crank angle (cylinders, manifold, control unit, clutch, wheels, cooling, electrics). No drawing.
+- `systems.js`: the rest of the car (brakes, tyres, steering, suspension, oil, crankcase and fuel vapours, knock, A/C, heating, lamps, wipers).
+  Most of its stiffnesses, pressures and thresholds are estimates. Stability control (ESC), crashes and faults are not simulated.
+- `parts.js`: names and explanations of the parts. `page.js`: 3D scene, flows, dials and charts.
+- `model.js`: geometry exported from the assembled model, with the origin of every part (photo, catalogue, manual, estimate, unknown). After every `assemble.py` run:
+  `blender -b dacia-logan.blend --python simulation/export_model.py`
+- Checks: `node simulation/calibrate.js full`, `node simulation/calibrate.js idle`, `node simulation/scenario.js cold|idle|accel|cruise|lpg`.
+- Results (2026-12-28): 54 kW and 108 Nm against 55 kW and 107 Nm in the catalogue; LPG 49 kW against 53 kW. Manifold pressure at 120
+  points of a real drive that were not used for tuning: median error 1.4 kPa. Full load above 3200 rpm was never measured on the car.
+
 ## Quality scale
 
 | Level | What it means |

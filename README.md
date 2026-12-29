@@ -3,7 +3,14 @@
 A Blender model of a Dacia Logan MCV II (K52, 2014, Renault D4F 1.2 16V, factory petrol + LPG), split
 into systems and about a thousand named parts, to show what is where in the car and how to get to it.
 
-![Assembled model](renders/assembly.png)
+| With the body on | See-through, coloured by system |
+| --- | --- |
+| ![Dacia Logan MCV with an opaque body](renders/showcase_opaque.png) | ![Dacia Logan MCV with a see-through body](renders/showcase_see_through.png) |
+
+The outside is still a rough shape made of flat panels; the detail is in the parts underneath.
+
+**[Run the simulation in your browser](https://sianovd.github.io/dacia-logan-model/simulation/)** – start the engine, drive, slow time
+down and look inside. Nothing to install; the page is in Czech and downloads about 8 MB.
 
 - `dacia-logan.blend` – the assembled car. Open it in Blender (made with 5.x).
 - Every object carries custom properties: `system`, `level` (how exact it is), `source` (where the
@@ -15,6 +22,10 @@ into systems and about a thousand named parts, to show what is where in the car 
 
 **It is not a survey of a real car.** Many parts are estimates; check `level` and `source` before relying
 on a measurement. Leave the LPG system to a certified workshop.
+
+## Simulation
+
+The source is in `simulation/`; it also runs from a local copy of `simulation/index.html`. Turn the key, press a pedal, steer or switch something on and watch what happens where. A button colours the parts by how well they are known. Details are in `STATUS.md`.
 
 ## Photos are not published
 
@@ -29,6 +40,7 @@ cannot run. The resulting camera positions (`cameras/*.json`) and the model are 
 blender -b --factory-startup --python scripts/EngineCooling_L3.py
 blender -b --factory-startup --python scripts/assemble.py
 blender -b dacia-logan.blend --python scripts/measure.py
+blender -b dacia-logan.blend --python scripts/showcase.py
 ```
 
 Everything in this repository is in English: part and file names, properties, comments and documents.

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Moje Dacia zevnitř</title>
+<meta name="claude:search" content="Interactive 3D simulation of a working Dacia Logan MCV with the 1.2 16V petrol and LPG engine. You turn the key, press the pedals and watch air, fuel, spark, pistons, valves, gearbox, brakes with ABS, steering, suspension, oil, air conditioning, wheels and exhaust react, at full speed or slowed down up to 500 times. Dark garage look with the car's own round dials. A driving and engine simulator, a cutaway car, an engine cycle explainer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#191919;--deep:#101011;--line:#383838;--ink:#f4f2ef;--soft:#b9b5af;--red:#ff4b33;--c1:#338ced;--c2:#e76624;--c3:#00a888;--c4:#d28e05}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;overflow:hidden}
+#app{height:100%;display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) 360px}
+header{grid-column:1/-1;display:flex;gap:6px 18px;align-items:center;padding:8px 16px;background:var(--deep);flex-wrap:wrap}
+h1{font:600 21px/1.1 "Barlow Semi Condensed",sans-serif;margin:0}
+.row{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none}
+button,select{font:500 15px/1 Barlow,system-ui,sans-serif;color:var(--ink);background:#2a2a2b;border:0;border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer;flex:none;touch-action:manipulation}
+button:hover{background:#363637}
+button[aria-pressed=true]{background:var(--ink);color:#141414}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(min-width:821px){header{flex-wrap:nowrap}#views{flex-wrap:wrap}#views button{min-height:44px;padding:0 11px}}
+#top,#stage{height:100%}
+#stage{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 35%,#3b3c3f,#1d1d1f 75%)}
+#stage canvas.gl{display:block;width:100%;height:100%;touch-action:none}
+#load{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:10px;background:var(--bg)}
+#load progress{width:240px;accent-color:var(--red)}
+#layD{position:absolute;left:12px;top:12px;z-index:2;max-height:calc(100% - 134px);overflow-y:auto;scrollbar-width:thin}#layD summary,#swD summary{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:rgba(43,43,44,.92);font-weight:600;cursor:pointer;list-style:none}#layD summary::-webkit-details-marker,#swD summary::-webkit-details-marker{display:none}
+#layD summary::after,#swD summary::after{content:"";width:7px;height:7px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}#layD[open] summary::after,#swD[open] summary::after{transform:rotate(225deg);margin-top:4px}
+#swD{flex-basis:100%;text-align:center}#swD[open] #sw{margin-top:8px}
+#layers{margin-top:6px;display:grid;gap:4px;justify-items:start}
+#layers label,.opt{display:flex;align-items:center;gap:8px;min-height:32px;padding:0 10px 0 8px;border-radius:8px;background:rgba(16,16,17,.78);font-size:14px;cursor:pointer}
+#layers i{width:12px;height:12px;border-radius:50%;flex:none}
+#layers input{accent-color:#f4f2ef;width:18px;height:18px;margin:0}
+#see{position:absolute;left:12px;bottom:12px;display:grid;gap:4px;font-size:14px}
+#see label{display:grid;grid-template-columns:96px 120px;gap:8px;align-items:center;background:rgba(16,16,17,.78);border-radius:8px;padding:4px 10px;min-height:32px}
+input[type=range]{accent-color:var(--red);width:100%;height:24px;margin:0}
+#tag{position:absolute;pointer-events:none;background:var(--ink);color:#141414;border-radius:6px;padding:4px 9px;font-size:14px;display:none;max-width:240px}
+aside{overflow:auto;padding:14px 16px 20px;background:var(--bg);border-left:1px solid var(--line)}
+aside h2{font:600 18px/1.2 "Barlow Semi Condensed",sans-serif;margin:0 0 8px}
+aside section:not([hidden])+section{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+aside p{margin:0 0 8px;color:var(--soft);font-size:15px}
+#chain,#log{list-style:none;margin:0;padding:0}
+#chain li,#log li{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:5px 0;font-size:15px}
+#chain li b,#log li b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+#chain li.wait{color:#8d8984}
+#chain li.new{animation:in .5s}
+@keyframes in{from{background:rgba(255,75,51,.45)}}
+canvas.ch{display:block;width:100%;touch-action:pan-y}
+.leg{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;color:var(--soft)}
+.leg span{display:flex;align-items:center;gap:6px}.leg i{width:12px;height:3px;border-radius:2px}
+#cyls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px}
+#cyls div{background:#242425;border-radius:8px;padding:8px;font-size:14px;line-height:1.3}
+#cyls b{display:flex;align-items:center;gap:6px;font-size:16px}#cyls i{width:10px;height:10px;border-radius:50%}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:5px 0;border-top:1px solid #2b2b2b;vertical-align:top}td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:10px}
+#part h2{margin-right:40px}#part{position:relative}#part button{position:absolute;right:0;top:-8px}
+#live{font-size:17px;font-weight:600;color:var(--ink)}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+footer{grid-column:1/-1;display:flex;gap:10px 18px;align-items:center;justify-content:space-between;background:var(--deep);padding:8px 16px;flex-wrap:wrap}
+#dash{width:372px;height:132px;flex:none}
+.pedals{display:flex;gap:8px;align-items:end}
+.pedal{width:74px;height:104px;border-radius:10px 10px 16px 16px;background:repeating-linear-gradient(#29292b 0 9px,#3a3a3d 9px 13px);padding:0;position:relative;font-size:14px;user-select:none;-webkit-user-select:none;transition:transform .08s;transform-origin:50% 0;touch-action:none}
+.pedal span{position:absolute;inset:auto 0 8px;text-shadow:0 1px 3px #000}
+.pedal.on{transform:perspective(200px) rotateX(-24deg);background:repeating-linear-gradient(#7c2015 0 9px,#a83020 9px 13px)}
+.ctl{display:grid;gap:6px}
+.ctl small{color:var(--soft);font-size:14px}
+#key[aria-pressed=true]{background:var(--red);color:#fff}
+#chT{min-height:22px}
+#chain{min-height:120px}#log{min-height:62px}
+#pOrg i,#orgL i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px}
+th{font:600 16px/1.2 "Barlow Semi Condensed",sans-serif;text-align:left;padding:16px 0 6px}
+#sw{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:end;justify-content:center;border-top:1px solid var(--line);padding-top:8px}
+#sw label{display:grid;gap:2px;font-size:14px;color:var(--soft)}#sw select{padding:0 8px;min-height:44px}#sw .rg{width:150px}#sw .rg input{height:44px}#straight{min-height:44px}
+#bar{position:absolute;right:12px;top:12px;display:flex;gap:6px}
+@media(max-width:1180px){#app{grid-template-columns:minmax(0,1fr) 300px}#dash{width:300px;height:108px}}
+@media(max-width:1180px){footer>.ctl:last-child{display:flex;flex-wrap:wrap;gap:6px 24px}}
+@media(max-width:820px){
+ body{overflow:auto}#app{height:auto;display:flex;flex-direction:column}footer{order:3}aside{order:4}#top{height:auto}#stage{height:44vh;min-height:300px}
+ #top{position:sticky;top:0;z-index:2}footer{padding:8px 10px;gap:8px 10px;justify-content:center}footer>.ctl:first-child{display:flex}
+ aside{border:0;overflow:visible}#dash{width:270px;height:96px}.pedal{height:80px;width:62px}
+ #layD{top:62px;max-height:calc(100% - 70px)}#layers{gap:3px}#layers label{font-size:13px;min-height:28px}#gasR{height:44px}#see{display:none}header{padding:6px 10px}
+}
+@media(prefers-reduced-motion:reduce){#chain li.new{animation:none}.pedal{transition:none}}
+</style>
+</head>
+<body>
+<div id="app">
+<header><h1>Moje Dacia zevnitř</h1><div class="row" id="views" role="group" aria-label="Pohled"></div></header>
+<div id="top"><div id="stage">
+  <details id="layD"><summary>Co ukázat</summary><div id="layers" role="group" aria-label="Co ukázat"></div></details>
+  <div id="bar"></div>
+  <div id="see">
+    <label>Karoserie<input type="range" id="oBody" min="0" max="1" step=".02" value=".1"></label>
+    <label>Skříně motoru<input type="range" id="oCase" min="0" max="1" step=".02" value=".14"></label>
+    <label>Ostatní díly<input type="range" id="oRest" min="0" max="1" step=".02" value="1"></label>
+  </div>
+  <div id="tag"></div>
+  <div id="load"><strong>Skládám auto z 1 091 dílů</strong><progress id="prog" max="100" value="5"></progress></div>
+</div></div>
+<aside>
+  <section id="part" hidden><h2 id="pName"></h2><button id="pClose" aria-label="Zavřít popis dílu">Zavřít</button><p id="pText"></p><p id="live"></p><p id="pSrc"></p><p id="pOrg"></p></section>
+  <section id="orgL" hidden><h2>Barvy podle jistoty</h2><p><i style="background:#4fc3f7"></i>Místo podle fotek tvého auta, 326 dílů. U 248 z nich je podle fotek i vzhled nebo typ</p><p><i style="background:#f2a33c"></i>Podle katalogu nebo dílenského návodu, 352 dílů</p><p><i style="background:#8c8c92"></i>Odhad tvaru nebo místa, 410 dílů</p><p><i style="background:#d95f9a"></i>Neznámé místo, 3 díly: čerpadlo posilovače řízení, jeho řemenice a napínací kladka</p></section>
+  <section><h2 id="chT">Co se stane po sešlápnutí</h2><ol id="chain"></ol></section>
+  <section><h2>Poslední události</h2><ol id="log"></ol></section>
+  <section><h2>Čtyři válce právě teď</h2><div id="cyls"></div>
+    <canvas class="ch" id="scope" height="170" role="img" aria-label="Tlak ve válcích podle natočení kliky"></canvas>
+    <p>Tlak ve válci v barech během dvou otáček kliky. Svislá čára je právě teď.</p></section>
+  <section><h2>Posledních 10 sekund</h2><canvas class="ch" id="trend" height="300" role="img" aria-label="Průběh plynu, klapky, tlaku v sání, momentu a otáček"></canvas></section>
+  <section><h2>Živé hodnoty</h2><table id="vals"></table></section>
+  <section><details><summary>Jak přesné to je</summary>
+    <p>Výpočet jde krok po kroku podle natočení kliky. Moment, tlak v sání, otáčky i rychlost z něj vycházejí, nejsou předem nahrané.</p>
+    <p><b>Podle tohoto auta:</b> předstih, otevření klapky při plném plynu, průtok klapkou, volnoběh, převody 3 až 5, dobíjecí napětí. Tlak v sání byl porovnán se 120 body skutečné jízdy, které výpočet předem neznal: typická odchylka je 1,4 kPa.</p>
+    <p><b>Podle katalogu a dílenského návodu:</b> rozměry válců, pořadí zapalování, tlak oleje na volnoběh a při 4 000 ot./min, dva řemeny příslušenství. Výpočet dává 54 kW a 108 Nm, katalog 55 kW a 107 Nm. Na LPG dává 49 kW místo 53 kW.</p>
+    <p><b>Odhad:</b> časování a zdvih ventilů, tření, spojka, startér, chlazení, 1. a 2. převod, zpátečka, vnitřek převodovky, pružiny, tlumiče, přilnavost pneumatik, tlaky v brzdách, prahy ABS, klimatizace a topení. Plný plyn nad 3 200 ot./min nebyl na autě změřen.</p>
+    <p><b>Vzhled:</b> tlačítko Co je ověřené obarví díly podle toho, odkud je známe. Celý konec motoru s řemeny je v modelu asi o 11 cm dál od pravého kola, než ukazují fotky.</p>
+    <p><b>Chybí:</b> stabilizace ESC, nárazy a airbagy v činnosti, závady. Motor je zdravý.</p>
+    <p>Pohyb destiček a čelistí je zvětšený. Tečky v potrubí jsou při plné rychlosti zpomalené, aby byly vidět.</p></details></section>
+</aside>
+<footer>
+  <div class="ctl"><button id="key" aria-pressed="false">Nastartovat</button><button id="fuel" aria-pressed="false">Jet na LPG</button></div>
+  <div class="pedals"><button class="pedal" id="clutch" aria-label="Spojka, držet"><span>Spojka</span></button><button class="pedal" id="brake" aria-label="Brzda, držet"><span>Brzda</span></button><button class="pedal" id="gas" aria-label="Plyn, držet"><span>Plyn</span></button>
+    <div class="ctl" style="width:128px"><button id="floor" aria-pressed="false">Plyn na podlahu</button><small id="gasV">Plyn 0 %</small><input type="range" id="gasR" min="0" max="100" value="0" aria-label="Plyn v procentech"></div></div>
+  <canvas id="dash" role="img" aria-label="Přístrojovka"></canvas>
+  <div class="ctl"><div class="row" id="gears" role="group" aria-label="Převod"></div><div class="row" id="speeds" role="group" aria-label="Rychlost času"></div></div>
+  <details id="swD"><summary>Volant, světla, topení a další ovládání</summary><div id="sw" role="group" aria-label="Ovládání auta">
+    <label class="rg">Volant<input type="range" id="steerR" min="-100" max="100" value="0"></label><button id="straight">Rovně</button>
+    <button id="hand" aria-pressed="false">Ruční brzda</button>
+    <label>Silnice<select id="slopeS"><option value="0">rovina</option><option value="8">do kopce 8 %</option><option value="-8">z kopce 8 %</option></select></label><button id="bumpB">Přejet hrbol</button>
+    <label>Světla<select id="lampS"><option value="0">zhasnutá</option><option value="1">obrysová</option><option value="2">potkávací</option><option value="3">dálková</option></select></label>
+    <label>Blinkry<select id="blinkS"><option value="0">vypnuté</option><option value="1">vlevo</option><option value="2">vpravo</option><option value="3">výstražné</option></select></label>
+    <label>Stěrače<select id="wipS"><option value="0">vypnuté</option><option value="1">pomalu</option><option value="2">rychle</option></select></label>
+    <button id="acB" aria-pressed="false">Klimatizace</button>
+    <label>Větrák<select id="blowS"><option value="0">vypnutý</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+    <label class="rg">Teplota topení<input type="range" id="heatR" min="0" max="100" value="50"></label>
+  </div></details>
+</footer>
+</div>
+<script src="systems.js"></script>
+<script src="engine.js"></script>
+<script src="model.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script src="parts.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

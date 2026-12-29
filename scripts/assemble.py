@@ -83,6 +83,17 @@ import Photos_L4  # noqa: E402
 
 Photos_L4.apply()
 
+# Working inside of the engine (crank throws, rods, cams, valves), also used by simulation/.
+import Engine_internals  # noqa: E402
+
+Engine_internals.apply()
+import Gearbox_internals  # noqa: E402
+
+Gearbox_internals.apply()
+import Mechanisms  # noqa: E402
+
+Mechanisms.apply()
+
 c.save(os.path.join(ROOT, "dacia-logan.blend"))
 R = os.path.join(ROOT, "renders")
 c.preview(os.path.join(R, "assembly.png"))
